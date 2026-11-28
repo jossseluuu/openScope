@@ -36,6 +36,7 @@ import {
     minimumAssignableAltitude
 } from '../botRules';
 import { getDefaultBotAParameters } from './botAParameters';
+import { convergingDeparture } from './departureConvergence';
 import { createRandom, optimizeSequence, scheduleSequence } from './sequencing';
 import {
     chooseResolution,
@@ -746,7 +747,7 @@ export default class BotA {
             Object.keys(memory.resolutions).forEach((kind) => {
                 // a heading kept for long can also lead over higher terrain: resume before getting there
                 // (ending a vertical resolution early for the terrain or a higher floor ahead was measured
-                // too: better at LEMD south, worse at EDDM, worse overall; see phacer.md)
+                // too: better at LEMD south, worse at EDDM, worse overall)
                 const isLeavingAirspace = kind === 'lateral' &&
                     (isTrackLeavingAirspace(aircraft, context.observation, BOUNDARY_RESUME_SECONDS) ||
                         (aircraft.minimumVectoringAltitudeAhead || 0) > aircraft.altitude);
@@ -1009,12 +1010,15 @@ export default class BotA {
                 return;
             }
 
+            const convergenceThresholdNm = observation.realism.separationMinima.radarNm + this.parameters.conflictBufferNm;
             const ready = queue.waiting
                 .filter((aircraft) => checkTakeoff(aircraft, observation, runwayIndex, this.shield.margins).ok)
                 // a simultaneous takeoff from a parallel runway only on a diverging track
                 .filter((aircraft) => released.every((other) => !runwayIndex.areParallel(runwayName, other.departureRunway) ||
                     (!runwayIndex.areDependent(runwayName, other.departureRunway) &&
                         areDivergingDepartures(other, aircraft, runwayIndex, observation))))
+                // nor onto a SID that meets one flown by a departure from another runway a few minutes later
+                .filter((aircraft) => !convergingDeparture(aircraft, observation, runwayIndex, convergenceThresholdNm))
                 .sort((a, b) => this._memoryOf(a.callsign).waitingSince - this._memoryOf(b.callsign).waitingSince);
 
             if (ready.length > 0 && !this._arrivalNeedsRunwaySoon(physicalName, context) &&
@@ -1466,15 +1470,23 @@ export default class BotA {
 
         // after the last altitude restriction, descend progressively along the descent profile,
         // 1000 ft at a time, down to the downwind altitude
-        const restrictionsAhead = (aircraft.waypoints || []).some((waypoint) => waypoint.altitudeMinimum !== null ||
-            waypoint.altitudeMaximum !== null);
         const targetAltitude = this._levelInsideAirspace(path, Math.max(
             plan.pattern.downwindAltitude,
             profileAltitude(remaining, plan.pattern, p),
             pathFloorLevel(path, context.observation.airport.airspace)
         ), 0, context);
+        // the procedure keeps the descent when it limits it from above, or asks to stay above the target;
+        // "at or above" restrictions below the target do not: VNAV would keep the aircraft high to the
+        // last one (WSSS: 12 000 ft at 16 nm, then a missed approach above the glidepath)
+        const restrictionsAhead = (aircraft.waypoints || []).some((waypoint) => waypoint.altitudeMaximum !== null ||
+            (waypoint.altitudeMinimum !== null && waypoint.altitudeMinimum > targetAltitude));
 
-        if (!hasVertical && !restrictionsAhead && aircraft.clearance.altitude - targetAltitude >= 1000 &&
+        // in VNAV the cleared altitude is the bottom of the procedure, not where the aircraft stays
+        const heldAltitude = aircraft.clearance.altitudeMode === 'VNAV' ?
+            Math.max(aircraft.clearance.altitude, aircraft.altitude) :
+            aircraft.clearance.altitude;
+
+        if (!hasVertical && !restrictionsAhead && heldAltitude - targetAltitude >= 1000 &&
             add(aircraft.callsign, altitudeAction(targetAltitude), 'descend on the descent profile') !== null) {
             return;
         }

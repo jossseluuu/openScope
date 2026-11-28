@@ -80,6 +80,11 @@ Cada 5 s (`src/assets/scripts/client/bot/botA/BotA.js`) hace, en este orden:
    - No autoriza despegues por la pista de una emergencia en los 4 minutos
      anteriores a su aterrizaje.
    - Desde pistas paralelas, exige rutas iniciales divergentes al menos 15°.
+   - No despega por una SID que, en sus 4 primeros minutos, se junta (menos de
+     3 NM + margen y menos de 1000 ft) con la de una salida ya en el aire desde
+     otra pista: sigue las dos rutas con un modelo sencillo de aceleración y
+     ascenso (`botA/departureConvergence.js`). La comprobación de divergencia
+     inicial no ve las SID que se separan al despegar y se cruzan después.
 4. **Llegadas (AMAN).**
    - Estima la hora de llegada de cada avión siguiendo su ruta o su circuito de
      vectores.
@@ -372,6 +377,41 @@ tráfico suficiente para entrenar, todos sin fallos con la versión de noviembre
 Los 20 minutos son pocos para aterrizar, así que sirve para detectar fallos, no
 para medir rendimiento.
 
+**Mejoras de noviembre de 2026 (protocolo de 30 episodios, con VEL-002 y redes de
+seguridad).** Medidas por separado y aceptadas juntas:
+
+| | Línea base (26-11) | Ahora (28-11) |
+|---|---:|---:|
+| Puntuación | −10 680 | −6250 |
+| Aterrizajes | 505 | 519 |
+| Despegues | 546 | 534 |
+| Pérdidas de separación radar | 59 | 46 |
+| Pérdidas de estela | 8 | 10 |
+| Salidas del espacio aéreo | 2 | 0 |
+| Tier 0 (vectores bajo la MVA) | 2 | 6 |
+| RA de TCAS | 18 | 11 |
+
+- **SID que convergen** (+660 por sí sola): ver Salidas (DMAN).
+- **Descenso por perfil con restricciones «a o por encima»:** en ruta, solo las
+  restricciones «a o por debajo», o las «a o por encima» por encima del nivel
+  objetivo, impiden bajar por el perfil; y en VNAV se compara con la altitud
+  real, no con el fondo del procedimiento. En WSSS las STAR solo tienen mínimos:
+  el VNAV mantenía a las llegadas a 12 000 ft hasta 16 NM, el bot las autorizaba
+  al ILS muy por encima de la senda y frustraban (WSSS 02: 6 frustradas → 0,
+  −750 → −130).
+- **El escudo ya no repite** «baja al techo» en cada ciclo a una aeronave que ya
+  baja por debajo del techo (KSEA: 39 órdenes repetidas en 30 min → 1; neutro en
+  puntuación). También lo arrastraba el copiloto al delegar.
+- Los 6 tier 0 son vectores momentáneos bajo la MVA en LEMD sur, consecuencia
+  indirecta de trayectorias distintas (un conflicto baja a la aeronave a 4000 ft
+  y el viento la lleva hacia la sierra). Se aceptan por la mejora global.
+
+Se descartaron por medición: predecir los conflictos siguiendo la ruta LNAV en
+vez de en línea recta (−38 040: el resto del planificador está calibrado con la
+predicción recta y dejaba de ver llegadas saliendo del espacio aéreo) y subir de
+60 a 120 s el intervalo entre salidas paralelas con la misma derrota inicial
+(−12 510: menos despegues y más pérdidas).
+
 ## Limitaciones
 
 - Sigue perdiendo la separación, aunque mucho menos: unas 1,4 veces por hora de
@@ -394,6 +434,7 @@ para medir rendimiento.
 | `src/assets/scripts/client/bot/botA/arrivalPlanner.js` | Rutas, circuito y perfil de descenso |
 | `src/assets/scripts/client/bot/botA/finalApproach.js` | Compresión y espaciado en final |
 | `src/assets/scripts/client/bot/botA/conflictResolution.js` | Detección y resolución de conflictos |
+| `src/assets/scripts/client/bot/botA/departureConvergence.js` | SID que convergen tras el despegue |
 | `src/assets/scripts/client/bot/botA/botAParameters.js` | Parámetros y rangos de ajuste |
 | `bots/python/openscope_bots/tune_bot_a.py` | Ajuste con CMA-ES |
 | `bots/params/` | Parámetros ajustados |

@@ -222,7 +222,12 @@ export default class SafetyShield {
 
             // without gaps in altitude only the ceiling can be in the way
             if (!hasAltitudeGaps(observation.airport.airspace)) {
-                if (Number.isFinite(maximum) && maximum >= minimum && (cleared > maximum || aircraft.altitude > maximum + 500)) {
+                // an aircraft already cleared to descend below the ceiling is on its way down: asking again
+                // only repeats the instruction every cycle; one still in VNAV may wait for its descent point
+                const isAboveAndStaying = aircraft.altitude > maximum + 500 &&
+                    (aircraft.clearance.altitudeMode === 'VNAV' || cleared > maximum);
+
+                if (Number.isFinite(maximum) && maximum >= minimum && (cleared > maximum || isAboveAndStaying)) {
                     required[aircraft.callsign] = altitudeAction(maximum);
                 }
 
