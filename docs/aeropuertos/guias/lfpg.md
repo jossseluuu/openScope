@@ -36,11 +36,11 @@ Paris Charles de Gaulle Airport
 Located 23 km north-east of Paris at an elevation of 392 ft.
 
 ### Deviations from Reality
-- The TMA PARIS ends at FL115. The layer from FL115 to FL195 over part 1 of the TMA is not part of the TMA: it stands for the Paris control sectors, so that arrivals and departures stay inside the airspace.
+- The TMA PARIS ends at FL115. The layer from FL115 to FL195 over part 1 of the TMA is not part of the TMA: it stands for the Paris control sectors, so that arrivals and departures stay inside the airspace. It also covers a corridor 10 NM each side of the south-east arrival route (TRO, URELO, OKIPA), which otherwise left the layer right after appearing.
 - The other aerodromes of the TMA (Orly, Le Bourget, Beauvais) and their traffic are not modelled, and the TMA parts used by Orly approach are controlled as part of the same airspace.
 - The split of the traffic between runways follows the side of the initial approach fix or exit point; the real split depends on the traffic of the moment.
 - The base map only shows the extended runway centrelines.
-- Terrain contours are generated from the AWS Terrain Tiles (derived from SRTM and other public-domain elevation data) and are approximate.
+- There are no terrain contours: the terrain stays below 1000 ft, and the simulator only uses contours every 1000 ft.
 - The restricted and prohibited areas (including LF-P 23 PARIS) are not modelled.
 - Taxi times and the split of the traffic between routes and airlines are estimates.
 

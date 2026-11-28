@@ -182,6 +182,17 @@ export default class AirportModel {
         this.restricted_areas = [];
 
         /**
+         * Published minimum vectoring altitudes (TER-003), from the airport's surveillance minimum
+         * altitude chart: `{ altitude, poly }`, `poly` in relative positions (km). The first area that
+         * contains a position gives its minimum vectoring altitude; elsewhere it comes from the terrain.
+         *
+         * @property minimumVectoringAltitudes
+         * @type {array<object>}
+         * @default []
+         */
+        this.minimumVectoringAltitudes = [];
+
+        /**
          * areas under this sector's control. If null, draws circle with diameter of 'ctr_radius'
          *
          * @property airspace
@@ -421,6 +432,7 @@ export default class AirportModel {
         this.loadTerrain();
         this.buildAirspace(data.airspace);
         this.buildRestrictedAreas(data.restricted);
+        this.buildMinimumVectoringAltitudes(data.minimumVectoringAltitudes);
         this.updateCurrentWind(data.wind);
         this.regulatoryProfile = getRegulatoryProfileForAirport(this.icao, data.regulatoryProfile);
         this.taxiTimes = _get(data, 'taxiTimes', {});
@@ -511,6 +523,21 @@ export default class AirportModel {
                 ))
             );
         }
+    }
+
+    /**
+     * @for AirportModel
+     * @method buildMinimumVectoringAltitudes
+     * @param data {array<object>|undefined}  `[{ altitude: 3000, poly: [[lat, lon], ...] }]`
+     */
+    buildMinimumVectoringAltitudes(data) {
+        this.minimumVectoringAltitudes = (data || []).map((areaData) => ({
+            name: areaData.name || '',
+            altitude: areaData.altitude,
+            poly: areaData.poly.map((gps) => {
+                return DynamicPositionModel.calculateRelativePosition(gps, this._positionModel, this.magneticNorth);
+            })
+        }));
     }
 
     /**

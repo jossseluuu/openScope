@@ -44,3 +44,33 @@ ava('.isBelowTerrain() compares the altitude with the floor of the band', (t) =>
     t.true(terrainClearance.isBelowTerrain([14, 14], 4900));
     t.false(terrainClearance.isBelowTerrain([14, 14], 5100));
 });
+
+// published minimum vectoring altitudes (TER-003): the first area containing the position applies
+const PUBLISHED = [
+    { name: 'final', altitude: 1500, poly: square(0, 0, 8) },
+    { name: 'around', altitude: 3000, poly: square(-50, -50, 100) }
+];
+
+ava('.getMinimumVectoringAltitude() uses the first published area that contains the position', (t) => {
+    const terrainClearance = new TerrainClearance(TERRAIN, PUBLISHED);
+
+    // over the plateau, but inside the published 1500 ft area
+    t.is(terrainClearance.getMinimumVectoringAltitude([4, 4]), 1500);
+    // near the 5000 ft peak: the published 3000 ft applies, not the terrain
+    t.is(terrainClearance.getMinimumVectoringAltitude([14, 14]), 3000);
+    // outside every published area: from the terrain
+    t.is(terrainClearance.getMinimumVectoringAltitude([100 + km(5), 100]), 2000);
+});
+
+ava('.hasTerrain is true with published minimum altitudes alone', (t) => {
+    const terrainClearance = new TerrainClearance({}, PUBLISHED);
+
+    t.true(terrainClearance.hasTerrain);
+    t.false(terrainClearance.isBelowTerrain([4, 4], 0));
+    t.is(terrainClearance.getMinimumVectoringAltitude([4, 4]), 1500);
+});
+
+ava('.highestMinimumVectoringAltitude includes the published areas', (t) => {
+    t.is(new TerrainClearance({}, [{ altitude: 4500, poly: square(0, 0, 8) }]).highestMinimumVectoringAltitude, 4500);
+    t.is(new TerrainClearance(TERRAIN, PUBLISHED).highestMinimumVectoringAltitude, 7000);
+});

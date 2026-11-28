@@ -42,6 +42,7 @@ Estructura de assets/airports/<icao>.json tal como la lee el motor (AirportModel
 | `airspace` | sí | lista de [airspace](#airspace) | mín. 1 elementos |  |
 | `fixes` | sí | objeto |  |  |
 | `restricted` | no | lista de [restricted](#restricted) |  |  |
+| `minimumVectoringAltitudes` | no | lista de [minimumVectoringArea](#minimumvectoringarea) |  | Altitudes mínimas de vectorización publicadas (carta SMAC/MVA del AIP, TER-003). La primera área que contiene una posición da su MVA; fuera de todas, la MVA sale del terreno (TER-001). |
 | `runways` | sí | lista de [runwayPair](#runwaypair) | mín. 1 elementos |  |
 | `airways` | no | objeto |  |  |
 | `sids` | sí | objeto |  |  |
@@ -112,6 +113,14 @@ Tipo: [[coordinate](#coordinate), [coordinate](#coordinate), texto] (mín. 2 ele
 | `height` | sí | [elevation](#elevation) o `"Infinity"` |  | Techo de la zona: elevación con unidad, o "Infinity" (sin techo) |
 | `poly` | sí | [polygon](#polygon) |  |  |
 | `labelPositions` | no | lista de [latLon](#latlon) |  |  |
+
+### minimumVectoringArea
+
+| Propiedad | Obligatoria | Tipo | Límites | Descripción |
+|---|---|---|---|---|
+| `name` | no | texto |  |  |
+| `altitude` | sí | número | ≥ 0 | Altitud mínima de vectorización en pies |
+| `poly` | sí | [polygon](#polygon) |  |  |
 
 ### runwayPair
 

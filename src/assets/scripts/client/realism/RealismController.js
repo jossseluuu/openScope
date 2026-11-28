@@ -1278,9 +1278,13 @@ export default class RealismController {
      * @private
      */
     _getTerrainClearance(airportModel) {
-        if (!this._terrainClearance && airportModel && airportModel.terrain &&
-            Object.keys(airportModel.terrain).length > 0) {
-            this._terrainClearance = new TerrainClearance(airportModel.terrain);
+        const hasTerrainData = Boolean(airportModel && airportModel.terrain && Object.keys(airportModel.terrain).length > 0);
+        const publishedAreas = (airportModel && airportModel.minimumVectoringAltitudes) || [];
+
+        // wait for the terrain of an airport that has it; published minimum altitudes alone are enough otherwise
+        if (!this._terrainClearance && airportModel &&
+            (hasTerrainData || (!airportModel.has_terrain && publishedAreas.length > 0))) {
+            this._terrainClearance = new TerrainClearance(hasTerrainData ? airportModel.terrain : {}, publishedAreas);
         }
 
         return this._terrainClearance && this._terrainClearance.hasTerrain ? this._terrainClearance : null;
