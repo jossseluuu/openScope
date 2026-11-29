@@ -1,9 +1,11 @@
 # 7.0.0 (pendiente de publicar)
-Primera versión del fork en español. Resume el trabajo de octubre y noviembre de 2026 (ver `phacer.md`).
+Primera versión del fork en español. Resume el trabajo de octubre y noviembre de 2026.
 
 ### Novedades
-- Aeropuertos nuevos desde el AIP vigente: LEMD, LEMG, LEPA, LEBL, LEBB y LFPG; EHAM y WSSS rehechos desde cero.
+- Aeropuertos nuevos desde el AIP vigente: LEMD, LEMG, LEPA, LEBL, LEBB y LFPG; EHAM, WSSS y VHHH rehechos desde cero (VHHH con los procedimientos transcritos de las cartas, que son imágenes).
+- Altitudes mínimas de vectorización publicadas por aeropuerto (`minimumVectoringAltitudes`, TER-003): sustituyen a la MVA derivada del terreno donde el AIP tiene carta SMAC. VHHH es el primero que la usa.
 - Bots: Bot A (reglas y metaheurísticas), Bot B (aprendizaje por refuerzo, codificación v8, pendiente de reentrenar) y Bot C (agentes especialistas con supervisores).
+- Bot A (28-11): no despega por una SID que se junta con la de otra salida ya en el aire, y baja por el perfil aunque queden restricciones «a o por encima» más bajas. Protocolo de 30 episodios: -10 680 → -6250 (Bot C: -9885 → -8420).
 - Emergencias (squawk 7700) con plazo y puntuación propios.
 - Redes de seguridad: STCA, TCAS II (TA/RA), MSAW y APW.
 - Meteorología dinámica: viento por capas con rachas y cambio de pista, niebla y procedimientos de baja visibilidad, tormentas móviles; comandos `metar` y `atis`.
@@ -14,11 +16,15 @@ Primera versión del fork en español. Resume el trabajo de octubre y noviembre 
 - EHAM: las aeronaves en tierra quedaban por debajo del CTR (aeropuerto a -11 ft): no eran controlables y cada aterrizaje contaba como salida del espacio aéreo. Un suelo 0 es ahora la superficie (ASP-003).
 - EHAM: 12 rutas de salida usaban una salida que su SID no tiene y el motor fallaba al crear la aeronave.
 - LFPG: las llegadas por ENORI, KOVAK y ROMGO aparecían por encima del espacio aéreo de ese punto.
+- LFPG: las llegadas del sureste (MOU, PIBAT) salían de la capa FL115-FL195 nada más aparecer; la capa cubre ahora su ruta hasta OKIPA (5 salidas del espacio aéreo por hora → 1).
 - Datos corregidos por el validador en RJAA, LTBA, EGNM, KIAD, EDDF y la aerolínea TTW.
+- LFPG: el contorno de terreno de 500 ft se redondeaba a 1000 ft en el motor, y una aeronave a 990 ft sobre colinas de 150 m contaba como impacto contra el terreno. Nueva regla del validador AP-019.
+- WSSS: las llegadas frustraban en la 02C porque el VNAV las mantenía altas hasta el final de la STAR (solo tiene restricciones «a o por encima»).
+- Escudo de los bots: repetía cada 5 s la orden de bajar al techo a una aeronave que ya bajaba. Lo arrastraba el copiloto al delegar.
 
 ### Calidad y documentación
-- Validador propio de aeropuertos (schema + reglas AP-001 a AP-018), de aeronaves y de aerolíneas; comprobación ligera al cargar un aeropuerto en el navegador; conversor del formato antiguo de mapas.
-- Tests: 1649 unitarios (AVA), simulador headless, regresión de bots contra línea base, Python y navegador (Playwright).
+- Validador propio de aeropuertos (schema + reglas AP-001 a AP-019), de aeronaves y de aerolíneas; comprobación ligera al cargar un aeropuerto en el navegador; conversor del formato antiguo de mapas.
+- Tests: 1659 unitarios (AVA), simulador headless, regresión de bots contra línea base, Python y navegador (Playwright).
 - CI/CD con GitHub Actions: `ci.yml`, `nightly.yml`, `release.yml`, `pages.yml`, `wiki-sync.yml` y sincronización de etiquetas; plantillas de issues y PR.
 - Documentación en `docs/` (MkDocs en GitHub Pages y Wiki generada), hoja de especificaciones con reglas identificadas, referencia de formatos generada desde los schemas, diagramas Mermaid y ADR.
 

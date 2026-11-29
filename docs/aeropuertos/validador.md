@@ -16,7 +16,7 @@ node tools/validate/validate-airports.js --quiet     # solo errores
 flowchart LR
     F[icao.json] --> S{Schema JSON<br/>estructura}
     S -->|falla| E1[Errores SCHEMA<br/>con la ruta JSON]
-    S -->|pasa| R[Reglas AP-001…AP-018<br/>coherencia]
+    S -->|pasa| R[Reglas AP-001…AP-019<br/>coherencia]
     R --> K{¿Está en<br/>known-issues.json?}
     K -->|sí| C[conocido<br/>no falla]
     K -->|no| G{Gravedad}
@@ -53,6 +53,7 @@ flowchart LR
 | AP-015 | aviso | Una llegada que aparece dentro del espacio aéreo lo hace entre el suelo y el techo de algún sector de ese punto |
 | AP-016 | aviso | Las restricciones de altitud de las STAR no quedan por debajo del suelo de los sectores en ese punto |
 | AP-018 | error | En las rutas de aparición, la entrada y la salida de cada SID y STAR existen en el procedimiento (lo que comprueba `ProcedureModel` al crear la aeronave) |
+| AP-019 | error | Los contornos de `terrain/<icao>.geojson` van cada 1000 ft: el motor redondea cada elevación al millar más cercano |
 | AP-017 | aviso | Ningún tramo de STAR atraviesa una zona restringida por debajo de su techo (un aviso por zona, con las STAR afectadas) |
 
 Las reglas AP-015 a AP-017 trabajan con geometría: punto en polígono y cruce de segmentos sobre una
@@ -126,6 +127,13 @@ validación. Cada entrada lleva el motivo; se borra en cuanto se corrige el dato
 3. Ejecuta `npm run validate:airports`. Si la regla nueva da errores en aeropuertos existentes, corrige
    el dato o, si no hay datos fiables, regístralo en `known-issues.json` con su motivo.
 4. Añade la fila a la tabla de esta página y ejecuta `npm run docs:generate` si cambiaste un schema.
+
+## Estado (2026-11-28)
+
+- 73 aeropuertos activos (VHHH rehecho y activado): 0 errores.
+- AP-019 nació de la colisión con el terreno del Bot A en LFPG con viento 090/10: `build_lfpg.py` añadía un
+  contorno de 500 ft para dibujar las colinas, el motor lo redondeaba a 1000 ft y una aeronave a 990 ft sobre
+  colinas de 150 m contaba como impacto. LFPG queda sin contornos (su terreno no llega a 1000 ft), como EHAM.
 
 ## Estado (2026-11-26)
 

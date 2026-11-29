@@ -21,20 +21,25 @@ El simulador es determinista: con el mismo código y la misma semilla el resulta
 regresión detecta cualquier cambio de comportamiento. El nightly de GitHub Actions la ejecuta cada noche para
 los bots A y C y abre una issue si empeoran. Detalles en [testing](../desarrollo/testing.md#regresión-de-los-bots).
 
-## Líneas base (2026-11-26)
+## Líneas base (2026-11-28)
 
 Con las redes de seguridad (STCA, TCAS, MSAW, APW) y la nivelación realista VEL-002 activas:
 
 | Bot | Puntuación | Aterrizajes | Despegues | Pérdidas de separación | Pérdidas de estela | Violaciones de espacio aéreo | Tier 0 | RA de TCAS |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | -10680 | 505 | 546 | 59 | 8 | 2 | 2 | 18 |
-| C | -9885 | 497 | 546 | 61 | 7 | 1 | 4 | 16 |
+| A | -6250 | 519 | 534 | 46 | 10 | 0 | 6 | 11 |
+| C | -8420 | 519 | 544 | 52 | 8 | 4 | 3 | 15 |
 
-La línea base anterior (2026-11-20, commit 773063d0) era A -3945 y C -5980. La bajada no es un fallo:
-con `LEVEL_OFF_BAND_FT: 0` y `--safety-nets off` el Bot A vuelve a dar -3945 exacto en todas las métricas.
-Unos -6300 puntos vienen de VEL-002 (las aeronaves nivelan a 1500 ft/min en los últimos 1000 ft, como en la
-realidad, y el Bot A pierde separación en esa franja) y unos -400 de las redes de seguridad. Mejorar el Bot A
-para VEL-002 está pendiente (`phacer.md`, sección 8b).
+Mejoras del Bot A del 2026-11-28 (también las hereda el Bot C): no despegar por una SID que se junta con la de
+otra salida en el aire, descenso por perfil aunque queden restricciones «a o por encima» más bajas, y el escudo ya
+no repite la orden de bajar al techo. Detalle y lo descartado en [bot-a.md](bot-a.md#resultados). Los 6 tier 0
+del Bot A son vectores momentáneos bajo la MVA en LEMD sur; se aceptaron por la mejora global (la puntuación ya
+los descuenta).
+
+Líneas base anteriores: 2026-11-26 (commit 34fd9866) A -10680 y C -9885; 2026-11-20 (commit 773063d0) A -3945 y
+C -5980. La bajada del 26-11 no fue un fallo: con `LEVEL_OFF_BAND_FT: 0` y `--safety-nets off` el Bot A vuelve a
+dar -3945 exacto. Unos -6300 puntos venían de VEL-002 (las aeronaves nivelan a 1500 ft/min en los últimos
+1000 ft, como en la realidad) y unos -400 de las redes de seguridad.
 
 ## Bot B
 

@@ -48,23 +48,30 @@ export default class TerrainClearance {
     /**
      * @constructor
      * @param terrain {object}  `AirportModel#terrain`: polygons (rings of relative positions, in km) by level in ft
+     * @param [publishedAreas] {array<object>}  `AirportModel#minimumVectoringAltitudes`: published minimum
+     *                                          vectoring altitudes (TER-003), `{ altitude, poly }` with `poly` a
+     *                                          ring of relative positions in km; the first area that contains a
+     *                                          position gives its minimum vectoring altitude
      */
-    constructor(terrain) {
+    constructor(terrain, publishedAreas = []) {
         this._levels = Object.keys(terrain)
             .map(Number)
             .filter((level) => level > 0)
             .sort((a, b) => b - a)
             .map((level) => ({ level, polygons: terrain[level] }));
+        this._publishedAreas = publishedAreas.filter((area) => area.poly && area.poly.length >= 3);
         this._mvaCache = {};
     }
 
     /**
+     * Whether there is anything to check altitudes against: terrain contours or published minimum altitudes
+     *
      * @for TerrainClearance
      * @property hasTerrain
      * @type {boolean}
      */
     get hasTerrain() {
-        return this._levels.length > 0;
+        return this._levels.length > 0 || this._publishedAreas.length > 0;
     }
 
     /**
@@ -77,8 +84,9 @@ export default class TerrainClearance {
      */
     get highestMinimumVectoringAltitude() {
         const highestLevel = this._levels.length > 0 ? this._levels[0].level : 0;
+        const fromTerrain = Math.ceil((highestLevel + TERRAIN_BAND_FT + OBSTACLE_CLEARANCE_FT) / 100) * 100;
 
-        return Math.ceil((highestLevel + TERRAIN_BAND_FT + OBSTACLE_CLEARANCE_FT) / 100) * 100;
+        return Math.max(fromTerrain, ...this._publishedAreas.map((area) => area.altitude));
     }
 
     /**
@@ -103,8 +111,9 @@ export default class TerrainClearance {
     }
 
     /**
-     * Minimum vectoring altitude at `position`: the top of the highest terrain band within
-     * 3 nm, plus the minimum obstacle clearance, rounded up to 100 ft
+     * Minimum vectoring altitude at `position`: the published one where the airport has a chart
+     * (TER-003); elsewhere the top of the highest terrain band within 3 nm, plus the minimum
+     * obstacle clearance, rounded up to 100 ft (TER-001)
      *
      * @for TerrainClearance
      * @method getMinimumVectoringAltitude
@@ -112,6 +121,12 @@ export default class TerrainClearance {
      * @return {number}  ft
      */
     getMinimumVectoringAltitude(position) {
+        const published = this._publishedAreas.find((area) => point_in_poly(position, area.poly));
+
+        if (published) {
+            return published.altitude;
+        }
+
         const key = `${Math.round(position[0] / CACHE_CELL_KM)},${Math.round(position[1] / CACHE_CELL_KM)}`;
 
         if (!(key in this._mvaCache)) {

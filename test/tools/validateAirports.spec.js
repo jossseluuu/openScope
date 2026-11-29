@@ -277,3 +277,25 @@ ava('AP-018 flags a spawn route that enters a STAR by an entry it does not have'
 
     t.true(errorsOf(airport).some((problem) => problem.rule === 'AP-018' && problem.message.includes('NOENTRY')));
 });
+
+ava('AP-019 flags a terrain contour that is not on a 1000 ft step', (t) => {
+    const rule = RULES.find((candidate) => candidate.id === 'AP-019');
+    const context = (levels) => ({ fileIcao: 'test', terrainLevelsFt: () => levels });
+
+    // 500 ft would become a 1000 ft level in the engine; 1001 ft is a rounding of 305 m
+    t.is(rule.check(freshLemd(), context([500, 1000])).length, 1);
+    t.deepEqual(rule.check(freshLemd(), context([1001, 2000, 2999])), []);
+});
+
+ava('the schema accepts published minimum vectoring altitudes', (t) => {
+    const airport = freshLemd();
+
+    airport.minimumVectoringAltitudes = [
+        { name: 'final', altitude: 2000, poly: [['N40.4', 'W3.6'], ['N40.5', 'W3.6'], ['N40.5', 'W3.5']] }
+    ];
+
+    t.true(validateSchema(airport), JSON.stringify(validateSchema.errors));
+
+    airport.minimumVectoringAltitudes[0].altitude = '2000';
+    t.false(validateSchema(airport));
+});

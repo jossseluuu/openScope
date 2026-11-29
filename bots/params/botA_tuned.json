@@ -1,59 +1,86 @@
 {
   "bot": "A",
-  "cost": 13220.207175694675,
-  "baselineCost": 42506.19534781695,
+  "cost": 2988.970496398298,
+  "baselineCost": 351510.2884298729,
   "episodes": [
+    {
+      "airport": "lemd",
+      "seed": 1,
+      "minutes": 45.0,
+      "traffic_scale": 1.0,
+      "emergency_rate": null
+    },
+    {
+      "airport": "lemd",
+      "seed": 2,
+      "minutes": 45.0,
+      "traffic_scale": 1.0,
+      "emergency_rate": null
+    },
+    {
+      "airport": "lemg",
+      "seed": 1,
+      "minutes": 45.0,
+      "traffic_scale": 1.0,
+      "emergency_rate": null
+    },
+    {
+      "airport": "lemg",
+      "seed": 2,
+      "minutes": 45.0,
+      "traffic_scale": 1.0,
+      "emergency_rate": null
+    },
     {
       "airport": "eddm",
       "seed": 1,
       "minutes": 45.0,
-      "traffic_scale": 1.0
+      "traffic_scale": 1.0,
+      "emergency_rate": null
     },
     {
       "airport": "eddm",
       "seed": 2,
       "minutes": 45.0,
-      "traffic_scale": 1.0
-    },
-    {
-      "airport": "eddm",
-      "seed": 3,
-      "minutes": 45.0,
-      "traffic_scale": 1.0
+      "traffic_scale": 1.0,
+      "emergency_rate": null
     }
   ],
   "parameters": {
     "decisionIntervalSeconds": 5,
-    "freezeSeconds": 108.345,
-    "maxPositionShift": 2,
-    "sequenceStabilitySeconds": 46.224,
-    "finalSpacingBufferNm": 0.611,
-    "landingOccupancyBufferSeconds": 13.083,
-    "mixedModeGapSeconds": 104.418,
-    "cruiseSpeed": 285.945,
-    "arrivalSpeed": 246.568,
-    "intermediateSpeed": 209.812,
-    "baseSpeed": 172.615,
-    "finalSpeed": 162.634,
-    "minimumSpeedReduction": 0.724,
-    "holdThresholdSeconds": 211.336,
-    "holdExitMarginSeconds": 45.243,
-    "holdMinimumDistanceNm": 35.826,
-    "maximumBaseTurnDistanceNm": 19.317,
-    "interceptDistanceNm": 11.745,
-    "interceptLateralNm": 2.815,
+    "freezeSeconds": 323.138,
+    "maxPositionShift": 3,
+    "sequenceStabilitySeconds": 45.937,
+    "finalSpacingBufferNm": 1.162,
+    "landingOccupancyBufferSeconds": 10.681,
+    "mixedModeGapSeconds": 154.474,
+    "cruiseSpeed": 285.63,
+    "arrivalSpeed": 249.894,
+    "intermediateSpeed": 222.413,
+    "baseSpeed": 182.557,
+    "finalSpeed": 163.377,
+    "minimumSpeedReduction": 0.743,
+    "holdThresholdSeconds": 142.222,
+    "holdExitMarginSeconds": 10.12,
+    "holdMinimumDistanceNm": 16.974,
+    "maximumBaseTurnDistanceNm": 33.159,
+    "interceptDistanceNm": 9.899,
+    "minimumJoinDistanceNm": 8.63,
+    "shortJoinBufferNm": 0.611,
+    "shortJoinPenaltySeconds": 0.0,
+    "interceptLateralNm": 1.975,
     "interceptAngle": 30.0,
-    "downwindLateralNm": 5.879,
-    "ilsClearanceDistanceNm": 30.349,
-    "descentGradientFtPerNm": 332.293,
-    "maxDepartureQueue": 5,
-    "sameRouteDepartureSeconds": 119.253,
-    "divergingDepartureSeconds": 63.983,
-    "departureRunwayOccupancySeconds": 73.103,
-    "arrivalDepartureMarginSeconds": 31.069,
-    "conflictHorizonSeconds": 135.481,
-    "conflictBufferNm": 1.304,
-    "resolutionHoldSeconds": 68.612,
-    "resolutionTurnDegrees": 20.0
+    "downwindLateralNm": 6.068,
+    "ilsClearanceDistanceNm": 23.66,
+    "descentGradientFtPerNm": 283.957,
+    "maxDepartureQueue": 4,
+    "sameRouteDepartureSeconds": 112.854,
+    "divergingDepartureSeconds": 54.825,
+    "departureRunwayOccupancySeconds": 40.0,
+    "arrivalDepartureMarginSeconds": 9.705,
+    "conflictHorizonSeconds": 113.156,
+    "conflictBufferNm": 3.061,
+    "resolutionHoldSeconds": 64.822,
+    "resolutionTurnDegrees": 37.004
   }
 }

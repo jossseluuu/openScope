@@ -566,6 +566,22 @@ const RULES = [
         }
     },
     {
+        id: 'AP-019',
+        severity: 'error',
+        description: 'Los contornos del terreno van cada 1000 ft (el motor redondea cada elevación al millar más cercano)',
+        check(airport, context) {
+            const levels = context.terrainLevelsFt ? context.terrainLevelsFt() : [];
+
+            return levels
+                .filter((level) => Math.abs(level - Math.round(level / 1000) * 1000) > 50)
+                .map((level) => ({
+                    path: '/has_terrain',
+                    message: `contorno a ${Math.round(level)} ft en terrain/${context.fileIcao}: el motor lo trata como ` +
+                        `${Math.round(level / 1000) * 1000} ft (TER-001)`
+                }));
+        }
+    },
+    {
         id: 'AP-011',
         severity: 'warning',
         description: 'Los aeropuertos españoles hacen entrar las llegadas escalonadas (arrivalSpawn)',
@@ -811,6 +827,24 @@ function buildContext(root, fileIcao, loadList) {
         loadListEntry: loadList.find((entry) => entry.icao === fileIcao) || null,
         hasTerrainFile: ['geojson', 'geoJSON', 'json']
             .some((extension) => fs.existsSync(path.join(root, 'assets', 'airports', 'terrain', `${fileIcao}.${extension}`))),
+        // distinct elevations of the terrain contours, in ft (the files store metres)
+        terrainLevelsFt() {
+            const file = ['geojson', 'geoJSON', 'json']
+                .map((extension) => path.join(root, 'assets', 'airports', 'terrain', `${fileIcao}.${extension}`))
+                .find((candidate) => fs.existsSync(candidate));
+
+            if (!file) {
+                return [];
+            }
+
+            const features = JSON.parse(fs.readFileSync(file, 'utf8')).features || [];
+            const levels = features
+                .map((feature) => feature.properties && feature.properties.elevation)
+                .filter((elevation) => Number.isFinite(elevation))
+                .map((elevation) => elevation / 0.3048);
+
+            return [...new Set(levels.map((level) => Math.round(level)))];
+        },
         airline(id) {
             const key = id.toLowerCase();
 

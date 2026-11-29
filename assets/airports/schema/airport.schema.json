@@ -232,6 +232,13 @@
                 "$ref": "#/$defs/restricted"
             }
         },
+        "minimumVectoringAltitudes": {
+            "description": "Altitudes mínimas de vectorización publicadas (carta SMAC/MVA del AIP, TER-003). La primera área que contiene una posición da su MVA; fuera de todas, la MVA sale del terreno (TER-001).",
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/minimumVectoringArea"
+            }
+        },
         "runways": {
             "type": "array",
             "minItems": 1,
@@ -466,6 +473,27 @@
                     "items": {
                         "$ref": "#/$defs/latLon"
                     }
+                }
+            }
+        },
+        "minimumVectoringArea": {
+            "type": "object",
+            "required": [
+                "altitude",
+                "poly"
+            ],
+            "additionalProperties": false,
+            "properties": {
+                "name": {
+                    "type": "string"
+                },
+                "altitude": {
+                    "description": "Altitud mínima de vectorización en pies",
+                    "type": "number",
+                    "minimum": 0
+                },
+                "poly": {
+                    "$ref": "#/$defs/polygon"
                 }
             }
         },

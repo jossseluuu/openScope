@@ -32,11 +32,11 @@ comando y las mismas corren en GitHub Actions (ver [CI/CD](ci.md)).
 
   | Bot | Puntuación | Aterrizajes | Despegues | Pérdidas de separación | Pérdidas de estela | Tier 0 |
   |---|---:|---:|---:|---:|---:|---:|
-  | A | -10680 | 505 | 546 | 59 | 8 | 2 |
-  | C | -9885 | 497 | 546 | 61 | 7 | 4 |
+  | A | -6250 | 519 | 534 | 46 | 10 | 6 |
+  | C | -8420 | 519 | 544 | 52 | 8 | 3 |
 
-  Actualizadas el 2026-11-26 (redes de seguridad y VEL-002; ver [evaluación](../bots/evaluacion.md#líneas-base-2026-11-26)).
-  Tests unitarios ese día: 1649 en verde.
+  Actualizadas el 2026-11-28 (mejoras del Bot A; ver [evaluación](../bots/evaluacion.md#líneas-base-2026-11-28)).
+  Tests unitarios ese día: 1659 en verde.
 
 ## Navegador (Playwright)
 

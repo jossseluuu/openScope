@@ -486,6 +486,12 @@ rules:
     source: Resolución del modo C
     code: realism/RealismController.js (MINIMUM_ALTITUDE_TOLERANCE_FT)
     status: implementado
+  - id: TER-003
+    rule: Si el aeropuerto publica una carta de altitudes mínimas de vigilancia (SMAC/MVA), la MVA es la del primer área publicada que contiene la posición; fuera de todas se aplica TER-001
+    value: "campo minimumVectoringAltitudes del JSON del aeropuerto"
+    source: ICAO Doc 4444 8.6.5.2 (altitudes mínimas publicadas por la autoridad ATS); AIP Hong Kong AD 2-VHHH-SMAC-1
+    code: realism/TerrainClearance.js (getMinimumVectoringAltitude)
+    status: implementado
 
   # ---------------------------------------------------------------- EMG
   - id: EMG-001

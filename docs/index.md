@@ -27,8 +27,9 @@ con tres añadidos principales:
 
 ## Estado del proyecto
 
-El plan de trabajo vivo está en `phacer.md` (raíz del repositorio). Las decisiones de arquitectura se
-registran en [Decisiones (ADR)](adr/index.md).
+El trabajo pendiente se sigue en las *issues* de GitHub (hay plantillas para fallos, mejoras, aeropuertos,
+regresiones de bots y documentación) y los cambios publicados, en `CHANGELOG.md`. Las decisiones de arquitectura
+se registran en [Decisiones (ADR)](adr/index.md).
 
 !!! note "Idioma"
     La documentación nueva está en español. Las páginas heredadas de openScope siguen en inglés (lo indica un

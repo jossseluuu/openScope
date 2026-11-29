@@ -54,4 +54,5 @@
 - [SAWH - Malvinas Argentinas Ushuaia International Airport](sawh.md)
 - [SUMU - Montevideo Carrasco International Airport](sumu.md)
 - [TNCM - Princess Juliana International Airport](tncm.md)
+- [VHHH - Hong Kong International Airport](vhhh.md)
 - [WSSS - Singapore Changi International Airport](wsss.md)

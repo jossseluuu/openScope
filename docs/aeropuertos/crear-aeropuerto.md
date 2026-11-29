@@ -46,6 +46,8 @@ Del AD 2.12 (umbrales, elevación, umbrales desplazados), AD 2.19 (radioayudas c
 
 Contornos cada 1000 ft desde las mismas teselas de elevación, guardados en metros como los demás aeropuertos. El mapa base lleva la costa y las prolongaciones de eje de las pistas con ILS.
 
+La MVA del juego sale del terreno (TER-001: techo de la banda de 1000 ft más alta en 3 NM, más 1000 ft) y es conservadora. Si el AIP publica una carta de altitudes mínimas de vigilancia (*ATC Surveillance Minimum Altitude Chart*, SMAC o MVA), se copia en `minimumVectoringAltitudes` (TER-003): una lista de áreas `{ name, altitude, poly }` en la que manda la primera que contiene la posición, así que las excepciones van antes que el área general. En VHHH hizo falta: con la MVA del terreno (3000 ft junto a Lantau) no había sitio para interceptar el ILS 07 dentro del espacio aéreo, y la carta publica 1500-2000 ft en esa zona.
+
 ### 6. Tráfico
 
 Aerolíneas y flotas que existan en `assets/airlines/` (las flotas distinguen mayúsculas). Llegadas escalonadas con `arrivalSpawn` (`preSpawn: false`). Cada salida termina en un punto ficticio `_<SALIDA>_X`, 30 NM más allá del punto de salida, para que abandone el espacio aéreo. Las tasas por ruta son una estimación y se anotan como tal en la guía.
@@ -67,6 +69,29 @@ Aerolíneas y flotas que existan en `assets/airlines/` (las flotas distinguen ma
 | EHAM Ámsterdam-Schiphol | 2611 | `tools/aip/build_eham.py` (eAIP de LVNL: tablas de SID y descripciones abreviadas de STAR en el HTML del AD 2.22; el servidor exige User-Agent de navegador) |
 | LFPG París-Charles de Gaulle | 2610 | `tools/aip/build_lfpg.py` (eAIP de Francia: HTML + tablas de codificación con `pdftotext -table`, lector `sia_charts.py`) |
 | WSSS Singapur-Changi | 2611 | `tools/aip/build_wsss.py` (eAIP de CAAS: descripciones abreviadas en el reverso de cada carta SID/STAR, lector `caas_charts.py`) |
+| VHHH Hong Kong | 2613 | `tools/aip/build_vhhh.py` (eAIP de Hong Kong: las cartas son imágenes sin texto; los tramos se transcribieron a mano de la tabla «FMC Database Coding Reference» del reverso de cada carta, ver abajo) |
 | LEBL Barcelona-El Prat | 2609 | `tools/aip/build_lebl.py` (todo RNAV: procedimientos 100 % desde las tablas) |
 
 LEMD y LEMG se hicieron con el mismo método, pero sus scripts no se guardaron.
+
+## Aeropuertos pendientes y por qué
+
+| Aeropuerto | Estado | Qué hace falta |
+|---|---|---|
+| LSGG Ginebra | Sin empezar | El AIP suizo (skybriefing) exige registro. No hay fuente pública alternativa con SID/STAR: crear una cuenta gratuita y descargar los PDF del AD 2 LSGG, ENR 2.1 y ENR 4.4. |
+| RJBB Osaka-Kansai | Datos antiguos de openScope, desactivado | El AIS de Japón exige registro (y no respondía desde aquí). Igual que LSGG. |
+| YSSY Sídney | Sin empezar | Airservices Australia publica el DAP tras aceptar unas condiciones que solo permiten verlo en pantalla para uso personal y no comercial. Usarlo para datos de un repositorio público es decisión del propietario del proyecto. |
+
+Con los PDF descargados, el procedimiento es el de esta página. Para cartas que solo son imagen, ver la sección siguiente.
+
+## Cartas que solo son imagen
+
+Si `pdftotext` no saca texto de una carta (Hong Kong), se convierte cada página en PNG y se transcribe mirándola. Con `pypdfium2` (`pip install pypdfium2`, no hace falta Poppler):
+
+```python
+import pypdfium2 as pdfium
+for i, page in enumerate(pdfium.PdfDocument('carta.pdf')):
+    page.render(scale=1.6).to_pil().save(f'carta-p{i + 1}.png')
+```
+
+Lo transcrito se escribe en el script del aeropuerto, con la carta de origen en un comentario, para que se pueda revisar en el siguiente ciclo AIRAC.

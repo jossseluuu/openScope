@@ -84,11 +84,18 @@ def significant_points(text):
     return {m.group(1): pair_value(m, 1) for m in re.finditer(r'\b([A-Z]{5})\s+' + _PAIR_RE.pattern, text)}
 
 
+SOUTH_EAST_CORRIDOR = [(48.4717, 3.4263), (47.9516, 3.6318), (47.8941, 4.1215), (48.2222, 4.2093), (48.3292, 4.1843),
+                       (48.6168, 3.9545), (48.6782, 3.8697), (48.7507, 3.7014)]
+
+
 def airspace(enr21, ad2):
     parts = airspace_parts(enr21, 'TMA PARIS partie')
     out = [polygon(ring, floor, ceiling, cls) for ring, floor, ceiling, cls in parts.values()]
     upper = parts['TMA PARIS partie 1'][0]
     out.append(polygon(upper, 11500, 19500, 'A'))
+    # the arrivals from the south-east (MOU, PIBAT) reach part 1 only at OKIPA: the layer goes on along their
+    # STAR, 10 nm each side of TRO-URELO-OKIPA from 20 nm before TRO, or they leave it right after appearing
+    out.append(polygon(SOUTH_EAST_CORRIDOR, 11500, 19500, 'A'))
     ctr_text = ad2[ad2.find('CTR PARIS'):]
     ctr_text = ctr_text[:re.search(r'\bD\s+2000\s*ft', ctr_text).start()]
     out.append(polygon(lateral_polygon(ctr_text), 0, 2000, 'D'))
@@ -247,7 +254,7 @@ def main():
         'initial_alt': 5000,
         'position': openscope_dms(*ARP) + [f'{ELEVATION_FT}ft'],
         'rangeRings': {'enabled': True, 'center': openscope_dms(*ARP), 'radius_nm': 5},
-        'has_terrain': True,
+        'has_terrain': False,
         'wind': {'angle': 250, 'speed': 8},
         'arrivalRunway': '27R',
         'departureRunway': '27L',
@@ -267,7 +274,7 @@ def main():
         'spawnPatterns': patterns,
         'maps': [{'name': 'Base Map', 'lines': map_lines([], RUNWAYS)}],
     }
-    write_airport(ICAO, airport, terrain_geojson('lfpg', grid, lats, lons, levels_ft=(500, 1000)))
+    write_airport(ICAO, airport, terrain_geojson('lfpg', grid, lats, lons, levels_ft=(1000,)))
 
 
 def bearing_from_arp(point):

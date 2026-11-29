@@ -10,7 +10,7 @@ Una única fuente de verdad con las constantes físicas y las reglas ATC del sim
 
 ## Resumen
 
-85 reglas: 82 implementado, 2 parcial, 1 referencia; 51 comprobadas contra el código.
+86 reglas: 83 implementado, 2 parcial, 1 referencia; 51 comprobadas contra el código.
 
 | Dominio | Página |
 |---|---|
@@ -91,6 +91,7 @@ Una única fuente de verdad con las constantes físicas y las reglas ATC del sim
 | [ASP-003](espacio-aereo-terreno.md#asp-003) | Un sector con suelo 0 empieza en la superficie (SFC), también en aeropuertos por debajo del nivel del mar | implementado | — |
 | [TER-001](espacio-aereo-terreno.md#ter-001) | Altitud mínima de vectorización (MVA) = terreno más alto en 3 NM alrededor + 1000 ft de franqueamiento | implementado | — |
 | [TER-002](espacio-aereo-terreno.md#ter-002) | Se considera violación de altitud mínima cuando la aeronave está más de 100 ft por debajo de la MVA (resolución del modo C) | implementado | — |
+| [TER-003](espacio-aereo-terreno.md#ter-003) | Si el aeropuerto publica una carta de altitudes mínimas de vigilancia (SMAC/MVA), la MVA es la del primer área publicada que contiene la posición; fuera de todas se aplica TER-001 | implementado | — |
 | [EMG-001](operaciones.md#emg-001) | Probabilidad de que una llegada declare emergencia (opción del juego) | implementado | — |
 | [EMG-002](operaciones.md#emg-002) | Momento de la declaración, entre 60 y 720 s después de aparecer, salvo si ya está en final corta (autorizada a menos de 12 NM) | implementado | — |
 | [EMG-003](operaciones.md#emg-003) | Plazo para aterrizar una emergencia = estimación de una aproximación directa (200 kt + 240 s de circuito) + 600 s de margen | implementado | — |

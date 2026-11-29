@@ -648,10 +648,9 @@
     },
     {
         "icao": "vhhh",
-        "level": "medium",
-        "name": "Hong Kong Chep Lap Kok International Airport",
-        "premium": false,
-        "disabled": true
+        "level": "hard",
+        "name": "Hong Kong International Airport",
+        "premium": false
     },
     {
         "icao": "vidp",

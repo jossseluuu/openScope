@@ -24,10 +24,36 @@ ava('the shield forbids climbing an arrival above the airspace ceiling', (t) => 
 });
 
 ava('the shield brings an arrival down when it flies toward a lower ceiling', (t) => {
-    const aircraft = createAircraft({ altitude: 11000, airspaceCeiling: 15000, airspaceCeilingAhead: 10000 });
+    // level at 11 000 ft (the fixture clears it to 5000 ft, already on its way down)
+    const aircraft = createAircraft({
+        altitude: 11000,
+        airspaceCeiling: 15000,
+        airspaceCeilingAhead: 10000,
+        clearance: {
+            altitudeMode: 'HOLD', altitude: 11000, headingMode: 'HOLD', heading: 270, speedMode: 'HOLD', speed: 220
+        }
+    });
     const required = new SafetyShield().getRequiredActions(createObservation([aircraft]));
 
     t.is(required[aircraft.callsign], altitudeAction(9000));
+});
+
+ava('the shield does not repeat the descent of an arrival already cleared below the ceiling', (t) => {
+    // descending through 14 900 ft to 14 000 ft under a 14 500 ft ceiling: nothing more to ask
+    const descending = createAircraft({
+        altitude: 14900,
+        airspaceCeiling: 14500,
+        airspaceCeilingAhead: 14500,
+        clearance: {
+            altitudeMode: 'HOLD', altitude: 14000, headingMode: 'LNAV', heading: null, speedMode: 'VNAV', speed: 280
+        }
+    });
+    // the same aircraft still in VNAV towards a lower level, above the ceiling: brought down at once
+    const onProcedure = { ...descending, clearance: { ...descending.clearance, altitudeMode: 'VNAV', altitude: 12000 } };
+    const shield = new SafetyShield();
+
+    t.is(shield.getRequiredActions(createObservation([descending]))[descending.callsign], undefined);
+    t.is(shield.getRequiredActions(createObservation([onProcedure]))[onProcedure.callsign], altitudeAction(14000));
 });
 
 ava('the downwind is only extended as far as the airspace leaves room for it', (t) => {
