@@ -1,0 +1,81 @@
+openScope (fork)
+Copyright 2026 José Luis López López
+
+This product is an independent fork of openScope, the HTML5 air traffic
+control simulator: https://github.com/openscope/openscope
+Copyright (c) 2014 Jon Ross and the openScope contributors.
+
+-------------------------------------------------------------------------------
+ENGLISH
+-------------------------------------------------------------------------------
+
+Origin
+
+  This repository continues openScope from its last commit shared with the
+  original project: 485a4c74 ("Merge feature/1922 (#1923)", 2023-01-18,
+  branch develop, after release v6.28.0). All history up to that commit
+  belongs to the openScope authors and is kept unchanged. openScope's own
+  release history up to v6.29.0 is in its original CHANGELOG:
+  https://github.com/openscope/openscope/blob/develop/CHANGELOG.md
+
+  The fork's changes were offered to the original project, but its
+  maintainers could not be reached. The project therefore continues on its
+  own. It has no official relationship with openScope or its authors, and
+  they do not endorse it.
+
+Licensing
+
+  * Code and content that come from openScope (up to commit 485a4c74), and
+    those portions of later files that still contain them, remain under the
+    MIT License of openScope. Its copyright notice and permission notice are
+    kept in LICENSE-MIT and must be retained in all copies or substantial
+    portions of that code.
+
+  * Changes and new files made in this fork after that commit are
+    Copyright 2026 José Luis López López and are licensed under the Apache
+    License, Version 2.0 (see LICENSE). Contributions submitted to this
+    repository are accepted under the same license (Apache-2.0, section 5).
+
+  * A file that mixes both carries both licenses: the MIT terms for the
+    original openScope portions and the Apache-2.0 terms for the changes.
+
+  The SPDX expression for the repository as a whole is: Apache-2.0 AND MIT
+
+-------------------------------------------------------------------------------
+ESPAÑOL
+-------------------------------------------------------------------------------
+
+Origen
+
+  Este repositorio continúa openScope desde el último commit que comparte con
+  el proyecto original: 485a4c74 ("Merge feature/1922 (#1923)", 18-01-2023,
+  rama develop, posterior a la versión v6.28.0). Todo el historial hasta ese
+  commit es de los autores de openScope y se conserva sin cambios. El
+  historial de versiones de openScope hasta la v6.29.0 está en su CHANGELOG
+  original:
+  https://github.com/openscope/openscope/blob/develop/CHANGELOG.md
+
+  Se intentó proponer los cambios del fork al proyecto original, pero no fue
+  posible contactar con sus mantenedores. Por eso el proyecto sigue por su
+  cuenta. No tiene relación oficial con openScope ni con sus autores, y ellos
+  no lo respaldan.
+
+Licencias
+
+  * El código y el contenido que proceden de openScope (hasta el commit
+    485a4c74), y las partes de archivos posteriores que todavía los
+    contienen, siguen bajo la licencia MIT de openScope. Su aviso de
+    copyright y su texto de permiso están en LICENSE-MIT y deben conservarse
+    en todas las copias o partes sustanciales de ese código.
+
+  * Los cambios y archivos nuevos hechos en este fork después de ese commit
+    son Copyright 2026 José Luis López López y se distribuyen bajo la
+    licencia Apache, versión 2.0 (ver LICENSE). Las contribuciones que se
+    envían a este repositorio se aceptan bajo esa misma licencia (Apache-2.0,
+    sección 5).
+
+  * Un archivo que mezcla ambos tiene las dos licencias: los términos MIT
+    para las partes originales de openScope y los de Apache-2.0 para los
+    cambios.
+
+  La expresión SPDX del repositorio en su conjunto es: Apache-2.0 AND MIT
