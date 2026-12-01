@@ -1,0 +1,68 @@
+# =============================================================================== #
+#                         Workflow: Build the simulator                           #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Checks that the simulator builds (Gulp: scripts, styles, markup, assets)    #
+#     on every push and pull request to the main branches, and keeps the build    #
+#     output as an artifact so a reviewer can download and try it.               #
+# =============================================================================== #
+#  Notes:                                                                         #
+#    - The tests live in test.yml; the deployment to GitHub Pages in pages.yml.  #
+#    - The artifact is the content of public/ (serve it with `npm run start`).   #
+# =============================================================================== #
+
+name: Build
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+  pull_request:
+    branches:
+      - main
+      - develop
+  workflow_dispatch:
+
+# A new push to the same branch or pull request cancels the previous run
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+# Least privilege: read-only access to the repository
+permissions:
+  contents: read
+
+jobs:
+  simulator:
+    name: Build simulator
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      # 1. Get the code of the commit under test
+      - name: 1. Checkout code
+        uses: actions/checkout@v5
+
+      # 2. Node 24 with the npm cache
+      - name: 2. Use Node.js 24
+        uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      # 3. Install the dependencies from the lockfile
+      - name: 3. Install dependencies
+        run: npm install --no-audit --no-fund
+
+      # 4. Production build into public/
+      - name: 4. Build application
+        run: npm run build
+
+      # 5. Keep the build for reviewers (7 days)
+      - name: 5. Upload build artifact
+        uses: actions/upload-artifact@v6
+        with:
+          name: simulator-build
+          path: public/
+          retention-days: 7

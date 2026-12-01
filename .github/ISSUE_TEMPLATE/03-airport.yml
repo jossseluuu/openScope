@@ -1,0 +1,79 @@
+# =============================================================================== #
+#                   Issue template: New or rebuilt airport (03)                   #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Add an airport, or rebuild or update an existing one, with data from the    #
+#     current AIP.                                                                #
+# =============================================================================== #
+#  Guides:                                                                        #
+#    - docs/en/aeropuertos/crear-aeropuerto.md (build an airport from the AIP)    #
+#    - docs/en/aeropuertos/formato-aeropuerto.md and validador.md                 #
+# =============================================================================== #
+
+name: "🛬 New or rebuilt airport"
+description: "Add an airport or rebuild an existing one with data from the current AIP."
+title: "[AIRPORT] "
+labels:
+  - "type: airport"
+  - "area: airports"
+  - "status: pending"
+
+body:
+
+  - type: markdown
+    attributes:
+      value: |
+        ## 🛬 Airport
+
+        Airports are built from the current AIP (AD 2, SID, STAR, IAC, ENR 2.1, ENR 3, ENR 4).
+        See [how to build an airport](https://jossseluuu.github.io/openScope/docs/aeropuertos/crear-aeropuerto/).
+
+  - type: input
+    id: icao
+    attributes:
+      label: ICAO code
+      placeholder: LEBL
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of work
+      options:
+        - New airport
+        - Rebuild from scratch
+        - Update the existing one
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and AIRAC cycle
+      description: Links to the AIP sections and the AIRAC cycle used.
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Particularities
+      description: Runway configurations, terrain, shared airspace, noise restrictions, curfew...
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: Runways, thresholds, elevation and ILS (with its category)
+        - label: Real airspace (TMA/CTR) with stepped floors and welded edges
+        - label: Fixes, SIDs, STARs and approaches
+        - label: Terrain, MVA and restricted areas
+        - label: Current airlines and fleets (exact case in fleet names)
+        - label: Staggered arrivals (arrivalSpawn), departures and overflights
+        - label: Weather block (climatology)
+        - label: Airport guide in both languages (docs/en and docs/es) and entry in airportLoadList.json
+        - label: Validator without errors (npm run validate:airports)
+        - label: Headless flight (tools/sim/check-airports.js) and 6 Bot A episodes without losses at spawn
+        - label: Visual review in the browser

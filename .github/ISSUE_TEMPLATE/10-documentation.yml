@@ -1,0 +1,62 @@
+# =============================================================================== #
+#                     Issue template: Documentation (10)                          #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Something is missing from the documentation, wrong or unclear, in English  #
+#     or in Spanish.                                                              #
+# =============================================================================== #
+
+name: "📚 Documentation"
+description: "Something is missing from the documentation, wrong or unclear."
+title: "[DOCS] "
+labels:
+  - "type: docs"
+  - "area: docs"
+  - "status: pending"
+
+body:
+
+  - type: input
+    id: page
+    attributes:
+      label: Page or file
+      placeholder: "docs/en/bots/bot-a.md or https://jossseluuu.github.io/openScope/docs/bots/bot-a/"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - English
+        - Spanish
+        - Both
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of problem
+      options:
+        - Missing information
+        - Wrong or outdated information
+        - Unclear explanation
+        - Translation differs between languages
+        - Broken link or diagram
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing or wrong
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested text or fix

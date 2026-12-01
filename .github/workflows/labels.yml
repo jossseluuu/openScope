@@ -1,12 +1,19 @@
-name: sync-labels
+# =============================================================================== #
+#                       Workflow: Sync repository labels                          #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Keeps the repository labels equal to .github/labels.yml. Labels listed     #
+#     with `from_name` are renamed (their issues keep them). Labels that are not #
+#     in the file are never deleted.                                              #
+# =============================================================================== #
 
-# Mantiene las etiquetas del repositorio iguales a .github/labels.yml.
-# No borra etiquetas que no estén en el archivo.
+name: Sync labels
 
 on:
   push:
     branches:
       - main
+      - develop
     paths:
       - .github/labels.yml
       - .github/workflows/labels.yml
@@ -17,12 +24,13 @@ permissions:
 
 jobs:
   labels:
+    name: Sync labels
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
+      - name: 1. Checkout code
         uses: actions/checkout@v5
 
-      - name: Sync labels
+      - name: 2. Sync labels from .github/labels.yml
         uses: crazy-max/ghaction-github-labeler@v6
         with:
           yaml-file: .github/labels.yml

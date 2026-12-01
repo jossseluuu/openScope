@@ -1,0 +1,66 @@
+# =============================================================================== #
+#                     Issue template: Bot regression (04)                         #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     A bot scores worse than before, or a change made it worse.                  #
+# =============================================================================== #
+#  Protocol: 30 episodes, seeds 4-9 × LEMD N, LEMD S (180/15), EDDM, LEMG, KLAX,  #
+#  emergencies 0. Bots are judged by the total score (docs/en/bots/evaluacion.md).#
+# =============================================================================== #
+
+name: "📉 Bot regression"
+description: "A bot scores worse than before, or a change made it worse."
+title: "[REGRESSION] "
+labels:
+  - "type: regression"
+  - "area: bots"
+  - "status: pending"
+
+body:
+
+  - type: dropdown
+    id: bot
+    attributes:
+      label: Bot
+      options:
+        - Bot A
+        - Bot B
+        - Bot C
+        - Copilot
+    validations:
+      required: true
+
+  - type: input
+    id: commits
+    attributes:
+      label: Good and bad version
+      description: Commits or versions compared.
+      placeholder: a030eeb8 → 773063d0
+    validations:
+      required: true
+
+  - type: textarea
+    id: results
+    attributes:
+      label: Protocol results
+      description: |
+        30-episode protocol: seeds 4-9 × LEMD N, LEMD S (180/15), EDDM, LEMG, KLAX, emergencies 0.
+        Judged by the total score.
+      value: |
+        | Metric | Before | After |
+        |---|---|---|
+        | Total score | | |
+        | Landings | | |
+        | Takeoffs | | |
+        | Radar separation losses | | |
+        | Wake separation losses | | |
+        | Airspace violations | | |
+        | Tier 0 | | |
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Episodes and airports where it gets worse
+      description: run-bot command used, specific airports or seeds, and what you observe.

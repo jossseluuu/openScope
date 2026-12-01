@@ -1,10 +1,17 @@
-name: wiki-sync
+# =============================================================================== #
+#                          Workflow: Sync the GitHub Wiki                         #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Regenerates the GitHub Wiki from the English docs (docs/en/, the single     #
+#     source, see docs/en/adr/0001-docs-as-code.md) on every push to main that    #
+#     changes the documentation. The Wiki is never edited by hand: changes made   #
+#     there are lost. The Spanish docs are on the website (/docs/es/).            #
+# =============================================================================== #
+#  Requirement (once, by hand): create any page in the repository's Wiki tab so  #
+#  that the <repo>.wiki.git repository exists.                                    #
+# =============================================================================== #
 
-# Regenera la Wiki de GitHub desde docs/ (fuente única, ver docs/adr/0001-docs-as-code.md) en cada push a
-# main que cambie la documentación. La Wiki no se edita a mano: lo que se cambie allí se pierde.
-#
-# Requisito (una sola vez, a mano): crear cualquier página en la pestaña Wiki del repositorio para que exista
-# el repositorio <repo>.wiki.git.
+name: Sync wiki
 
 on:
   push:
@@ -26,14 +33,15 @@ concurrency:
 
 jobs:
   wiki:
+    name: Sync wiki
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
+      - name: 1. Checkout code
         uses: actions/checkout@v5
 
-      # La Wiki no existe hasta que alguien crea su primera página desde GitHub. En ese caso el trabajo
-      # avisa y termina en verde en vez de fallar en cada push.
-      - name: Check that the wiki exists
+      # The Wiki does not exist until someone creates its first page on GitHub. In that case the job
+      # warns and ends green instead of failing on every push.
+      - name: 2. Check that the wiki exists
         id: wiki
         env:
           TOKEN: ${{ github.token }}
@@ -43,35 +51,35 @@ jobs:
             echo "exists=true" >> "$GITHUB_OUTPUT"
           else
             echo "exists=false" >> "$GITHUB_OUTPUT"
-            message="La Wiki de ${GITHUB_REPOSITORY} no existe todavía. Créala una vez: pestaña Wiki → Create the first page → Save. Después vuelve a lanzar este workflow (Actions → wiki-sync → Run workflow)."
-            echo "::warning title=Wiki sin crear::${message}"
-            echo "### Wiki sin crear" >> "$GITHUB_STEP_SUMMARY"
+            message="The wiki of ${GITHUB_REPOSITORY} does not exist yet. Create it once: Wiki tab → Create the first page → Save. Then run this workflow again (Actions → Sync wiki → Run workflow)."
+            echo "::warning title=Wiki not created::${message}"
+            echo "### Wiki not created" >> "$GITHUB_STEP_SUMMARY"
             echo "$message" >> "$GITHUB_STEP_SUMMARY"
           fi
 
-      - name: Checkout wiki
+      - name: 3. Checkout wiki
         if: steps.wiki.outputs.exists == 'true'
         uses: actions/checkout@v5
         with:
           repository: ${{ github.repository }}.wiki
           path: wiki
 
-      - name: Use Node.js 24
+      - name: 4. Use Node.js 24
         if: steps.wiki.outputs.exists == 'true'
         uses: actions/setup-node@v5
         with:
           node-version: 24
           cache: npm
 
-      - name: Install dependencies
+      - name: 5. Install dependencies
         if: steps.wiki.outputs.exists == 'true'
         run: npm install --no-audit --no-fund
 
-      - name: Build wiki pages from docs/
+      - name: 6. Build wiki pages from docs/en/
         if: steps.wiki.outputs.exists == 'true'
         run: node tools/docs/build-wiki.js wiki
 
-      - name: Commit and push
+      - name: 7. Commit and push
         if: steps.wiki.outputs.exists == 'true'
         working-directory: wiki
         run: |
@@ -79,8 +87,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then
-            echo "La Wiki ya está al día."
+            echo "The wiki is already up to date."
             exit 0
           fi
-          git commit -m "Sincronizada desde docs/ (${GITHUB_SHA::8})"
+          git commit -m "Synced from docs/en/ (${GITHUB_SHA::8})"
           git push

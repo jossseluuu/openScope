@@ -1,8 +1,18 @@
+# =============================================================================== #
+#                       Issue template chooser configuration                      #
+# =============================================================================== #
+#  Blank issues are disabled: every issue starts from one of the templates.      #
+#  Security problems are NOT reported as issues: see .github/SECURITY.md.        #
+# =============================================================================== #
+
 blank_issues_enabled: false
 contact_links:
-  - name: Documentación
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/jossseluuu/openScope/security/advisories/new
+    about: Report it privately. Please do not open a public issue for security problems.
+  - name: 📖 Documentation (English / Español)
     url: https://jossseluuu.github.io/openScope/docs/
-    about: Antes de abrir una issue, revisa la documentación del simulador, de los aeropuertos y de los bots.
-  - name: Simulador en línea
+    about: Check the documentation of the simulator, the airports and the bots before opening an issue.
+  - name: ✈️ Online simulator
     url: https://jossseluuu.github.io/openScope/
-    about: Versión publicada de la rama main, para comprobar si el problema sigue ocurriendo.
+    about: Published build of the main branch, to check whether the problem still happens.

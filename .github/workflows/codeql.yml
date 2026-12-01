@@ -1,0 +1,63 @@
+# =============================================================================== #
+#                     Workflow: CodeQL security analysis                          #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Static security analysis of the JavaScript (simulator, tools) and Python    #
+#     (bots) code. Findings appear in Security → Code scanning.                  #
+# =============================================================================== #
+#  When it runs:                                                                  #
+#     Pull requests and pushes to main and develop, and every Monday.             #
+# =============================================================================== #
+
+name: CodeQL
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+  pull_request:
+    branches:
+      - main
+      - develop
+  schedule:
+    - cron: "30 4 * * 1"
+  workflow_dispatch:
+
+concurrency:
+  group: codeql-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  analyze:
+    name: Analyze (${{ matrix.language }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [javascript-typescript, python]
+    steps:
+      - name: 1. Checkout code
+        uses: actions/checkout@v5
+
+      - name: 2. Initialize CodeQL
+        uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          # generated and vendored code is not ours to analyze
+          config: |
+            paths-ignore:
+              - public
+              - node_modules
+              - coverage
+              - "**/*.min.js"
+
+      - name: 3. Analyze
+        uses: github/codeql-action/analyze@v4
+        with:
+          category: /language:${{ matrix.language }}

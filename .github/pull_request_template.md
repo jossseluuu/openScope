@@ -1,42 +1,70 @@
-## Descripción
+<!--
+  Thanks for contributing! Pull requests go to the `develop` branch (main only receives verified releases).
+  Fill in what applies and delete what does not. See CONTRIBUTING.md.
+-->
 
-<!-- Qué cambia y por qué. -->
+## 1. Summary
 
-Resuelve #
+<!-- What changes, in one or two sentences. -->
 
-## Tipo de cambio
+## 2. Motivation
 
-- [ ] Corrección de error
-- [ ] Funcionalidad nueva
-- [ ] Aeropuerto nuevo o actualizado
-- [ ] Bots
-- [ ] Documentación
-- [ ] CI / herramientas
-- [ ] Refactorización sin cambio de comportamiento
+<!-- Which problem it solves or which need it covers. -->
 
-## Lista de comprobación
+Closes #
 
-- [ ] Tests nuevos o actualizados, y `npm test` pasa
-- [ ] Sin errores nuevos de ESLint en las líneas cambiadas
-- [ ] Si toca aeropuertos: validador sin errores y vuelo headless (`tools/sim/check-airports.js`)
-- [ ] Documentación actualizada (y diagramas Mermaid si cambia la arquitectura)
-- [ ] Entrada en `CHANGELOG.md`
-- [ ] Si añade reglas o constantes: entrada en la hoja de especificaciones
+## 3. Type of change
 
-## Bots
+- [ ] 🐛 Bug fix
+- [ ] ✨ New feature
+- [ ] 🛬 New or updated airport
+- [ ] 🤖 Bots
+- [ ] ♻️ Refactor with no behaviour change
+- [ ] ⚡ Performance
+- [ ] 📚 Documentation
+- [ ] 🧪 Tests
+- [ ] 🔧 CI / tools / configuration
 
-- [ ] Este cambio **no** afecta al comportamiento de las aeronaves ni de los bots
-- [ ] Cambia la observación (`BotApi`, `featureEncoder.js`) o las acciones (`actionSpace.js`): versión de features subida y Bot B marcado para reentrenar
+## 4. Changes
 
-Si afecta al motor o a los bots, resultados del protocolo de 30 episodios (semillas 4-9 × LEMD N, LEMD S, EDDM, LEMG, KLAX):
+-
+-
 
-| Métrica | Antes | Después |
+## 5. Technical notes
+
+<!-- Relevant decisions and alternatives considered. -->
+
+## 6. Checks
+
+- [ ] `npm test` passes, with new or updated tests
+- [ ] No new ESLint errors on the changed lines
+- [ ] Airports: `npm run validate:assets` and `npm run test:headless` pass
+- [ ] Engine or bots: `npm run test:bots` (results below)
+- [ ] Documentation updated in **both** languages (`docs/en` and `docs/es`); `npm run docs:check` passes
+- [ ] Entry in `CHANGELOG.md`
+- [ ] New rules or constants: entry in the specification sheet
+
+## 7. Bots
+
+- [ ] This change does **not** affect the behaviour of the aircraft or the bots
+- [ ] It changes the observation (`BotApi`, `featureEncoder.js`) or the actions (`actionSpace.js`): feature version bumped and Bot B flagged for retraining
+
+If it affects the engine or the bots, results of the 30-episode protocol (seeds 4-9 × LEMD N, LEMD S, EDDM, LEMG, KLAX):
+
+| Metric | Before | After |
 |---|---|---|
-| Puntuación total | | |
-| Aterrizajes | | |
-| Pérdidas de separación | | |
+| Total score | | |
+| Landings | | |
+| Separation losses | | |
 | Tier 0 | | |
 
-## Capturas
+## 8. Screenshots
 
-<!-- Si cambia la interfaz. -->
+<!-- If the interface changes. -->
+
+## 9. Before requesting a review
+
+- [ ] The pull request targets `develop`
+- [ ] No temporary files, credentials or personal data are included
+- [ ] I reviewed my own diff
+- [ ] I agree that my contribution is released under the project's license (Apache-2.0, see NOTICE)

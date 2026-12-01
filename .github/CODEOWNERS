@@ -1,0 +1,15 @@
+# =============================================================================== #
+#                                  Code owners                                    #
+# =============================================================================== #
+#  The owners below are asked to review every pull request that touches the      #
+#  matching paths. The last matching pattern wins.                               #
+# =============================================================================== #
+
+# Default owner of everything
+*                       @jossseluuu
+
+# Licensing and project governance
+/LICENSE                @jossseluuu
+/LICENSE-MIT            @jossseluuu
+/NOTICE                 @jossseluuu
+/.github/               @jossseluuu

@@ -1,9 +1,17 @@
-name: nightly
+# =============================================================================== #
+#                          Workflow: Nightly checks                               #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Long checks that do not fit in every pull request:                          #
+#    - every enabled airport in the headless simulator;                           #
+#    - regression of Bots A and C with the full protocol (30 episodes of 60 min) #
+#      compared with bots/baselines/. If a bot gets worse, an issue is opened.   #
+# =============================================================================== #
+#  When it runs:                                                                  #
+#     Every day at 03:00 UTC on the default branch, and manually.                 #
+# =============================================================================== #
 
-# Comprobaciones largas que no caben en cada pull request:
-# - todos los aeropuertos activos en el simulador headless;
-# - regresión de los bots A y C con el protocolo completo (30 episodios de 60 min cada uno),
-#   comparada con bots/baselines/. Si un bot empeora, abre una issue.
+name: Nightly
 
 on:
   schedule:
@@ -16,37 +24,37 @@ permissions:
 
 jobs:
   airports:
-    name: Todos los aeropuertos (headless, 20 min)
+    name: All airports (headless, 20 min)
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
-      - name: Checkout code
+      - name: 1. Checkout code
         uses: actions/checkout@v5
 
-      - name: Use Node.js 24
+      - name: 2. Use Node.js 24
         uses: actions/setup-node@v5
         with:
           node-version: 24
           cache: npm
 
-      - name: Install dependencies
+      - name: 3. Install dependencies
         run: npm install --no-audit --no-fund
 
-      - name: Fly every enabled airport
+      - name: 4. Fly every enabled airport
         run: node tools/sim/check-airports.js --minutes 20 --jobs 4 --strict | tee airports.txt
 
-      - name: Job summary
+      - name: 5. Job summary
         if: always()
         run: |
           {
-            echo "### Aeropuertos"
+            echo "### Airports"
             echo '```'
             tail -n 3 airports.txt
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
   regression:
-    name: Regresión del Bot ${{ matrix.bot }}
+    name: Bot ${{ matrix.bot }} regression
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -54,32 +62,32 @@ jobs:
       matrix:
         bot: [A, C]
     steps:
-      - name: Checkout code
+      - name: 1. Checkout code
         uses: actions/checkout@v5
 
-      - name: Use Node.js 24
+      - name: 2. Use Node.js 24
         uses: actions/setup-node@v5
         with:
           node-version: 24
           cache: npm
 
-      - name: Install dependencies
+      - name: 3. Install dependencies
         run: npm install --no-audit --no-fund
 
-      - name: Run the evaluation protocol
+      - name: 4. Run the evaluation protocol
         run: node tools/sim/regression.js --bot ${{ matrix.bot }} --jobs 4 --summary-file "$GITHUB_STEP_SUMMARY"
 
-      - name: Open an issue on regression
+      - name: 5. Open an issue on regression
         if: failure() && github.event_name == 'schedule'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          title="[Regresión] Bot ${{ matrix.bot }} empeora en el nightly"
-          # no abrir otra si ya hay una abierta
+          title="[Regression] Bot ${{ matrix.bot }} got worse in the nightly run"
+          # do not open another one if there is already one open
           if gh issue list --state open --search "$title in:title" --json number --jq '.[0].number' | grep -q .; then
             exit 0
           fi
           gh issue create \
             --title "$title" \
-            --label "area:bots" --label "tipo:bug" \
-            --body "El nightly del commit ${GITHUB_SHA::8} empeora frente a bots/baselines/bot${{ matrix.bot }}.json. Detalle: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+            --label "area: bots" --label "type: regression" --label "status: pending" \
+            --body "The nightly run of commit ${GITHUB_SHA::8} is worse than bots/baselines/bot${{ matrix.bot }}.json. Details: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
