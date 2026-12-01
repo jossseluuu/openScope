@@ -1,90 +1,171 @@
-[![ci](https://github.com/jossseluuu/openScope/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jossseluuu/openScope/actions/workflows/ci.yml)
-[![deploy-github-pages](https://github.com/jossseluuu/openScope/actions/workflows/pages.yml/badge.svg)](https://jossseluuu.github.io/openScope/)
-[![openScope upstream release](https://img.shields.io/github/v/release/openscope/openscope.svg?label=upstream)](https://github.com/openscope/openscope/releases)
-[![Slack Status](https://img.shields.io/badge/slack-join-yellow)](https://join.slack.com/t/openscopeatc/shared_invite/zt-g9wq2mch-B7Z9IltlgxgCBC2dBYPjiw)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE.md)
+<p align="center">
+  <img src="docs/en/images/brand/banner.jpg" alt="openScope fork: a radar scope over an airport with aircraft and their data tags" width="100%">
+</p>
 
-# openScope Air Traffic Control Simulator
+<h1 align="center">
+  <img src="docs/en/images/brand/logo.png" alt="" width="40" align="center">
+  openScope (fork) — air traffic control simulator with AI controllers
+</h1>
 
-## About this fork: AI air traffic controllers
+[![Tests](https://github.com/jossseluuu/openScope/actions/workflows/test.yml/badge.svg?branch=develop)](https://github.com/jossseluuu/openScope/actions/workflows/test.yml)
+[![Build](https://github.com/jossseluuu/openScope/actions/workflows/build.yml/badge.svg?branch=develop)](https://github.com/jossseluuu/openScope/actions/workflows/build.yml)
+[![Pages](https://github.com/jossseluuu/openScope/actions/workflows/pages.yml/badge.svg)](https://jossseluuu.github.io/openScope/)
+[![CodeQL](https://github.com/jossseluuu/openScope/actions/workflows/codeql.yml/badge.svg?branch=develop)](https://github.com/jossseluuu/openScope/actions/workflows/codeql.yml)
+[![License: Apache-2.0 AND MIT](https://img.shields.io/badge/license-Apache--2.0%20AND%20MIT-blue.svg)](NOTICE)
+[![Docs: EN | ES](https://img.shields.io/badge/docs-EN%20%7C%20ES-informational.svg)](https://jossseluuu.github.io/openScope/docs/)
+[![Fork of openScope](https://img.shields.io/badge/fork%20of-openscope%2Fopenscope-lightgrey.svg)](https://github.com/openscope/openscope)
 
-This fork adds AI controllers that run an entire airport (arrivals, approach,
-landing, taxi, takeoff and departure) using only the commands a human controller can
-give, under real ICAO, EASA and FAA separation rules. The documentation of the fork is
-in Spanish.
+**[▶ Play in the browser](https://jossseluuu.github.io/openScope/)** ·
+**[📖 Documentation](https://jossseluuu.github.io/openScope/docs/)** ·
+**[📖 Documentación en español](https://jossseluuu.github.io/openScope/docs/es/)** ·
+**[📝 Changelog](CHANGELOG.md)**
 
-- **Realism layer:** per-airport regulatory profiles, radar, wake turbulence and
-  parallel-approach separation, terrain clearance and minimum vectoring altitudes,
-  and squawk 7700 emergencies ([emergencias.md](docs/guia-jugador/emergencias.md)).
-- **New airports:** Madrid-Barajas (LEMD) and Málaga (LEMG), from the Spanish AIP
-  ([LEMD guide](docs/aeropuertos/guias/lemd.md),
-  [LEMG guide](docs/aeropuertos/guias/lemg.md)).
-- **Headless simulator:** deterministic and faster than real time, driven from Python
-  as a Gymnasium-style environment ([tools/sim](tools/sim/README.md)).
-- **Bot A**, expert rules and metaheuristics ([bot-a.md](docs/bots/bot-a.md)).
-- **Bot B**, reinforcement learning with PPO, exported to ONNX for the browser
-  ([bot-b.md](docs/bots/bot-b.md)).
-- **Bot C**, specialist agents with supervisors that audit every instruction
-  ([bot-c.md](docs/bots/bot-c.md)).
-- Training guide: [bot-training.md](docs/bots/entrenamiento.md); shared reference:
-  [bot-information.md](docs/bots/informacion.md).
+An HTML5 air traffic control simulator where **AI controllers run an entire airport** — arrivals, approach,
+landing, taxi, takeoff and departure — using only the instructions a human controller can give, under real
+ICAO, EASA and FAA separation rules. Airports are built from the current AIP.
 
-In the game, type `bot a`, `bot b` or `bot c` in the command bar to hand control to a
-bot, and `bot off` to take it back.
+> [!NOTE]
+> This is an **independent fork of [openScope](https://github.com/openscope/openscope)**, created by Jon Ross and
+> the openScope community. It is not the official project and its authors do not endorse it. Origin and
+> licensing: [NOTICE](NOTICE).
 
----
+![Bot A controlling Madrid-Barajas (LEMD) in north configuration](docs/en/images/screenshots/lemd-bot-a.png)
+<sub>Bot A in control of Madrid-Barajas (LEMD), north configuration. Its instructions appear in the log at the bottom left.</sub>
 
-Visit http://openscope.io to begin playing now!
+## Contents
 
-If you're just getting started, try the tutorial and see the [command reference](docs/guia-jugador/comandos.md) for a full list of commands you can use. For information on each airport, see the [airport guide](docs/aeropuertos/guias/airport-guide-directory.md).
+- [Features](#features)
+- [Screenshots](#screenshots)
+- [Getting started](#getting-started)
+- [The bots](#the-bots)
+- [Documentation](#documentation)
+- [Project layout](#project-layout)
+- [Contributing](#contributing)
+- [Security, conduct and privacy](#security-conduct-and-privacy)
+- [Citing](#citing)
+- [Credits and license](#credits-and-license)
 
-Feel free to [join us on slack](https://join.slack.com/t/openscopeatc/shared_invite/zt-g9wq2mch-B7Z9IltlgxgCBC2dBYPjiw) if you have questions, comments or would like to contribute to the project. We can then add you to the organization so you can begin committing to this repo.
+## Features
 
----
+- **Three AI controllers** that only use the player's commands — no shortcuts:
+  - **Bot A**: expert rules and metaheuristics, tuned with CMA-ES.
+  - **Bot B**: reinforcement learning (PPO), exported to ONNX to run in the browser.
+  - **Bot C**: specialist agents (inbound, ILS, tower, departures, separation) with supervisors that audit
+    every instruction.
+- **Realism layer**: per-airport regulatory profiles (EASA/RECAT-EU, FAA, ICAO), radar and wake turbulence
+  separation, parallel approaches, terrain and minimum vectoring altitudes, squawk 7700 emergencies.
+- **Safety nets**: STCA, TCAS II (TA/RA), MSAW and APW.
+- **Dynamic weather**: layered wind with gusts and runway changes, fog and low visibility procedures, moving
+  thunderstorms, `metar` and `atis` commands.
+- **Airports from the current AIP**: Madrid-Barajas (LEMD), Málaga (LEMG), Palma (LEPA), Barcelona (LEBL),
+  Bilbao (LEBB), Paris-CDG (LFPG), plus EHAM, WSSS and VHHH rebuilt from scratch — and 70+ airports inherited
+  from openScope.
+- **Copilot, voice and natural language**: delegate aircraft or whole sectors, speak commands (English and
+  Spanish) or type them in plain language.
+- **Headless simulator**: deterministic and faster than real time, driven from Python as a Gymnasium-style
+  environment for training and evaluation.
+- **Auditable**: a live audit page shows every aircraft, every bot decision and every point of the score.
 
-## Developer Quick Start
+## Screenshots
 
-_Prerequisites: In order to successfully complete this quick start, you will need to have the following installed locally:_
+| Bot A at Madrid-Barajas | Live bot audit |
+|---|---|
+| ![Bot A controlling LEMD](docs/en/images/screenshots/lemd-bot-a.png) | ![Bot audit page](docs/en/images/screenshots/bot-audit.png) |
+| The radar scope with Bot A in control. | The audit page (`audit` command): aircraft, decisions, supervision, score and spawns. |
 
-- [Git](https://git-scm.com/downloads)
-- [Node](https://nodejs.org/en/download/)
+## Getting started
 
-_Installation directions are beyond the scope of this document.  Instead, search the [Google](http://google.com).  Installing these two packages has been written about ad-nauseum._
+**Just play:** open <https://jossseluuu.github.io/openScope/>. New to ATC? Start the tutorial from the menu and
+read the [command reference](https://jossseluuu.github.io/openScope/docs/guia-jugador/comandos/).
 
-From a terminal (or GitBash for Windows users), run the following commands:
-
-1. `git clone https://github.com/openscope/openscope.git`
-1. `cd openscope`
-1. `npm install`
-1. `npm run build`
-1. `npm run start`
-
-Once that finishes doing its thing, you should see something close to the following in the terminal:
+**Run it locally** — requirements: [Git](https://git-scm.com/downloads) and [Node.js](https://nodejs.org/) 22 or later.
 
 ```bash
-> node ./public/assets/scripts/server/index.js
-
-Listening on PORT 3003
+git clone https://github.com/jossseluuu/openScope.git
+cd openScope
+npm install
+npm run build
+npm run start      # http://localhost:3003
 ```
 
-Success!!
+Useful scripts:
 
-You you do not see this message and are having trouble getting set up, please join us on [Slack](https://join.slack.com/t/openscopeatc/shared_invite/zt-g9wq2mch-B7Z9IltlgxgCBC2dBYPjiw) and someone will be able to troubleshoot with you.
+| Command | What it does |
+|---|---|
+| `npm test` | Unit tests (AVA) with coverage |
+| `npm run test:headless` | Flies Bot A at 5 reference airports in the headless simulator |
+| `npm run test:bots` | Quick bot regression against the baselines |
+| `npm run test:e2e` | Browser test (Playwright, needs `npm run build`) |
+| `npm run validate:assets` | Validates airports, aircraft and airlines |
+| `npm run docs:generate` | Regenerates the generated documentation pages (EN + ES) |
 
-For more information on the available tools, please view the [Tools Readme](tools/README.md).
+More tools: [tools/README.md](tools/README.md).
+
+## The bots
+
+In the game, type `bot a`, `bot b` or `bot c` in the command bar to hand control to a bot, and `bot off` to take
+it back. Type `audit` to open the audit page.
+
+| Bot | Approach | Read more |
+|---|---|---|
+| Bot A | Expert rules + metaheuristics (CMA-ES tuning) | [bot-a](https://jossseluuu.github.io/openScope/docs/bots/bot-a/) |
+| Bot B | Reinforcement learning (PPO, imitation warm start), ONNX in the browser | [bot-b](https://jossseluuu.github.io/openScope/docs/bots/bot-b/) |
+| Bot C | Specialist agents with supervisors | [bot-c](https://jossseluuu.github.io/openScope/docs/bots/bot-c/) |
+
+They are evaluated with a fixed 30-episode protocol and judged by the total score
+([evaluation](https://jossseluuu.github.io/openScope/docs/bots/evaluacion/)).
+
+## Documentation
+
+The documentation is published in **English** (<https://jossseluuu.github.io/openScope/docs/>) and **Spanish**
+(<https://jossseluuu.github.io/openScope/docs/es/>), with a language selector on every page. Its sources are
+[`docs/en/`](docs/en/index.md) and [`docs/es/`](docs/es/index.md), with the same tree in both languages.
+
+| I want to… | Page |
+|---|---|
+| Play and learn the commands | [Commands](https://jossseluuu.github.io/openScope/docs/guia-jugador/comandos/), [scoring](https://jossseluuu.github.io/openScope/docs/guia-jugador/puntuacion/) |
+| Understand the engine | [Architecture](https://jossseluuu.github.io/openScope/docs/motor/arquitectura/) |
+| Look up a constant or a rule | [Specification sheet](https://jossseluuu.github.io/openScope/docs/especificacion/) |
+| Understand the bots | [Bots](https://jossseluuu.github.io/openScope/docs/bots/) |
+| Build or fix an airport | [Build an airport from the AIP](https://jossseluuu.github.io/openScope/docs/aeropuertos/crear-aeropuerto/) |
+| Contribute | [Testing](https://jossseluuu.github.io/openScope/docs/desarrollo/testing/), [CI/CD](https://jossseluuu.github.io/openScope/docs/desarrollo/ci/) |
+
+## Project layout
+
+```text
+assets/          airports, aircraft and airlines (JSON) and terrain
+bots/            Python side of the bots (training, evaluation), baselines and models
+docs/en, docs/es documentation (MkDocs), same tree in both languages
+src/             simulator source (client engine, templates, styles, local server)
+test/            unit tests (AVA) and browser tests (Playwright)
+tools/           build tasks, headless simulator, validators, documentation generators
+.github/         issue and PR templates, workflows, labels, security policy, code of conduct
+```
 
 ## Contributing
 
-We do not use forks. Instead, we add to add all contributors to the openScope organization. This way, we can keep all branches local to the organization, and use testing integrations on pull requests. If you are interested in contributing, _please message Erik Quinn or Nate Geslin on slack_ so you can be added to the organization.
+Contributions are welcome — code, airports, documentation, translations or testing. The workflow is a GitHub
+fork and a pull request against **`develop`**; no access request is needed. Read
+[CONTRIBUTING.md](CONTRIBUTING.md) for the process, checks and conventions, and open issues with the
+[templates](https://github.com/jossseluuu/openScope/issues/new/choose).
 
-We use the [GitFlow Branching Model](http://nvie.com/posts/a-successful-git-branching-model) for managing branches.  If you would like to contribute, you will be expected to use appropriate branch names based on this methodology (and we can help if you have questions).
+## Security, conduct and privacy
 
-Don't know Javascript?  That's cool, we're always looking for beta testers and/or airport contributors.  If you would like to add a new airport, or help update existing airports, please read the [Airport Format Documentation](docs/aeropuertos/formato-aeropuerto.md) and [Airport File Standards Documentation](docs/aeropuertos/estandares.md) to get up to speed on what is expected in that file.
+- **Security:** report vulnerabilities privately, see the [security policy](.github/SECURITY.md).
+- **Conduct:** everyone taking part follows the [code of conduct](.github/CODE_OF_CONDUCT.md).
+- **Privacy:** the game collects no personal data. Optional Google Analytics 4 is loaded only after the visitor
+  accepts cookies ([privacy and cookies](https://jossseluuu.github.io/openScope/docs/guia-jugador/privacidad/)).
 
-## Privacy Disclosures
+## Citing
 
-We use Google Analytics for gathering data about how our app is used. See [Event Tracking](docs/desarrollo/eventos.md) for more information.
+If you use this simulator or its bots in academic work, please cite it: GitHub's **"Cite this repository"**
+button uses [CITATION.cff](CITATION.cff).
 
-## License
+## Credits and license
 
-[MIT License](LICENSE.md)
+openScope was created by Jon Ross in 2014 and maintained by Erik Quinn, Nate Geslin and many other contributors.
+Their work is the foundation of this project, and its full history is kept in this repository.
+
+- Code that comes from openScope: **MIT License** — [LICENSE-MIT](LICENSE-MIT).
+- Changes and new code of this fork: **Apache License 2.0** — [LICENSE](LICENSE).
+- Details, origin and attribution: [NOTICE](NOTICE).
