@@ -5,23 +5,14 @@ import { TRACKABLE_EVENT } from './constants/trackableEvents';
  *
  * Exported as a singleton
  *
+ * Analytics is optional: `window.gtag` only exists when the build sets GA_MEASUREMENT_ID
+ * (tools/tasks/buildMarkup.js) AND the visitor has accepted cookies (src/templates/layout.hbs).
+ * Consent can arrive after this singleton is created, so `gtag` is looked up on every call.
+ * Without it, every method is a silent no-op.
+ *
  * @class EventTracker
  */
 class EventTracker {
-    /**
-     * @for EventTracker
-     * @constructor
-     */
-    constructor() {
-        if (!this._isEnabled()) {
-            console.error('Event tracking is disabled because we couldn\'t find `gtag` on the window');
-
-            return;
-        }
-
-        this._gtag = window.gtag;
-    }
-
     // TODO: UiController.onToggleTerrain() and other toggle methods seem to be expecting a
     // different order to these arguments, possibly screwing up the way events are reported to GA
     /**
@@ -36,8 +27,6 @@ class EventTracker {
      */
     recordEvent(category, action, label, value = null) {
         if (!this._isEnabled()) {
-            console.error('Event tracking is disabled because we couldn\'t find `gtag` on the window');
-
             return;
         }
 
@@ -52,7 +41,7 @@ class EventTracker {
             event.value = value;
         }
 
-        return this._gtag('event', event.event_category, event);
+        return window.gtag('event', event.event_category, event);
     }
 
     /**
@@ -64,8 +53,6 @@ class EventTracker {
      */
     recordClickOnOutboundLink(url) {
         if (!this._isEnabled()) {
-            console.error('Event tracking is disabled because we couldn\'t find `gtag` on the window');
-
             return;
         }
 
@@ -76,7 +63,7 @@ class EventTracker {
             transport_type: 'beacon'
         };
 
-        return this._gtag('event', 'click', event);
+        return window.gtag('event', 'click', event);
     }
 
     /**

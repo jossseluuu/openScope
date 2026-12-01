@@ -10,7 +10,7 @@
         <meta property="Description" content="Free and open source air traffic control simulator"/>
         <meta property="og:title" content="openScope Air Traffic Control Simulator"/>
         <meta property="og:description" content="Free and open source air traffic control simulator"/>
-        <meta property="og:url" content="http://openscope.io" />
+        <meta property="og:url" content="https://jossseluuu.github.io/openScope/" />
         <meta property="og:locale" content="en_US" />
         <meta property="og:image" content="assets/images/thumb.png"/>
         <meta property="og:type" content="website" />
@@ -39,31 +39,141 @@
         {{#block "styles"}}
         <link rel="stylesheet" href="assets/style/main.min.css?={{version}}" />
         {{/block}}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-91575400-1"></script>
+        {{!--
+            Google Analytics 4 with cookie consent (docs/en/guia-jugador/privacidad.md, docs/en/desarrollo/eventos.md).
+            Only present when the build sets GA_MEASUREMENT_ID. Nothing from Google is loaded until the visitor
+            presses "Accept"; the choice is kept in localStorage and can be changed from "Cookie settings".
+        --}}
+        {{#if gaMeasurementId}}
+        <style>
+            .cookie-banner { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 10000;
+                width: min(640px, calc(100% - 32px)); box-sizing: border-box; padding: 14px 16px; border-radius: 6px;
+                background: #1d2733; color: #e8edf2; border: 1px solid #3c4b5c; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+                font: 13px/1.45 sans-serif; }
+            .cookie-banner[hidden] { display: none; }
+            .cookie-banner p { margin: 0 0 10px; }
+            .cookie-banner a { color: #8cc4ff; }
+            .cookie-banner-actions { display: flex; gap: 8px; justify-content: flex-end; }
+            .cookie-banner-actions button { min-width: 96px; padding: 6px 14px; border-radius: 4px; cursor: pointer;
+                border: 1px solid #8cc4ff; background: transparent; color: #e8edf2; font: inherit; }
+            .cookie-banner-actions button:hover, .cookie-banner-actions button:focus { background: #2b3a4b; }
+        </style>
         <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
+        (function () {
+            var GA_ID = '{{gaMeasurementId}}';
+            var STORAGE_KEY = 'openscope.cookieConsent';
 
-        gtag('config', 'UA-91575400-1');
+            function readChoice() {
+                try { return window.localStorage.getItem(STORAGE_KEY); } catch (error) { return null; }
+            }
+
+            function saveChoice(choice) {
+                try { window.localStorage.setItem(STORAGE_KEY, choice); } catch (error) { /* private mode: ask again next time */ }
+            }
+
+            function loadAnalytics() {
+                if (window.gtag) {
+                    return;
+                }
+
+                window.dataLayer = window.dataLayer || [];
+                window.gtag = function gtag() { window.dataLayer.push(arguments); };
+                window.gtag('js', new Date());
+                window.gtag('config', GA_ID);
+
+                var script = document.createElement('script');
+                script.async = true;
+                script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+                document.head.appendChild(script);
+            }
+
+            function deleteAnalyticsCookies() {
+                var host = window.location.hostname;
+                var domains = ['', host, '.' + host, '.' + host.split('.').slice(-2).join('.')];
+
+                document.cookie.split(';').forEach(function (cookie) {
+                    var name = cookie.split('=')[0].trim();
+
+                    if (name.indexOf('_ga') === 0) {
+                        domains.forEach(function (domain) {
+                            document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (domain ? '; domain=' + domain : '');
+                        });
+                    }
+                });
+            }
+
+            function showBanner() {
+                var banner = document.getElementById('cookie-banner');
+
+                if (banner) {
+                    banner.hidden = false;
+                }
+            }
+
+            window.openscopeCookieConsent = { show: showBanner };
+
+            if (readChoice() === 'granted') {
+                loadAnalytics();
+            }
+
+            document.addEventListener('DOMContentLoaded', function () {
+                var banner = document.getElementById('cookie-banner');
+                var settings = document.getElementById('js-cookie-settings');
+
+                banner.querySelector('[data-consent="granted"]').addEventListener('click', function () {
+                    saveChoice('granted');
+                    banner.hidden = true;
+                    loadAnalytics();
+                });
+
+                banner.querySelector('[data-consent="denied"]').addEventListener('click', function () {
+                    var wasGranted = readChoice() === 'granted';
+
+                    saveChoice('denied');
+                    banner.hidden = true;
+                    deleteAnalyticsCookies();
+
+                    // gtag.js is already running in this page: reload so it is gone
+                    if (wasGranted) {
+                        window.location.reload();
+                    }
+                });
+
+                if (settings) {
+                    settings.hidden = false;
+                    settings.addEventListener('click', function (event) {
+                        event.preventDefault();
+                        showBanner();
+                    });
+                }
+
+                if (readChoice() === null) {
+                    showBanner();
+                }
+            });
+        })();
         </script>
+        {{/if}}
     </head>
     <body>
         {{#block "body"}}
         {{/block}}
 
-        <script>
-            (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-            (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-            })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+        {{#if gaMeasurementId}}
+        <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+            <p>
+                We would like to use Google Analytics cookies to learn which airports and features are used.
+                Nothing is loaded unless you accept, and you can change your mind at any time from
+                <strong>Cookie settings</strong>.
+                <a href="https://jossseluuu.github.io/openScope/docs/guia-jugador/privacidad/" target="_blank" rel="noopener">Privacy and cookies</a>
+            </p>
+            <div class="cookie-banner-actions">
+                <button type="button" data-consent="denied">Reject</button>
+                <button type="button" data-consent="granted">Accept</button>
+            </div>
+        </div>
+        {{/if}}
 
-            ga('create', 'UA-57858722-1', 'auto');
-            ga('create', 'UA-91575400-1', { 'name': 'openscope' });
-
-            ga('send', 'pageview');
-            ga('openscope.send', 'pageview', location.host);
-        </script>
         <script>
             window.GLOBAL = {
                 VERSION: '{{version}}'
