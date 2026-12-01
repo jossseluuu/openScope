@@ -82,7 +82,8 @@ const SPAWN_METHOD = {
  * }
  * ```
  * additional information on `spawnPatterns` can be found in the
- * [spawnPatternReadme](https://github.com/openscope/openscope/tree/develop/documentation/spawnPatternReadme.md)
+ * [spawn patterns](https://jossseluuu.github.io/openScope/docs/aeropuertos/spawn-patterns/)
+ * (source: docs/en/aeropuertos/spawn-patterns.md)
  *
  * @class SpawnPatternModel
  * @extends BaseModel
