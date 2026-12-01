@@ -7,7 +7,7 @@ Usage (from the repo root):
 
 The folder must contain, from https://www.ais.gov.hk/eaip_20261029/2026-12-24-000000/html/eAIP/:
 VH-AD-2-VHHH-en-US.html and VH-ENR-4.4-en-US.html saved as ad2.html and enr44.html.
-See docs/aeropuertos/crear-aeropuerto.md.
+See docs/en/aeropuertos/crear-aeropuerto.md.
 
 The SID and STAR charts of Hong Kong are images: there is no text to extract. The legs below were
 transcribed by hand from the "FMC Database Coding Reference" table printed on the back of each chart

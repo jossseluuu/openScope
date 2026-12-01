@@ -1,21 +1,38 @@
-# Actualizaciones automáticas.
-# - GitHub Actions: semanal.
-# - npm: solo avisos de seguridad (las dependencias del motor son antiguas y se actualizan a mano),
-#   por eso open-pull-requests-limit es 0 para las actualizaciones de versión normales.
+# =============================================================================== #
+#                        Dependabot: automatic updates                            #
+# =============================================================================== #
+#  - GitHub Actions: weekly version updates.                                      #
+#  - npm and pip: security alerts only. The engine dependencies are old and are  #
+#    updated by hand, so regular version updates are disabled (limit 0).         #
+#  Pull requests target develop, like every other change.                        #
+# =============================================================================== #
+
 version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
+    target-branch: develop
     schedule:
       interval: weekly
     labels:
-      - "area:ci"
+      - "area: ci"
       - "dependencies"
 
   - package-ecosystem: npm
     directory: /
+    target-branch: develop
     schedule:
       interval: weekly
     open-pull-requests-limit: 0
     labels:
+      - "dependencies"
+
+  - package-ecosystem: pip
+    directory: /bots/python
+    target-branch: develop
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    labels:
+      - "area: bots"
       - "dependencies"

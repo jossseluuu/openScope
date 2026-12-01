@@ -1,0 +1,138 @@
+# =============================================================================== #
+#                     Issue template: Feature request (02)                        #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Propose new features or extensions of the simulator, the bots or the       #
+#     tools.                                                                      #
+# =============================================================================== #
+#  Use it for:                                                                    #
+#    - New engine features (procedures, safety nets, weather...).                 #
+#    - New bot capabilities or strategies.                                        #
+#    - New commands, interface improvements, new tools.                           #
+#  New or rebuilt airports have their own template (03).                         #
+# =============================================================================== #
+
+name: "✨ Feature request"
+description: "Propose something new for the simulator, the bots or the tools."
+title: "[FEATURE] "
+labels:
+  - "type: feature"
+  - "status: pending"
+
+body:
+
+  - type: markdown
+    attributes:
+      value: |
+        ## ✨ Feature request
+
+        Describe the need first, then the solution. If it is based on real regulations (ICAO, EASA, FAA, AIP),
+        cite the source.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: What is missing or done wrong today? Describe the problem, not only the solution.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: How it should work, in detail.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      multiple: true
+      options:
+        - Simulation engine
+        - Bots
+        - Airports
+        - Weather
+        - User interface
+        - Headless simulator / tools
+        - CI / infrastructure
+        - Documentation
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_cases
+    attributes:
+      label: Use cases
+      placeholder: |
+        - As a player, I want ...
+        - As a bot developer, I want ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Verifiable conditions to consider the feature done.
+      placeholder: |
+        - [ ] The simulator ...
+        - [ ] A test checks that ...
+        - [ ] The documentation (EN + ES) explains ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: observation
+    attributes:
+      label: Does it change what the bots observe or their actions?
+      description: If it changes BotApi, featureEncoder.js or actionSpace.js, Bot B will need retraining.
+      options:
+        - "No"
+        - "Yes"
+        - Not sure
+    validations:
+      required: true
+
+  - type: input
+    id: rules
+    attributes:
+      label: Affected rules
+      description: Identifiers from the specification sheet, if any.
+      placeholder: SEP-002, WAK-003
+
+  - type: textarea
+    id: technical
+    attributes:
+      label: Technical considerations
+      description: Dependencies, constraints, alternatives considered.
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Proposed priority
+      options:
+        - Critical
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: Regulations, charts, papers, related issues.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked that this feature does not exist yet and that there is no open issue about it.
+          required: true
+        - label: I described verifiable acceptance criteria.
+          required: false

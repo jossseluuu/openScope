@@ -1,7 +1,18 @@
-name: release
+# =============================================================================== #
+#                         Workflow: GitHub release                                #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     When a version tag (v*, e.g. v7.0.0) is pushed, builds the simulator and    #
+#     creates a GitHub release with the build (ZIP of public/) and, as release    #
+#     notes, the section of CHANGELOG.md for that version.                        #
+# =============================================================================== #
+#  How to release (see CONTRIBUTING.md, "Releases"):                              #
+#    1. Merge develop into main once every check is green.                        #
+#    2. Set the version in package.json and the date in CHANGELOG.md.            #
+#    3. git tag -a vX.Y.Z -m "vX.Y.Z" && git push origin vX.Y.Z                    #
+# =============================================================================== #
 
-# Al subir un tag v* (p. ej. v6.30.0) crea una release de GitHub con la build del simulador (ZIP de
-# public/) y, como notas, la sección de CHANGELOG.md de esa versión si existe.
+name: Release
 
 on:
   push:
@@ -13,39 +24,40 @@ permissions:
 
 jobs:
   release:
+    name: Create release
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
+      - name: 1. Checkout code
         uses: actions/checkout@v5
 
-      - name: Use Node.js 24
+      - name: 2. Use Node.js 24
         uses: actions/setup-node@v5
         with:
           node-version: 24
           cache: npm
 
-      - name: Install dependencies
+      - name: 3. Install dependencies
         run: npm install --no-audit --no-fund
 
-      - name: Build application
+      - name: 4. Build application
         run: npm run build
 
-      - name: Package build
+      - name: 5. Package build
         run: (cd public && zip -qr "../openscope-${GITHUB_REF_NAME}.zip" .)
 
-      - name: Extract release notes from CHANGELOG.md
+      - name: 6. Extract release notes from CHANGELOG.md
         run: |
           version="${GITHUB_REF_NAME#v}"
-          # sección que empieza en "# <versión> (...)" y acaba en el siguiente encabezado de versión ("# ")
+          # section that starts at "# <version> (...)" and ends at the next version heading ("# ")
           awk -v v="$version" '
             /^# / { if (found) exit; if (index($0, v)) { found = 1; next } }
             found { print }
           ' CHANGELOG.md > notes.md
           if [ ! -s notes.md ]; then
-            echo "Release ${GITHUB_REF_NAME}. Ver CHANGELOG.md." > notes.md
+            echo "Release ${GITHUB_REF_NAME}. See CHANGELOG.md." > notes.md
           fi
 
-      - name: Create GitHub release
+      - name: 7. Create GitHub release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh release create "$GITHUB_REF_NAME" "openscope-${GITHUB_REF_NAME}.zip" --title "$GITHUB_REF_NAME" --notes-file notes.md

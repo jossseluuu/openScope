@@ -1,0 +1,175 @@
+# =============================================================================== #
+#                       Issue template: Bug report (01)                           #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Report errors, unexpected behaviour and failures of the simulator, an       #
+#     airport, a bot or the tools.                                                #
+# =============================================================================== #
+#  Use it for:                                                                    #
+#    - Runtime errors and crashes (browser console, headless simulator).          #
+#    - Wrong results (scoring, separation, aircraft behaviour).                   #
+#    - Build and test failures.                                                   #
+#    - Airport data that the engine reads wrongly.                                #
+#  A bot that scores worse than before has its own template (04).               #
+# =============================================================================== #
+
+name: "🐛 Bug report"
+description: "Something in the simulator, an airport, a bot or the tools does not work as it should."
+title: "[BUG] "
+labels:
+  - "type: bug"
+  - "status: pending"
+
+body:
+
+  - type: markdown
+    attributes:
+      value: |
+        ## 🐛 Bug report
+
+        Thanks for reporting. The more specific the report, the sooner it can be reproduced.
+        If the bug depends on randomness, the **seed** and the **airport** make it possible to replay exactly the same game.
+        Please check first that there is no open issue about the same problem.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happens
+      description: Explain the problem and in which circumstances it appears.
+      placeholder: "When Bot A is active at LEMD with wind 180/15, arrivals..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Load LEMD with wind 180/15
+        2. Enable Bot A (`bot a`)
+        3. Wait until ...
+        4. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What happened instead, and how it differs from what you expected.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Simulation engine (aircraft, separation, scoring)
+        - Bots (A, B, C, copilot, shield)
+        - Airport data
+        - Weather
+        - User interface
+        - Headless simulator / tools
+        - Build / tests / CI
+        - Documentation site
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: airport
+    attributes:
+      label: Airport
+      description: ICAO code, if the bug happens at a specific airport.
+      placeholder: LEMD
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Game mode
+      options:
+        - Manual (player)
+        - Bot A
+        - Bot B
+        - Bot C
+        - Copilot
+        - Headless (tools/sim)
+        - Not applicable
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tower
+    attributes:
+      label: Tower control
+      description: The "Tower Control" option in the game menu.
+      options:
+        - System Controlled (browser default)
+        - User
+        - Not sure
+        - Not applicable
+
+  - type: input
+    id: seed
+    attributes:
+      label: Seed
+      description: If known (headless, run-bot or URL).
+      placeholder: "4"
+
+  - type: input
+    id: environment
+    attributes:
+      label: Browser / OS / Node version
+      placeholder: "Chrome 131 on Windows 11 / Node 24 on Ubuntu 24.04"
+
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Version published on GitHub Pages, or the commit hash if you run it locally.
+      placeholder: "v7.0.0 or a1b2c3d"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and error messages
+      description: Browser console (F12 → Console, messages in red), score log, run-bot summary or stack traces.
+      render: text
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or other evidence
+      description: Drag images or videos here.
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Critical - the simulator cannot be used
+        - High - an important feature does not work
+        - Medium - there is a workaround
+        - Low - limited impact
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked that there is no open issue about the same problem.
+          required: true
+        - label: I can reproduce the bug (or I explained why I cannot).
+          required: false
+        - label: I removed any personal or sensitive information from the logs and screenshots.
+          required: true

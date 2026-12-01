@@ -295,7 +295,7 @@ export default class ProcedureModel {
         if (!_isArray(this._draw[0])) {
             throw new TypeError(`Invalid data set in draw segment of the ${this._icao} procedure. Expected a 2D ` +
                 'array: `[[FIXXA, FIXXB*], [FIXXC, FIXXD*]]`. Please see airport documentation for more information ' +
-                '(https://github.com/openscope/openscope/blob/develop/documentation/airport-format.md#sids).');
+                '(https://jossseluuu.github.io/openScope/docs/aeropuertos/formato-aeropuerto/#sids).');
         }
 
         const entryFixNames = this._getFixNamesFromEntries();
@@ -531,7 +531,7 @@ export default class ProcedureModel {
      */
     _getFixNamesFromDraw() {
         const drawFixNames = this._draw.reduce((fixList, lineSegment) => fixList.concat(lineSegment));
-        const drawFixNamesWithoutAsterisks = drawFixNames.map((fixName) => fixName.replace('*', ''));
+        const drawFixNamesWithoutAsterisks = drawFixNames.map((fixName) => fixName.replace(/\*/g, ''));
 
         return drawFixNamesWithoutAsterisks;
     }

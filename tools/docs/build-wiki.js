@@ -1,8 +1,9 @@
 /* eslint-disable no-console, import/no-extraneous-dependencies */
 /**
- * Builds the GitHub Wiki from docs/ (the single source, see docs/adr/0001-docs-as-code.md).
+ * Builds the GitHub Wiki from the English docs, docs/en/ (the single source, see docs/en/adr/0001-docs-as-code.md).
+ * The Spanish docs (docs/es/) are published on the website under /docs/es/; the Wiki footer links to them.
  *
- * The Wiki is flat: `docs/bots/razonamiento.md` becomes the page `bots-razonamiento`, `docs/index.md`
+ * The Wiki is flat: `docs/en/bots/razonamiento.md` becomes the page `bots-razonamiento`, `docs/en/index.md`
  * becomes `Home`. Relative links and images are rewritten, MkDocs-only syntax (admonitions, attribute
  * lists) is turned into plain Markdown, and `_Sidebar.md` is built from the `nav` of mkdocs.yml. Every page
  * gets a note saying it is generated.
@@ -17,7 +18,7 @@ const path = require('path');
 const yaml = require('js-yaml');
 
 const ROOT = path.join(__dirname, '..', '..');
-const DOCS = path.join(ROOT, 'docs');
+const DOCS = path.join(ROOT, 'docs', 'en');
 const REPOSITORY_URL = 'https://github.com/jossseluuu/openScope';
 
 /**
@@ -109,8 +110,8 @@ function rewriteLinks(text, relativePath) {
             return `${bang}[${label}](${pageName(resolved)}${hash})`;
         }
 
-        // something outside docs/ (source files, other folders): link to the repository
-        const repositoryPath = path.posix.normalize(path.posix.join('docs', directory, file));
+        // something outside docs/en/ (source files, other folders): link to the repository
+        const repositoryPath = path.posix.normalize(path.posix.join('docs/en', directory, file));
 
         return `${bang}[${label}](${REPOSITORY_URL}/blob/main/${repositoryPath}${hash})`;
     });
@@ -165,8 +166,8 @@ function main() {
     files.forEach((file) => {
         const relativePath = toPosix(path.relative(DOCS, file));
         const body = rewriteLinks(plainMarkdown(fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n')), relativePath);
-        const note = `> Página generada desde [\`docs/${relativePath}\`](${REPOSITORY_URL}/blob/main/docs/${relativePath}). ` +
-            'No la edites aquí: los cambios se pierden en la siguiente sincronización.\n\n';
+        const note = `> Page generated from [\`docs/en/${relativePath}\`](${REPOSITORY_URL}/blob/main/docs/en/${relativePath}). ` +
+            'Do not edit it here: changes are lost on the next sync.\n\n';
 
         fs.writeFileSync(path.join(wikiDirectory, `${pageName(relativePath)}.md`), note + body);
     });
@@ -179,9 +180,10 @@ function main() {
 
     fs.writeFileSync(path.join(wikiDirectory, '_Sidebar.md'), `${sidebar(readNav()).join('\n')}\n`);
     fs.writeFileSync(path.join(wikiDirectory, '_Footer.md'),
-        `Generada desde [docs/](${REPOSITORY_URL}/tree/main/docs) · ` +
-        '[Versión web](https://jossseluuu.github.io/openScope/docs/)\n');
-    console.log(`${files.length} páginas escritas en ${wikiDirectory}`);
+        `Generated from [docs/en/](${REPOSITORY_URL}/tree/main/docs/en) · ` +
+        '[Website](https://jossseluuu.github.io/openScope/docs/) · ' +
+        '[Documentación en español](https://jossseluuu.github.io/openScope/docs/es/)\n');
+    console.log(`${files.length} pages written to ${wikiDirectory}`);
 }
 
 main();

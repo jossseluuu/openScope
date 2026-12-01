@@ -1,0 +1,82 @@
+# =============================================================================== #
+#              Issue template: Refactoring / technical debt (08)                  #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Improve the internal quality of the code without changing its behaviour.   #
+# =============================================================================== #
+#  Use it for:                                                                    #
+#    - Duplicated code, coupling, complexity, readability.                        #
+#    - Outdated dependencies or build tooling.                                    #
+#    - Performance improvements that keep the results identical.                  #
+# =============================================================================== #
+
+name: "♻️ Refactoring / technical debt"
+description: "Improve design, quality or maintainability without changing behaviour."
+title: "[REFACTOR] "
+labels:
+  - "type: refactor"
+  - "status: pending"
+
+body:
+
+  - type: markdown
+    attributes:
+      value: |
+        ## ♻️ Refactoring
+
+        The current behaviour must be kept unless a change is documented explicitly. For the engine and the bots,
+        "the same behaviour" means the same results in the deterministic headless simulator and the bot regression.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Current problem
+    validations:
+      required: true
+
+  - type: textarea
+    id: code
+    attributes:
+      label: Affected code
+      description: Classes, functions and files.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of debt
+      options:
+        - Duplicated code
+        - High coupling / low cohesion
+        - Excessive complexity
+        - Readability
+        - Performance
+        - Dependencies / tooling
+        - Architecture
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+    validations:
+      required: true
+
+  - type: textarea
+    id: tests
+    attributes:
+      label: Regression checks
+      description: Which tests show that behaviour does not change (npm test, test:headless, test:bots...).
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - High
+        - Medium
+        - Low
+        - To be decided

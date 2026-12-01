@@ -8,7 +8,7 @@ Usage (from the repo root):
 The SID, STAR and approach charts of LEBB are only published in Spanish (`..._es.pdf`); their WPT
 COORD and tabular description tables are bilingual, so they are read the same way. The folder
 must contain LE_AD_2_LEBB_{SID_2,SID_4,STAR_1,STAR_2,IAC_*}_es.raw, LE_ENR_4_1_en.raw and
-LE_ENR_4_4_en.raw. See docs/aeropuertos/crear-aeropuerto.md.
+LE_ENR_4_4_en.raw. See docs/en/aeropuertos/crear-aeropuerto.md.
 
 Written by hand, with their source:
 - runways and ILS (AD 2.12, AD 2.19); the AIP gives no preferential runway for IFR, so there is

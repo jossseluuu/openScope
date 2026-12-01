@@ -2,7 +2,7 @@
     "$schema": "https://json-schema.org/draft/2019-09/schema",
     "$id": "https://openscope.io/schema/airline.schema.json",
     "title": "Aerolínea de openScope (assets/airlines/<icao>.json)",
-    "description": "Escrito a partir de lo que lee AirlineModel. Ver docs/motor/formato-aerolinea.md.",
+    "description": "Escrito a partir de lo que lee AirlineModel. Ver docs/en/motor/formato-aerolinea.md.",
     "type": "object",
     "additionalProperties": false,
     "required": [

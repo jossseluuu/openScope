@@ -1,42 +1,136 @@
 /* eslint-disable no-console, import/no-extraneous-dependencies */
 /**
- * Generates the pages of the specification sheet (docs/especificacion/*.md) from its single
- * source, docs/especificacion/reglas.yaml.
+ * Generates the pages of the specification sheet, in Spanish and English, from its single source.
+ *
+ * - Source of truth (values, units, code, checks, status): docs/es/especificacion/reglas.yaml (Spanish text).
+ * - English text: docs/en/especificacion/reglas.en.yaml, keyed by domain and rule id. A rule or domain
+ *   without English text makes the script fail, so the two languages cannot drift apart.
+ * - Output: docs/es/especificacion/*.md and docs/en/especificacion/*.md
  *
  * Usage:
  *   node tools/docs/generate-spec.js           write the pages
- *   node tools/docs/generate-spec.js --check   exit 1 if any page is out of date (CI)
+ *   node tools/docs/generate-spec.js --check   exit 1 if any page is out of date or a translation is missing (CI)
  */
 const fs = require('fs');
 const path = require('path');
 const yaml = require('js-yaml');
 
 const ROOT = path.join(__dirname, '..', '..');
-const SPEC_DIR = path.join(ROOT, 'docs', 'especificacion');
+const DOCS = path.join(ROOT, 'docs');
+const SOURCE_FILE = path.join(DOCS, 'es', 'especificacion', 'reglas.yaml');
+const OVERLAY_FILE = path.join(DOCS, 'en', 'especificacion', 'reglas.en.yaml');
 const isCheck = process.argv.includes('--check');
 
-const PAGE_TITLES = {
-    'unidades-atmosfera': 'Unidades, atmósfera y viento',
-    aeronaves: 'Aeronaves: velocidades, rendimiento y aproximación',
-    separacion: 'Separación radar, estela y pistas paralelas',
-    operaciones: 'Salidas, torre y emergencias',
-    'espacio-aereo-terreno': 'Espacio aéreo y terreno',
-    puntuacion: 'Puntuación y niveles de las reglas',
-    alertas: 'Alertas de colisión (STCA y TCAS)',
-    meteorologia: 'Meteorología'
+const PAGES = ['unidades-atmosfera', 'aeronaves', 'separacion', 'operaciones', 'espacio-aereo-terreno', 'puntuacion', 'alertas', 'meteorologia'];
+
+const STRINGS = {
+    es: {
+        generatedNote: '<!-- Página generada por tools/docs/generate-spec.js desde reglas.yaml. No la edites a mano. -->',
+        pageTitles: {
+            'unidades-atmosfera': 'Unidades, atmósfera y viento',
+            aeronaves: 'Aeronaves: velocidades, rendimiento y aproximación',
+            separacion: 'Separación radar, estela y pistas paralelas',
+            operaciones: 'Salidas, torre y emergencias',
+            'espacio-aereo-terreno': 'Espacio aéreo y terreno',
+            puntuacion: 'Puntuación y niveles de las reglas',
+            alertas: 'Alertas de colisión (STCA y TCAS)',
+            meteorologia: 'Meteorología'
+        },
+        status: {
+            implementado: 'implementado', parcial: 'parcial', pendiente: 'pendiente', referencia: 'referencia'
+        },
+        checkedLegend: '✔︎ = valor comprobado automáticamente contra el código (`test/spec/reglas.spec.js`).',
+        seeTable: (id) => `ver tabla ${id}`,
+        key: 'Clave',
+        value: 'Valor',
+        matrixCorner: 'Líder ↓ / seguidor →',
+        columns: '| ID | Regla | Valor | Fuente | Implementado en | Estado |',
+        notes: 'Notas',
+        yes: 'sí',
+        index: (spec, counts, checked, domainRows, traceability) => '# Hoja de especificaciones físicas y reglas de dominio\n\n' +
+            'Una única fuente de verdad con las constantes físicas y las reglas ATC del simulador: valor, unidad, ' +
+            'norma de la que salen, dónde están implementadas y si un test comprueba que el código coincide.\n\n' +
+            '- **Fuente:** `docs/es/especificacion/reglas.yaml` (valores y texto en español) y ' +
+            '`docs/en/especificacion/reglas.en.yaml` (texto en inglés). Estas páginas se generan en los dos idiomas con ' +
+            '`node tools/docs/generate-spec.js`; CI falla si no están al día o si falta una traducción.\n' +
+            '- **Comprobación:** `test/spec/reglas.spec.js` compara cada regla que tiene `check` con el valor del código.\n' +
+            '- **Identificadores:** `DOMINIO-NNN`. Son estables: el código y los tests los citan en comentarios ' +
+            '(por ejemplo `// SEP-002`). No se reutiliza un identificador borrado.\n\n' +
+            `## Resumen\n\n${spec.rules.length} reglas: ${counts}; ${checked} comprobadas contra el código.\n\n` +
+            `| Dominio | Página |\n|---|---|\n${domainRows}\n\n` +
+            '## Matriz de trazabilidad\n\n| Regla | Enunciado | Estado | Test |\n|---|---|---|---|\n' +
+            `${traceability}\n\n` +
+            '## Añadir o cambiar una regla\n\n' +
+            '1. Edita `docs/es/especificacion/reglas.yaml` (añade `check` si el valor está exportado en el código) y ' +
+            'su texto en inglés en `docs/en/especificacion/reglas.en.yaml`.\n' +
+            '2. Ejecuta `node tools/docs/generate-spec.js` y `npx ava test/spec/reglas.spec.js`.\n' +
+            '3. Cita el identificador en el código y en los tests que la implementan.\n'
+    },
+    en: {
+        generatedNote: '<!-- Page generated by tools/docs/generate-spec.js from reglas.yaml and reglas.en.yaml. Do not edit it by hand. -->',
+        pageTitles: {
+            'unidades-atmosfera': 'Units, atmosphere and wind',
+            aeronaves: 'Aircraft: speeds, performance and approach',
+            separacion: 'Radar separation, wake turbulence and parallel runways',
+            operaciones: 'Departures, tower and emergencies',
+            'espacio-aereo-terreno': 'Airspace and terrain',
+            puntuacion: 'Scoring and rule tiers',
+            alertas: 'Collision alerts (STCA and TCAS)',
+            meteorologia: 'Weather'
+        },
+        status: {
+            implementado: 'implemented', parcial: 'partial', pendiente: 'pending', referencia: 'reference'
+        },
+        checkedLegend: '✔︎ = value checked automatically against the code (`test/spec/reglas.spec.js`).',
+        seeTable: (id) => `see table ${id}`,
+        key: 'Key',
+        value: 'Value',
+        matrixCorner: 'Leader ↓ / follower →',
+        columns: '| ID | Rule | Value | Source | Implemented in | Status |',
+        notes: 'Notes',
+        yes: 'yes',
+        index: (spec, counts, checked, domainRows, traceability) => '# Physical specification and domain rules\n\n' +
+            'A single source of truth for the physical constants and ATC rules of the simulator: value, unit, the ' +
+            'regulation they come from, where they are implemented and whether a test checks that the code matches.\n\n' +
+            '- **Source:** `docs/es/especificacion/reglas.yaml` (values and Spanish text) and ' +
+            '`docs/en/especificacion/reglas.en.yaml` (English text). These pages are generated in both languages with ' +
+            '`node tools/docs/generate-spec.js`; CI fails if they are out of date or a translation is missing.\n' +
+            '- **Check:** `test/spec/reglas.spec.js` compares every rule that has a `check` with the value in the code.\n' +
+            '- **Identifiers:** `DOMAIN-NNN`. They are stable: the code and the tests cite them in comments ' +
+            '(for example `// SEP-002`). A deleted identifier is never reused.\n\n' +
+            `## Summary\n\n${spec.rules.length} rules: ${counts}; ${checked} checked against the code.\n\n` +
+            `| Domain | Page |\n|---|---|\n${domainRows}\n\n` +
+            '## Traceability matrix\n\n| Rule | Statement | Status | Test |\n|---|---|---|---|\n' +
+            `${traceability}\n\n` +
+            '## Adding or changing a rule\n\n' +
+            '1. Edit `docs/es/especificacion/reglas.yaml` (add `check` if the value is exported by the code) and its ' +
+            'English text in `docs/en/especificacion/reglas.en.yaml`.\n' +
+            '2. Run `node tools/docs/generate-spec.js` and `npx ava test/spec/reglas.spec.js`.\n' +
+            '3. Cite the identifier in the code and in the tests that implement it.\n'
+    }
 };
 
-const STATUS_LABEL = {
-    implementado: 'implementado',
-    parcial: 'parcial',
-    pendiente: 'pendiente',
-    referencia: 'referencia'
-};
-
-const GENERATED_NOTE = '<!-- Página generada por tools/docs/generate-spec.js desde reglas.yaml. No la edites a mano. -->';
-
+/**
+ * Prose for a Markdown table cell: backslashes first, then the cell separator, on one line
+ *
+ * @function escapeCell
+ */
 function escapeCell(text) {
-    return String(text).replace(/\|/g, '\\|').replace(/\n/g, ' ');
+    return String(text).replace(/\\/g, '\\\\').replace(/\|/g, '\\|').replace(/\n/g, ' ');
+}
+
+/**
+ * Code for a Markdown table cell. A backtick span cannot hold a literal backslash before an escaped `|`,
+ * so the code is an HTML element with entities: backslashes stay literal and `|` cannot split the cell.
+ *
+ * @function codeCell
+ */
+function codeCell(text) {
+    const html = String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/\|/g, '&#124;')
+        .replace(/\n/g, ' ');
+
+    return `<code>${html}</code>`;
 }
 
 function isTable(value) {
@@ -44,13 +138,81 @@ function isTable(value) {
 }
 
 /**
+ * Spanish writes decimals with a comma; the English pages use a point
+ *
+ * @function localizeNumbers
+ */
+function localizeNumbers(value, lang) {
+    if (lang !== 'en') {
+        return value;
+    }
+
+    if (typeof value === 'string') {
+        return value.replace(/(\d),(\d)/g, '$1.$2');
+    }
+
+    if (isTable(value)) {
+        return Object.fromEntries(Object.entries(value).map(([key, item]) => [localizeNumbers(key, lang), localizeNumbers(item, lang)]));
+    }
+
+    return value;
+}
+
+/**
+ * The spec in one language: the Spanish source, or the source with the English text laid over it.
+ * Also returns the missing translations, which make the script fail.
+ *
+ * @function localizeSpec
+ */
+function localizeSpec(spec, overlay, lang) {
+    if (lang === 'es') {
+        return { spec, missing: [] };
+    }
+
+    const missing = [];
+    const domains = spec.domains.map((domain) => {
+        const title = overlay.domains && overlay.domains[domain.id];
+
+        if (!title) {
+            missing.push(`domain ${domain.id}`);
+        }
+
+        return { ...domain, title: title || domain.title };
+    });
+    const rules = spec.rules.map((rule) => {
+        const text = (overlay.rules && overlay.rules[rule.id]) || {};
+
+        if (!text.rule) {
+            missing.push(`${rule.id}.rule`);
+        }
+
+        if (rule.notes && !text.notes) {
+            missing.push(`${rule.id}.notes`);
+        }
+
+        const merged = { ...rule };
+
+        ['rule', 'notes', 'source', 'unit', 'value'].forEach((field) => {
+            if (text[field] !== undefined) {
+                merged[field] = text[field];
+            }
+        });
+        merged.value = localizeNumbers(merged.value, lang);
+
+        return merged;
+    });
+
+    return { spec: { ...spec, domains, rules }, missing };
+}
+
+/**
  * Value as shown in the summary table: tables are shown below the table
  *
  * @function inlineValue
  */
-function inlineValue(rule) {
+function inlineValue(rule, t) {
     if (isTable(rule.value)) {
-        return `ver tabla ${rule.id}`;
+        return t.seeTable(rule.id);
     }
 
     return `${rule.value}${rule.unit ? ` ${rule.unit}` : ''}`;
@@ -61,14 +223,14 @@ function inlineValue(rule) {
  *
  * @function tableMarkdown
  */
-function tableMarkdown(rule) {
+function tableMarkdown(rule, t) {
     const rows = Object.entries(rule.value);
     const isMatrix = rows.every(([, row]) => isTable(row));
     const unit = rule.unit ? ` (${rule.unit})` : '';
 
     if (!isMatrix) {
         return [
-            `| Clave | Valor${unit} |`,
+            `| ${t.key} | ${t.value}${unit} |`,
             '|---|---|',
             ...rows.map(([key, value]) => `| ${escapeCell(key)} | ${escapeCell(value)} |`)
         ].join('\n');
@@ -77,54 +239,52 @@ function tableMarkdown(rule) {
     const columns = [...new Set(rows.flatMap(([, row]) => Object.keys(row)))];
 
     return [
-        `| Líder ↓ / seguidor →${unit} | ${columns.join(' | ')} |`,
+        `| ${t.matrixCorner}${unit} | ${columns.join(' | ')} |`,
         `|---|${columns.map(() => '---:').join('|')}|`,
         ...rows.map(([leader, row]) => `| **${leader}** | ${columns.map((column) => (row[column] === undefined ? '—' : row[column])).join(' | ')} |`)
     ].join('\n');
 }
 
-function domainSection(domain, rules) {
+function domainSection(domain, rules, t) {
     const lines = [
         `## ${domain.title} (${domain.id})`,
         '',
-        '| ID | Regla | Valor | Fuente | Implementado en | Estado |',
+        t.columns,
         '|---|---|---|---|---|---|'
     ];
 
     rules.forEach((rule) => {
-        lines.push(`| <a id="${rule.id.toLowerCase()}"></a>**${rule.id}** | ${escapeCell(rule.rule)} | ${escapeCell(inlineValue(rule))} | ` +
-            `${escapeCell(rule.source)} | \`${escapeCell(rule.code)}\` | ${STATUS_LABEL[rule.status]}${rule.check ? ' ✔︎' : ''} |`);
+        lines.push(`| <a id="${rule.id.toLowerCase()}"></a>**${rule.id}** | ${escapeCell(rule.rule)} | ${escapeCell(inlineValue(rule, t))} | ` +
+            `${escapeCell(rule.source)} | ${codeCell(rule.code)} | ${t.status[rule.status]}${rule.check ? ' ✔︎' : ''} |`);
     });
 
     rules.filter((rule) => isTable(rule.value)).forEach((rule) => {
-        lines.push('', `### ${rule.id}: ${rule.rule}`, '', tableMarkdown(rule));
+        lines.push('', `### ${rule.id}: ${rule.rule}`, '', tableMarkdown(rule, t));
     });
 
     const notes = rules.filter((rule) => rule.notes);
 
     if (notes.length > 0) {
-        lines.push('', '**Notas**', '');
+        lines.push('', `**${t.notes}**`, '');
         notes.forEach((rule) => lines.push(`- **${rule.id}:** ${String(rule.notes).trim()}`));
     }
 
     return lines.join('\n');
 }
 
-function buildPages(spec) {
+function buildPages(spec, t) {
     const pages = {};
 
-    Object.keys(PAGE_TITLES).forEach((page) => {
+    PAGES.forEach((page) => {
         const domains = spec.domains.filter((domain) => domain.page === page);
 
         if (domains.length === 0) {
             return;
         }
 
-        const sections = domains.map((domain) => domainSection(domain, spec.rules.filter((rule) => rule.id.startsWith(`${domain.id}-`))));
+        const sections = domains.map((domain) => domainSection(domain, spec.rules.filter((rule) => rule.id.startsWith(`${domain.id}-`)), t));
 
-        pages[`${page}.md`] = `${GENERATED_NOTE}\n\n# ${PAGE_TITLES[page]}\n\n` +
-            '✔︎ = valor comprobado automáticamente contra el código (`test/spec/reglas.spec.js`).\n\n' +
-            `${sections.join('\n\n')}\n`;
+        pages[`${page}.md`] = `${t.generatedNote}\n\n# ${t.pageTitles[page]}\n\n${t.checkedLegend}\n\n${sections.join('\n\n')}\n`;
     });
 
     const counts = {};
@@ -135,49 +295,50 @@ function buildPages(spec) {
 
     const pageOfDomain = Object.fromEntries(spec.domains.map((domain) => [domain.id, domain.page]));
     const traceability = spec.rules.map((rule) => `| [${rule.id}](${pageOfDomain[rule.id.slice(0, 3)]}.md#${rule.id.toLowerCase()}) | ` +
-        `${escapeCell(rule.rule)} | ${STATUS_LABEL[rule.status]} | ${rule.check ? 'sí' : '—'} |`);
+        `${escapeCell(rule.rule)} | ${t.status[rule.status]} | ${rule.check ? t.yes : '—'} |`);
+    const countText = Object.entries(counts).map(([status, count]) => `${count} ${t.status[status]}`).join(', ');
+    const domainRows = spec.domains.map((domain) => `| ${domain.id} — ${domain.title} | [${t.pageTitles[domain.page]}](${domain.page}.md) |`).join('\n');
 
-    pages['index.md'] = `${GENERATED_NOTE}\n\n# Hoja de especificaciones físicas y reglas de dominio\n\n` +
-        'Una única fuente de verdad con las constantes físicas y las reglas ATC del simulador: valor, unidad, ' +
-        'norma de la que salen, dónde están implementadas y si un test comprueba que el código coincide.\n\n' +
-        '- **Fuente:** `docs/especificacion/reglas.yaml`. Estas páginas se generan con ' +
-        '`node tools/docs/generate-spec.js`; CI falla si no están al día.\n' +
-        '- **Comprobación:** `test/spec/reglas.spec.js` compara cada regla que tiene `check` con el valor del código.\n' +
-        '- **Identificadores:** `DOMINIO-NNN`. Son estables: el código y los tests los citan en comentarios ' +
-        '(por ejemplo `// SEP-002`). No se reutiliza un identificador borrado.\n\n' +
-        `## Resumen\n\n${spec.rules.length} reglas: ${Object.entries(counts).map(([status, count]) => `${count} ${status}`).join(', ')}; ` +
-        `${spec.rules.filter((rule) => rule.check).length} comprobadas contra el código.\n\n` +
-        `| Dominio | Página |\n|---|---|\n${spec.domains.map((domain) => `| ${domain.id} — ${domain.title} | [${PAGE_TITLES[domain.page]}](${domain.page}.md) |`).join('\n')}\n\n` +
-        '## Matriz de trazabilidad\n\n| Regla | Enunciado | Estado | Test |\n|---|---|---|---|\n' +
-        `${traceability.join('\n')}\n\n` +
-        '## Añadir o cambiar una regla\n\n' +
-        '1. Edita `reglas.yaml` (añade `check` si el valor está exportado en el código).\n' +
-        '2. Ejecuta `node tools/docs/generate-spec.js` y `npx ava test/spec/reglas.spec.js`.\n' +
-        '3. Cita el identificador en el código y en los tests que la implementan.\n';
+    pages['index.md'] = `${t.generatedNote}\n\n${t.index(spec, countText, spec.rules.filter((rule) => rule.check).length, domainRows, traceability.join('\n'))}`;
 
     return pages;
 }
 
 function main() {
-    const spec = yaml.safeLoad(fs.readFileSync(path.join(SPEC_DIR, 'reglas.yaml'), 'utf8'));
-    const pages = buildPages(spec);
+    const source = yaml.safeLoad(fs.readFileSync(SOURCE_FILE, 'utf8'));
+    const overlay = fs.existsSync(OVERLAY_FILE) ? yaml.safeLoad(fs.readFileSync(OVERLAY_FILE, 'utf8')) : {};
     const outdated = [];
+    let missingTranslations = [];
 
-    Object.entries(pages).forEach(([file, content]) => {
-        const target = path.join(SPEC_DIR, file);
-        const current = fs.existsSync(target) ? fs.readFileSync(target, 'utf8').replace(/\r\n/g, '\n') : null;
+    Object.keys(STRINGS).forEach((lang) => {
+        const { spec, missing } = localizeSpec(source, overlay, lang);
+        const pages = buildPages(spec, STRINGS[lang]);
+        const dir = path.join(DOCS, lang, 'especificacion');
 
-        if (current === content) {
-            return;
-        }
+        missingTranslations = missingTranslations.concat(missing);
 
-        if (isCheck) {
-            outdated.push(file);
-        } else {
-            fs.writeFileSync(target, content);
-            console.log(`written docs/especificacion/${file}`);
-        }
+        Object.entries(pages).forEach(([file, content]) => {
+            const target = path.join(dir, file);
+            const current = fs.existsSync(target) ? fs.readFileSync(target, 'utf8').replace(/\r\n/g, '\n') : null;
+
+            if (current === content) {
+                return;
+            }
+
+            if (isCheck) {
+                outdated.push(`${lang}/${file}`);
+            } else {
+                fs.mkdirSync(dir, { recursive: true });
+                fs.writeFileSync(target, content);
+                console.log(`written docs/${lang}/especificacion/${file}`);
+            }
+        });
     });
+
+    if (missingTranslations.length > 0) {
+        console.error(`missing English text in reglas.en.yaml: ${missingTranslations.join(', ')}`);
+        process.exitCode = 1;
+    }
 
     if (isCheck && outdated.length > 0) {
         console.error(`out of date: ${outdated.join(', ')}. Run node tools/docs/generate-spec.js`);

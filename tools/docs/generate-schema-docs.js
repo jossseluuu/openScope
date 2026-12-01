@@ -1,221 +1,317 @@
-/* eslint-disable no-console */ // development tool
+/* eslint-disable no-console, import/no-extraneous-dependencies */ // development tool
 /**
- * Generates the format reference pages from the JSON schemas, so the reference cannot drift from what
- * the validator checks:
- * - docs/referencia/esquema-aeropuerto.md  from assets/airports/schema/airport.schema.json
- * - docs/referencia/esquema-aeronave.md    from tools/validate/schema/aircraft.schema.json
- * - docs/referencia/esquema-aerolinea.md   from tools/validate/schema/airline.schema.json
+ * Generates the format reference pages from the JSON schemas, in Spanish and English, so the reference cannot
+ * drift from what the validator checks:
+ * - docs/{es,en}/referencia/esquema-aeropuerto.md  from assets/airports/schema/airport.schema.json
+ * - docs/{es,en}/referencia/esquema-aeronave.md    from tools/validate/schema/aircraft.schema.json
+ * - docs/{es,en}/referencia/esquema-aerolinea.md   from tools/validate/schema/airline.schema.json
+ *
+ * The schema descriptions are written in Spanish; their English text lives in
+ * docs/en/referencia/schema-descriptions.en.yaml (Spanish string -> English string). A description without
+ * English text makes the script fail.
  *
  * Usage:
  *   node tools/docs/generate-schema-docs.js           write the pages
- *   node tools/docs/generate-schema-docs.js --check   exit 1 if a page is out of date (CI)
+ *   node tools/docs/generate-schema-docs.js --check   exit 1 if a page is out of date or a translation is missing (CI)
  */
 const fs = require('fs');
 const path = require('path');
+const yaml = require('js-yaml');
 
 const ROOT = path.join(__dirname, '..', '..');
-const OUT_DIR = path.join(ROOT, 'docs', 'referencia');
-const GENERATED_NOTE = '<!-- Página generada por tools/docs/generate-schema-docs.js desde el schema. No la edites a mano. -->';
+const DOCS = path.join(ROOT, 'docs');
+const TRANSLATIONS_FILE = path.join(DOCS, 'en', 'referencia', 'schema-descriptions.en.yaml');
 
-const PAGES = [
-    {
-        file: 'esquema-aeropuerto.md',
-        title: 'Esquema de aeropuerto',
-        schema: 'assets/airports/schema/airport.schema.json',
-        intro: 'Cada aeropuerto es un archivo `assets/airports/<icao>.json`. La guía explicada con ejemplos está en ' +
-            '[Formato de aeropuerto](../aeropuertos/formato-aeropuerto.md); las reglas de coherencia, en el ' +
-            '[validador](../aeropuertos/validador.md).'
+const SCHEMAS = {
+    'esquema-aeropuerto.md': 'assets/airports/schema/airport.schema.json',
+    'esquema-aeronave.md': 'tools/validate/schema/aircraft.schema.json',
+    'esquema-aerolinea.md': 'tools/validate/schema/airline.schema.json'
+};
+
+// prose for a Markdown table cell: backslashes first, then the cell separator, on one line
+const escape = (text) => String(text).replace(/\\/g, '\\\\').replace(/\|/g, '\\|').replace(/\n/g, ' ');
+// code inside a table cell: an HTML element with entities, so backslashes (regex patterns) stay literal and
+// `|` cannot split the cell (a backtick span cannot hold both)
+const codeCell = (text) => `<code>${String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/\|/g, '&#124;')}</code>`;
+
+const STRINGS = {
+    es: {
+        generatedNote: '<!-- Página generada por tools/docs/generate-schema-docs.js desde el schema. No la edites a mano. -->',
+        pages: {
+            'esquema-aeropuerto.md': {
+                title: 'Esquema de aeropuerto',
+                intro: 'Cada aeropuerto es un archivo `assets/airports/<icao>.json`. La guía explicada con ejemplos está en ' +
+                    '[Formato de aeropuerto](../aeropuertos/formato-aeropuerto.md); las reglas de coherencia, en el ' +
+                    '[validador](../aeropuertos/validador.md).'
+            },
+            'esquema-aeronave.md': {
+                title: 'Esquema de tipo de aeronave',
+                intro: 'Cada tipo de aeronave es un archivo `assets/aircraft/<tipo>.json`. Guía: ' +
+                    '[Formato de aeronave](../motor/formato-aeronave.md). Se valida con `npm run validate:fleet`.'
+            },
+            'esquema-aerolinea.md': {
+                title: 'Esquema de aerolínea',
+                intro: 'Cada aerolínea es un archivo `assets/airlines/<icao>.json`. Guía: ' +
+                    '[Formato de aerolínea](../motor/formato-aerolinea.md). Se valida con `npm run validate:fleet`.'
+            }
+        },
+        source: 'Fuente',
+        root: 'Raíz',
+        definitions: 'Definiciones',
+        tableHeader: '| Propiedad | Obligatoria | Tipo | Límites | Descripción |',
+        yes: 'sí',
+        no: 'no',
+        type: 'Tipo',
+        any: 'cualquiera',
+        or: ' o ',
+        listOf: 'lista de ',
+        list: 'lista',
+        object: 'objeto',
+        otherKey: 'clave',
+        otherKeyText: 'Cualquier otra clave',
+        typeNames: {
+            string: 'texto', number: 'número', integer: 'entero', boolean: 'booleano', object: 'objeto', null: 'null'
+        },
+        minItems: (n) => `mín. ${n} elementos`,
+        maxItems: (n) => `máx. ${n} elementos`,
+        minLength: (n) => `mín. ${n} caracteres`,
+        pattern: (p) => `patrón ${codeCell(p)}`
     },
-    {
-        file: 'esquema-aeronave.md',
-        title: 'Esquema de tipo de aeronave',
-        schema: 'tools/validate/schema/aircraft.schema.json',
-        intro: 'Cada tipo de aeronave es un archivo `assets/aircraft/<tipo>.json`. Guía: ' +
-            '[Formato de aeronave](../motor/formato-aeronave.md). Se valida con `npm run validate:fleet`.'
-    },
-    {
-        file: 'esquema-aerolinea.md',
-        title: 'Esquema de aerolínea',
-        schema: 'tools/validate/schema/airline.schema.json',
-        intro: 'Cada aerolínea es un archivo `assets/airlines/<icao>.json`. Guía: ' +
-            '[Formato de aerolínea](../motor/formato-aerolinea.md). Se valida con `npm run validate:fleet`.'
+    en: {
+        generatedNote: '<!-- Page generated by tools/docs/generate-schema-docs.js from the schema. Do not edit it by hand. -->',
+        pages: {
+            'esquema-aeropuerto.md': {
+                title: 'Airport schema',
+                intro: 'Each airport is a file `assets/airports/<icao>.json`. The guide with examples is in ' +
+                    '[Airport format](../aeropuertos/formato-aeropuerto.md); the consistency rules, in the ' +
+                    '[validator](../aeropuertos/validador.md).'
+            },
+            'esquema-aeronave.md': {
+                title: 'Aircraft type schema',
+                intro: 'Each aircraft type is a file `assets/aircraft/<type>.json`. Guide: ' +
+                    '[Aircraft format](../motor/formato-aeronave.md). Validated with `npm run validate:fleet`.'
+            },
+            'esquema-aerolinea.md': {
+                title: 'Airline schema',
+                intro: 'Each airline is a file `assets/airlines/<icao>.json`. Guide: ' +
+                    '[Airline format](../motor/formato-aerolinea.md). Validated with `npm run validate:fleet`.'
+            }
+        },
+        source: 'Source',
+        root: 'Root',
+        definitions: 'Definitions',
+        tableHeader: '| Property | Required | Type | Limits | Description |',
+        yes: 'yes',
+        no: 'no',
+        type: 'Type',
+        any: 'any',
+        or: ' or ',
+        listOf: 'list of ',
+        list: 'list',
+        object: 'object',
+        otherKey: 'key',
+        otherKeyText: 'Any other key',
+        typeNames: {
+            string: 'string', number: 'number', integer: 'integer', boolean: 'boolean', object: 'object', null: 'null'
+        },
+        minItems: (n) => `min. ${n} items`,
+        maxItems: (n) => `max. ${n} items`,
+        minLength: (n) => `min. ${n} characters`,
+        pattern: (p) => `pattern ${codeCell(p)}`
     }
-];
+};
 
-const escape = (text) => String(text).replace(/\|/g, '\\|').replace(/\n/g, ' ');
 // GitHub-style slug of the definition heading, valid on GitHub, MkDocs and the Wiki
 const anchorOf = (name) => name.toLowerCase();
 
 /**
- * Short readable type of a schema node
+ * Builds the page renderer of one language. `describe` turns a (Spanish) schema description into the
+ * language of the page and records the ones without translation.
  *
- * @function typeOf
+ * @function rendererFor
  */
-function typeOf(node) {
-    if (!node || typeof node !== 'object') {
-        return 'cualquiera';
-    }
-
-    if (node.$ref) {
-        const name = node.$ref.split('/').pop();
-
-        return `[${name}](#${anchorOf(name)})`;
-    }
-
-    if (node.enum) {
-        return node.enum.map((value) => `\`${JSON.stringify(value)}\``).join(', ');
-    }
-
-    if (node.const !== undefined) {
-        return `\`${JSON.stringify(node.const)}\``;
-    }
-
-    const alternatives = node.oneOf || node.anyOf;
-
-    if (alternatives) {
-        return alternatives.map(typeOf).join(' o ');
-    }
-
-    const types = Array.isArray(node.type) ? node.type : [node.type].filter(Boolean);
-
-    if (types.includes('array')) {
-        if (Array.isArray(node.items)) {
-            return `[${node.items.map(typeOf).join(', ')}]`;
+function rendererFor(lang, translations, missing) {
+    const t = STRINGS[lang];
+    const describe = (text) => {
+        if (!text || lang === 'es') {
+            return text || '';
         }
 
-        return node.items ? `lista de ${typeOf(node.items)}` : 'lista';
-    }
+        if (translations[text] === undefined) {
+            missing.add(text);
 
-    if (types.length === 0 && node.properties) {
-        return 'objeto';
-    }
-
-    return types.length > 0 ? types.map((type) => ({
-        string: 'texto', number: 'número', integer: 'entero', boolean: 'booleano', object: 'objeto', null: 'null'
-    }[type] || type)).join(' o ') : 'cualquiera';
-}
-
-/**
- * Limits of a schema node (minimum, pattern...) as text
- *
- * @function limitsOf
- */
-function limitsOf(node) {
-    if (!node || typeof node !== 'object') {
-        return '';
-    }
-
-    const limits = [];
-
-    if (node.minimum !== undefined) limits.push(`≥ ${node.minimum}`);
-    if (node.exclusiveMinimum !== undefined) limits.push(`> ${node.exclusiveMinimum}`);
-    if (node.maximum !== undefined) limits.push(`≤ ${node.maximum}`);
-    if (node.exclusiveMaximum !== undefined) limits.push(`< ${node.exclusiveMaximum}`);
-    if (node.minItems !== undefined) limits.push(`mín. ${node.minItems} elementos`);
-    if (node.maxItems !== undefined) limits.push(`máx. ${node.maxItems} elementos`);
-    if (node.minLength !== undefined) limits.push(`mín. ${node.minLength} caracteres`);
-    if (node.pattern) limits.push(`patrón \`${node.pattern}\``);
-
-    return limits.join(', ');
-}
-
-/**
- * Rows of the property table of an object node, nested objects with dotted paths
- *
- * @function propertyRows
- */
-function propertyRows(node, prefix = '') {
-    const rows = [];
-    const required = new Set(node.required || []);
-
-    Object.entries(node.properties || {}).forEach(([name, child]) => {
-        const fullName = `${prefix}${name}`;
-
-        rows.push(`| \`${fullName}\` | ${required.has(name) ? 'sí' : 'no'} | ${escape(typeOf(child))} | ` +
-            `${escape(limitsOf(child))} | ${escape(child.description || '')} |`);
-
-        if (child && !child.$ref && child.properties) {
-            rows.push(...propertyRows(child, `${fullName}.`));
+            return text;
         }
-    });
 
-    if (node.additionalProperties && typeof node.additionalProperties === 'object') {
-        rows.push(`| \`${prefix}<clave>\` | no | ${escape(typeOf(node.additionalProperties))} | | Cualquier otra clave |`);
+        return translations[text];
+    };
+
+    function typeOf(node) {
+        if (!node || typeof node !== 'object') {
+            return t.any;
+        }
+
+        if (node.$ref) {
+            const name = node.$ref.split('/').pop();
+
+            return `[${name}](#${anchorOf(name)})`;
+        }
+
+        if (node.enum) {
+            return node.enum.map((value) => codeCell(JSON.stringify(value))).join(', ');
+        }
+
+        if (node.const !== undefined) {
+            return codeCell(JSON.stringify(node.const));
+        }
+
+        const alternatives = node.oneOf || node.anyOf;
+
+        if (alternatives) {
+            return alternatives.map(typeOf).join(t.or);
+        }
+
+        const types = Array.isArray(node.type) ? node.type : [node.type].filter(Boolean);
+
+        if (types.includes('array')) {
+            if (Array.isArray(node.items)) {
+                return `[${node.items.map(typeOf).join(', ')}]`;
+            }
+
+            return node.items ? `${t.listOf}${typeOf(node.items)}` : t.list;
+        }
+
+        if (types.length === 0 && node.properties) {
+            return t.object;
+        }
+
+        return types.length > 0 ? types.map((type) => t.typeNames[type] || type).join(t.or) : t.any;
     }
 
-    return rows;
-}
+    function limitsOf(node) {
+        if (!node || typeof node !== 'object') {
+            return '';
+        }
 
-function sectionOf(node) {
-    const lines = [];
+        const limits = [];
 
-    if (node.description) {
-        lines.push(node.description, '');
+        if (node.minimum !== undefined) limits.push(`≥ ${node.minimum}`);
+        if (node.exclusiveMinimum !== undefined) limits.push(`> ${node.exclusiveMinimum}`);
+        if (node.maximum !== undefined) limits.push(`≤ ${node.maximum}`);
+        if (node.exclusiveMaximum !== undefined) limits.push(`< ${node.exclusiveMaximum}`);
+        if (node.minItems !== undefined) limits.push(t.minItems(node.minItems));
+        if (node.maxItems !== undefined) limits.push(t.maxItems(node.maxItems));
+        if (node.minLength !== undefined) limits.push(t.minLength(node.minLength));
+        if (node.pattern) limits.push(t.pattern(node.pattern));
+
+        return limits.join(', ');
     }
 
-    if (node.properties || (node.additionalProperties && typeof node.additionalProperties === 'object')) {
-        lines.push('| Propiedad | Obligatoria | Tipo | Límites | Descripción |', '|---|---|---|---|---|');
-        lines.push(...propertyRows(node));
-    } else {
-        const limits = limitsOf(node);
+    function propertyRows(node, prefix = '') {
+        const rows = [];
+        const required = new Set(node.required || []);
 
-        lines.push(`Tipo: ${typeOf(node)}${limits ? ` (${limits})` : ''}.`);
-    }
+        Object.entries(node.properties || {}).forEach(([name, child]) => {
+            const fullName = `${prefix}${name}`;
 
-    return lines;
-}
+            // type and limits are built from links, plain words and codeCell(): already safe for a cell
+            rows.push(`| \`${fullName}\` | ${required.has(name) ? t.yes : t.no} | ${typeOf(child)} | ` +
+                `${limitsOf(child)} | ${escape(describe(child.description))} |`);
 
-function buildPage(page) {
-    const schema = JSON.parse(fs.readFileSync(path.join(ROOT, page.schema), 'utf8'));
-    const lines = [
-        GENERATED_NOTE,
-        '',
-        `# ${page.title}`,
-        '',
-        `${page.intro} Fuente: \`${page.schema}\` (JSON Schema ${schema.$schema.includes('2019-09') ? 'draft 2019-09' : schema.$schema}).`,
-        '',
-        '## Raíz',
-        '',
-        ...sectionOf(schema)
-    ];
-    const definitions = Object.entries(schema.$defs || {});
-
-    if (definitions.length > 0) {
-        lines.push('', '## Definiciones');
-        definitions.forEach(([name, definition]) => {
-            lines.push('', `### ${name}`, '', ...sectionOf(definition));
+            if (child && !child.$ref && child.properties) {
+                rows.push(...propertyRows(child, `${fullName}.`));
+            }
         });
+
+        if (node.additionalProperties && typeof node.additionalProperties === 'object') {
+            rows.push(`| \`${prefix}<${t.otherKey}>\` | ${t.no} | ${typeOf(node.additionalProperties)} | | ${t.otherKeyText} |`);
+        }
+
+        return rows;
     }
 
-    return `${lines.join('\n')}\n`;
+    function sectionOf(node) {
+        const lines = [];
+
+        if (node.description) {
+            lines.push(describe(node.description), '');
+        }
+
+        if (node.properties || (node.additionalProperties && typeof node.additionalProperties === 'object')) {
+            lines.push(t.tableHeader, '|---|---|---|---|---|');
+            lines.push(...propertyRows(node));
+        } else {
+            const limits = limitsOf(node);
+
+            lines.push(`${t.type}: ${typeOf(node)}${limits ? ` (${limits})` : ''}.`);
+        }
+
+        return lines;
+    }
+
+    return function buildPage(file, schemaPath) {
+        const schema = JSON.parse(fs.readFileSync(path.join(ROOT, schemaPath), 'utf8'));
+        const page = t.pages[file];
+        const lines = [
+            t.generatedNote,
+            '',
+            `# ${page.title}`,
+            '',
+            `${page.intro} ${t.source}: \`${schemaPath}\` (JSON Schema ${schema.$schema.includes('2019-09') ? 'draft 2019-09' : schema.$schema}).`,
+            '',
+            `## ${t.root}`,
+            '',
+            ...sectionOf(schema)
+        ];
+        const definitions = Object.entries(schema.$defs || {});
+
+        if (definitions.length > 0) {
+            lines.push('', `## ${t.definitions}`);
+            definitions.forEach(([name, definition]) => {
+                lines.push('', `### ${name}`, '', ...sectionOf(definition));
+            });
+        }
+
+        return `${lines.join('\n')}\n`;
+    };
 }
 
 function main() {
     const isCheck = process.argv.includes('--check');
+    const translations = fs.existsSync(TRANSLATIONS_FILE) ? yaml.safeLoad(fs.readFileSync(TRANSLATIONS_FILE, 'utf8')) || {} : {};
+    const missing = new Set();
     const outdated = [];
 
-    if (!isCheck) {
-        fs.mkdirSync(OUT_DIR, { recursive: true });
-    }
+    Object.keys(STRINGS).forEach((lang) => {
+        const buildPage = rendererFor(lang, translations, missing);
+        const outDir = path.join(DOCS, lang, 'referencia');
 
-    PAGES.forEach((page) => {
-        const file = path.join(OUT_DIR, page.file);
-        const content = buildPage(page);
+        Object.entries(SCHEMAS).forEach(([fileName, schemaPath]) => {
+            const file = path.join(outDir, fileName);
+            const content = buildPage(fileName, schemaPath);
 
-        if (isCheck) {
-            if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n') !== content) {
-                outdated.push(path.relative(ROOT, file));
+            if (isCheck) {
+                if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n') !== content) {
+                    outdated.push(path.relative(ROOT, file));
+                }
+
+                return;
             }
 
-            return;
-        }
-
-        fs.writeFileSync(file, content);
-        console.log(`escrito ${path.relative(ROOT, file)}`);
+            fs.mkdirSync(outDir, { recursive: true });
+            fs.writeFileSync(file, content);
+            console.log(`written ${path.relative(ROOT, file)}`);
+        });
     });
 
+    if (missing.size > 0) {
+        console.error(`Schema descriptions without English text in ${path.relative(ROOT, TRANSLATIONS_FILE)}:\n- ${[...missing].join('\n- ')}`);
+        process.exitCode = 1;
+    }
+
     if (outdated.length > 0) {
-        console.error(`Páginas desactualizadas (ejecuta npm run docs:generate): ${outdated.join(', ')}`);
+        console.error(`Out of date pages (run npm run docs:generate): ${outdated.join(', ')}`);
         process.exitCode = 1;
     }
 }

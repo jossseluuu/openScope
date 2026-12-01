@@ -1,0 +1,100 @@
+# =============================================================================== #
+#                         Issue template: Task (09)                               #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Track development, maintenance or configuration work that is not a bug,    #
+#     a feature or an airport.                                                    #
+# =============================================================================== #
+
+name: "📋 Task"
+description: "Track a development, maintenance or configuration task."
+title: "[TASK] "
+labels:
+  - "type: task"
+  - "status: pending"
+
+body:
+
+  - type: input
+    id: name
+    attributes:
+      label: Task
+      placeholder: "Upgrade Playwright to support Ubuntu 26.04"
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Work to do
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Simulation engine
+        - Bots
+        - Airports
+        - Weather
+        - User interface
+        - Headless simulator / tools
+        - CI / infrastructure
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: subtasks
+    attributes:
+      label: Subtasks
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and blockers
+
+  - type: textarea
+    id: done
+    attributes:
+      label: Definition of done
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - Critical
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+
+  - type: dropdown
+    id: effort
+    attributes:
+      label: Estimated effort
+      description: Rough estimate, not a commitment.
+      options:
+        - XS - very small
+        - S - small
+        - M - medium
+        - L - large
+        - XL - very large
+        - To be decided

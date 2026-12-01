@@ -1,0 +1,147 @@
+# =============================================================================== #
+#                  Issue template: Experiment / benchmark (05)                    #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Document reproducible experiments, benchmarks and evaluations, mainly of   #
+#     the bots (parameter tuning, training runs, strategy comparisons).          #
+# =============================================================================== #
+#  Use it for:                                                                    #
+#    - Comparing bots, strategies or parameter sets.                              #
+#    - Bot B training runs (PPO, imitation).                                      #
+#    - Performance benchmarks of the engine or the headless simulator.            #
+#    - Sensitivity analyses and ablation studies.                                 #
+# =============================================================================== #
+
+name: "🧪 Experiment / benchmark"
+description: "Document a reproducible experiment, benchmark or evaluation."
+title: "[EXPERIMENT] "
+labels:
+  - "type: experiment"
+  - "status: pending"
+
+body:
+
+  - type: markdown
+    attributes:
+      value: |
+        ## 🧪 Experiment
+
+        Document the experiment before running it, and update the results when it is finished.
+        Use the [evaluation protocol](https://jossseluuu.github.io/openScope/docs/bots/evaluacion/) when it applies.
+
+  - type: input
+    id: name
+    attributes:
+      label: Experiment name
+      placeholder: "CMA-ES tuning of Bot A on LEMD and LEMG"
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What do you want to find out?
+    validations:
+      required: true
+
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+      description: The result you expect, and why.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of experiment
+      options:
+        - Bot or strategy comparison
+        - Parameter tuning
+        - Training run (Bot B)
+        - Performance benchmark
+        - Sensitivity analysis
+        - Ablation study
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: method
+    attributes:
+      label: Method
+      description: Design and procedure.
+    validations:
+      required: true
+
+  - type: textarea
+    id: scenarios
+    attributes:
+      label: Scenarios and parameters
+      description: Airports, runway configurations, wind, seeds, number of episodes, duration, parameters, code version.
+      placeholder: |
+        - Airports: LEMD N, LEMD S (180/15), EDDM, LEMG, KLAX
+        - Seeds: 4-9
+        - Episodes: 30 × 60 min, emergencies 0
+        - Commit: a1b2c3d
+    validations:
+      required: true
+
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Metrics
+      placeholder: |
+        - Total score
+        - Landings and takeoffs
+        - Separation losses (radar and wake)
+        - Airspace violations
+        - Run time
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Hardware, OS, Node and Python versions, GPU if any.
+
+  - type: textarea
+    id: results
+    attributes:
+      label: Results
+      description: Fill in after running the experiment.
+
+  - type: textarea
+    id: analysis
+    attributes:
+      label: Analysis
+      description: Interpret the results against the hypothesis.
+
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Limitations and threats to validity
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: Exact commands to repeat the experiment.
+      render: shell
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The method and the metrics were defined before running it.
+          required: false
+        - label: Seeds, parameters and code version are recorded.
+          required: false
+        - label: The results (or how to obtain them) are stored in the repository.
+          required: false

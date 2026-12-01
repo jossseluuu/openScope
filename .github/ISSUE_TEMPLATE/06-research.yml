@@ -1,0 +1,96 @@
+# =============================================================================== #
+#                 Issue template: Research / literature review (06)               #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Record research: regulations, papers and approaches relevant to the         #
+#     simulator or the bots.                                                      #
+# =============================================================================== #
+#  Use it for:                                                                    #
+#    - ATC regulations and procedures (ICAO, EASA, FAA, AIP).                     #
+#    - Papers on automated ATC, planning, reinforcement learning.                 #
+#    - Comparing approaches before a technical decision (template 07).            #
+# =============================================================================== #
+
+name: "🔬 Research / literature review"
+description: "Record research on regulations, papers or approaches relevant to the project."
+title: "[RESEARCH] "
+labels:
+  - "type: research"
+  - "status: pending"
+
+body:
+
+  - type: input
+    id: title
+    attributes:
+      label: Topic
+      placeholder: "Arrival sequencing with point merge"
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - ATC regulations and procedures
+        - Aircraft performance
+        - Airspace and procedure design
+        - Weather
+        - Automated ATC / planning
+        - Reinforcement learning
+        - Metaheuristics / optimization
+        - Software engineering
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: background
+    attributes:
+      label: Context and motivation
+      description: Why this question matters for the simulator or the bots.
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Documents, papers, regulations, with authors, year and DOI or URL.
+      placeholder: |
+        - Author:
+        - Title:
+        - Year:
+        - DOI / URL:
+    validations:
+      required: true
+
+  - type: textarea
+    id: findings
+    attributes:
+      label: Findings
+      description: Approaches found, comparison, open problems.
+
+  - type: textarea
+    id: application
+    attributes:
+      label: Application to this project
+      description: How it can change the design or the implementation.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The sources can be identified and checked.
+          required: false
+        - label: The relevance to the project is explained.
+          required: false

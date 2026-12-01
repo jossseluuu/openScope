@@ -1,0 +1,37 @@
+# Citation metadata (https://citation-file-format.github.io/). GitHub shows a "Cite this repository" button.
+cff-version: 1.2.0
+message: "If you use this software in your work, please cite it as below."
+type: software
+title: "openScope (fork): air traffic control simulator with automated controllers"
+abstract: >-
+  An HTML5 air traffic control simulator, forked from openScope, with automated controllers (rule-based,
+  reinforcement learning and multi-agent) that run an entire airport using only the instructions a human
+  controller can give, under real ICAO, EASA and FAA separation rules, and airports built from the current AIP.
+authors:
+  - given-names: "José Luis"
+    family-names: "López López"
+    alias: jossseluuu
+version: 7.0.0
+date-released: "2026-12-01"
+license:
+  - Apache-2.0
+  - MIT
+repository-code: "https://github.com/jossseluuu/openScope"
+url: "https://jossseluuu.github.io/openScope/"
+keywords:
+  - air traffic control
+  - simulator
+  - ATC
+  - reinforcement learning
+  - multi-agent systems
+  - metaheuristics
+  - aviation
+references:
+  - type: software
+    title: "openScope Air Traffic Control Simulator"
+    authors:
+      - given-names: "Jon"
+        family-names: "Ross"
+      - name: "openScope contributors"
+    repository-code: "https://github.com/openscope/openscope"
+    license: MIT

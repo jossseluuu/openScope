@@ -1,0 +1,111 @@
+# =============================================================================== #
+#               Issue template: Technical decision / ADR (07)                     #
+# =============================================================================== #
+#  Purpose:                                                                       #
+#     Propose and document technical or architectural decisions. Accepted        #
+#     decisions are recorded as an ADR in docs/en/adr/ and docs/es/adr/.          #
+# =============================================================================== #
+
+name: "🏛️ Technical decision / ADR"
+description: "Propose and document a technical or architectural decision."
+title: "[ADR] "
+labels:
+  - "type: decision"
+  - "status: pending"
+
+body:
+
+  - type: markdown
+    attributes:
+      value: |
+        ## 🏛️ Technical decision
+
+        Record the context, the alternatives and the reasons. Do not only record what was chosen: explain why.
+        Existing decisions: [ADR index](https://jossseluuu.github.io/openScope/docs/adr/).
+
+  - type: input
+    id: title
+    attributes:
+      label: Decision
+      placeholder: "Deterministic simulator for bot training"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Architecture
+        - Simulation engine
+        - Bots
+        - Data formats and validation
+        - Tools and dependencies
+        - Testing
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and problem
+    validations:
+      required: true
+
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Requirements and constraints
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      placeholder: |
+        1. Alternative A
+           - Pros:
+           - Cons:
+        2. Alternative B
+           - Pros:
+           - Cons:
+    validations:
+      required: true
+
+  - type: textarea
+    id: decision
+    attributes:
+      label: Proposed decision and reasons
+    validations:
+      required: true
+
+  - type: textarea
+    id: consequences
+    attributes:
+      label: Consequences
+      description: Benefits, limitations, costs and risks.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options:
+        - Proposed
+        - Under evaluation
+        - Accepted
+        - Rejected
+        - Superseded
+    validations:
+      required: true
+
+  - type: input
+    id: adr
+    attributes:
+      label: ADR document
+      description: Path once it exists.
+      placeholder: "docs/en/adr/0006-example.md"

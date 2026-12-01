@@ -10,7 +10,7 @@ AIRAC-2026-10-29/html/eAIP/:
 - FR-AD-2.LFPG-fr-FR.html saved as ad2.html, and FR-AD-2.LFOB and LFPO saved as ad2_<ICAO>.html, FR-ENR-2.1/4.1/4.4-fr-FR.html saved as ENR-2.1.html,
   ENR-4.1.html and ENR-4.4.html
 - every Cartes/LFPG/AD_2_LFPG_DATA_*.pdf converted with `pdftotext -table` to `.tbl`
-See docs/aeropuertos/crear-aeropuerto.md.
+See docs/en/aeropuertos/crear-aeropuerto.md.
 
 Every SID, STAR and initial approach of LFPG is RNAV1 and has a coding table, so all of them are read
 from the tables. Written by hand, with their source:
