@@ -1,22 +1,22 @@
-### About this facility
-Henri Coanda International Aiport (LROP / OTP), Otopeni, Bucharest, Romania, EU
-116,718 annual operations in 2017 (<a href="http://www.bucharestairports.ro/files/pages_files/AIHCB_WEBSITE__2016_-_2017__ENGL.pdf" target="_blank">BUCHAREST AIRPORTS</a>)
+### Sobre esta instalación
+Aeropuerto Internacional Henri Coanda (LROP / OTP), Otopeni, Bucarest, Rumanía, UE
+116.718 operaciones anuales en 2017 (<a href="http://www.bucharestairports.ro/files/pages_files/AIHCB_WEBSITE__2016_-_2017__ENGL.pdf" target="_blank">BUCHAREST AIRPORTS</a>)
 
-Located at about 7 miles north of Bucharest, the capital of Romania, it is the main international airport in the country. It has become the busiest airport since Baneasa Aurel Vlaicu Airport was converted into a general aviation airport and all low cost operations were moved to Otopeni. Traffic consists of medium aircraft (mostly from A320 and B737 families) with seldom heavy arrivals.
+Situado a unas 7 millas al norte de Bucarest, la capital de Rumanía, es el principal aeropuerto internacional del país. Se convirtió en el más activo cuando el Aeropuerto Baneasa Aurel Vlaicu pasó a ser un aeropuerto de aviación general y todas las operaciones de bajo coste se trasladaron a Otopeni. El tráfico consiste en aeronaves de tamaño medio (sobre todo de las familias A320 y B737) con llegadas de aeronaves pesadas poco frecuentes.
 
-The airport has two parallel runways 08R/L, 26L/R each of 11483ft/3500m. ILS CAT III A/B is available at both 08 runways and ILS CAT I at runways 26.
+El aeropuerto tiene dos pistas paralelas, 08R/L y 26L/R, de 11483 ft/3500 m cada una. Hay ILS CAT III A/B en ambas pistas 08 e ILS CAT I en las pistas 26.
 
-The airport is the main hub for TAROM (Romania's national airline) and Blue Air (a low-cost Romanian operator) and also hosts a military apron used by the Romanian Air Force.
+El aeropuerto es el principal centro de conexiones de TAROM (la aerolínea nacional de Rumanía) y Blue Air (un operador rumano de bajo coste) y también alberga una plataforma militar de las Fuerzas Aéreas rumanas.
 
-### Airspace
-Bucharest Terminal Movement Area is class A airspace, equivalent to American class B, starting from 2000 feet and ending at FL175, spreading out about 30 nm in each cardinal direction. Transition altitude is 4000 feet.
+### Espacio aéreo
+El Área de Movimiento Terminal de Bucarest es espacio aéreo de clase A, equivalente a la clase B estadounidense, que empieza a 2000 ft y termina en FL175, y se extiende unas 30 nm en cada dirección cardinal. La altitud de transición es 4000 ft.
 
-Airspace above Bucharest is restricted (LRR3) up to FL105; entering it requires special permission from the local authorities. Clinceni danger area (LRD100) is temporarily activated during the summer with parachute jumping activity up to FL130.
+El espacio aéreo sobre Bucarest está restringido (LRR3) hasta FL105; entrar en él requiere un permiso especial de las autoridades locales. El área peligrosa de Clinceni (LRD100) se activa temporalmente en verano por la actividad de paracaidismo hasta FL130.
 
-### Instrument Procedures
-SIDs and STARs are implemented for every exit/entry point in the TMA. Only RNAV departures and arrivals are premitted, non-PRNAV aircraft are vectored.
+### Procedimientos de instrumentos
+Hay SID y STAR implementadas para cada punto de salida/entrada de la TMA. Solo se permiten salidas y llegadas RNAV; las aeronaves no PRNAV se vectorizan.
 
-### Sectors Available in OpenScope
+### Sectores disponibles en OpenScope
 
 ```
 F - approach  (default)
@@ -27,9 +27,9 @@ L - west radar 1 - Lomos (unavailable)
 K - west radar 2 - Koman (unavailable)
 ```
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### LRBS (Baneasa Aurel Vlaicu International Aiport)
-Baneasa Aurel Vlaicu International Aiport (less than 100 annual operations)
+#### LRBS (Aeropuerto Internacional Baneasa Aurel Vlaicu)
+Aeropuerto Internacional Baneasa Aurel Vlaicu (menos de 100 operaciones anuales)
 
-General aviation airport located less than 5 miles south of LROP, traffic arriving here is usually accomodated according to LROP traffic due to short distance between the 2 airports and LRBS's runway direction 07/25.
+Aeropuerto de aviación general situado a menos de 5 millas al sur de LROP; el tráfico que llega aquí suele acomodarse al tráfico de LROP debido a la poca distancia entre ambos aeropuertos y a la orientación de pista 07/25 de LRBS.

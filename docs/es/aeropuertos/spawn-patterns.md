@@ -1,13 +1,11 @@
 # Spawn Patterns
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+Desde la versión 3.3.0, definimos cómo entran las aeronaves en el sistema mediante **Spawn Patterns**. Los spawn patterns definen cómo, cuántas y qué tipo de aeronaves aparecen (spawn) a lo largo de una ruta concreta. Se usan tanto para llegadas como para salidas. La forma de los datos es exactamente la misma en ambos casos y se espera que se pasen siempre todas las claves.
 
-As of version 3.3.0, we define how aircraft come into the system using **Spawn Patterns**.  Spawn Patterns define how, how many, and what sorts of aircraft will spawn (appear) along a specifc route.  Spawn Patterns are used for _both_ arrivals and departures.  The shape of the data is exactly the same for both, all keys are expected to be passed all the time.
-
-Lets look at some examples before we continue:
+Veamos unos ejemplos antes de continuar:
 
 ```json
-// Departures
+// Salidas
 {
      "origin": "KLAS",
      "destination": "",
@@ -28,7 +26,7 @@ Lets look at some examples before we continue:
      ]
  }
 
-// Arrivals
+// Llegadas
 {
     "origin": "",
     "destination": "KLAS",
@@ -51,7 +49,7 @@ Lets look at some examples before we continue:
     ]
 }
 
-// Overflights
+// Sobrevuelos
 {
     "origin": "",
     "destination": "",
@@ -69,71 +67,71 @@ Lets look at some examples before we continue:
 }
 ```
 
-## Key descriptions
+## Descripción de las claves
 
-* _(*) denotes a required field_
-* All keys are required to be present and can be left as an empty string when not used by a particular pattern. ex `"destination": ""` for an arrival pattern.
+* _(*) indica un campo obligatorio_
+* Todas las claves deben estar presentes y pueden dejarse como cadena vacía cuando un patrón concreto no las usa; por ejemplo, `"destination": ""` en un patrón de llegadas.
 
 ### airlines*
 
-List of airlines, and their spawn weight. A higher weight will increase the frequency that a particular airline is chosen. Airline selections are random based on weight. Typically, you should use the approximate number of flights that airline would have on that route in a given day.
+Lista de aerolíneas y su peso de aparición. Un peso mayor aumenta la frecuencia con que se elige una aerolínea. La elección de aerolínea es aleatoria según el peso. Normalmente conviene usar el número aproximado de vuelos que esa aerolínea tendría en esa ruta en un día.
 
-* Should always be a two-dimensional array
-* Should always have a shape of either:
+* Debe ser siempre un array bidimensional
+* Debe tener siempre una de estas formas:
   * `[AIRLINE_ID, FREQUENCY_WEIGHT]`
   * `[AIRLINE_ID/AIRLINE_FLEET, FREQUENCY_WEIGHT]`
 
-### origin (* _for departures only_)
+### origin (* _solo para salidas_)
 
-* ICAO identifier of the origin airport
+* Identificador ICAO del aeropuerto de origen
 
-### destination (* _for arrivals only_)
+### destination (* _solo para llegadas_)
 
-* ICAO identifier of the destination airport
+* Identificador ICAO del aeropuerto de destino
 
 ### category*
 
-* Must be `arrival`, `departure`, or `overflight`.
+* Debe ser `arrival`, `departure` u `overflight`.
 
 ### route*
 
-* Should be in the shape of a routeString.
-  * For direct routes: `FIXXA..FIXXB..FIXXC..FIXXD`
-  * For complex routes: `FIXXA..FIXXB..ENTRY.PROCEDURE_ID.EXIT`
-  * Prepend a fix name with `@` to _hold_ at that fix `FIXXA..@FIXXB..FIXXC`
-  * Prepend a three digit heading with `#` to _fly that heading until given further instructions_
+* Debe tener la forma de una cadena de ruta (routeString).
+  * Para rutas directas: `FIXXA..FIXXB..FIXXC..FIXXD`
+  * Para rutas complejas: `FIXXA..FIXXB..ENTRY.PROCEDURE_ID.EXIT`
+  * Antepón `@` al nombre de un fijo para hacer una _espera_ en ese fijo: `FIXXA..@FIXXB..FIXXC`
+  * Antepón `#` a un rumbo de tres dígitos para _volar ese rumbo hasta nueva orden_
 
 ### commands
 
-Commands to pass to an aircraft when it spawns. This could be used for tower assigned departure headings, altitude crossings that might be assigned by another controller, etc.
-* One entry per runway
-* Command string can be any valid command as defined in the aircraft-command guide
+Órdenes que se pasan a una aeronave cuando aparece. Pueden servir para rumbos de salida asignados por la torre, cruces de altitud que podría asignar otro controlador, etc.
+* Una entrada por pista
+* La cadena de la orden puede ser cualquier orden válida según la guía de órdenes de aeronave
 
 ### altitude
 
-For arrivals/overflights: *Altitude an aircraft spawns at.*
-For departures: *Altitude the aircraft is requesting in their flight plan.*
- ---> Altitude may be omitted for departures; the a/c will then request the highest altitude their aircraft is capable of reaching.
+Para llegadas y sobrevuelos: *altitud a la que aparece la aeronave.*
+Para salidas: *altitud que la aeronave solicita en su plan de vuelo.*
+ ---> En las salidas se puede omitir la altitud; la aeronave solicitará entonces la mayor altitud que pueda alcanzar.
 
-You can specify either an exact altitude or an array of two altitudes (in which case an altitude will be randomly chosen within the specified range). Always enter altitudes as a _number_ (eg. `18000`), _not as a string_ (eg `"18000"`).
+Se puede especificar una altitud exacta o un array de dos altitudes (en cuyo caso se elegirá una altitud aleatoria dentro del rango indicado). Escribe siempre las altitudes como _número_ (por ejemplo, `18000`), _no como cadena_ (por ejemplo, `"18000"`).
 
-* Should be a number in MSL altitude.
-* Should always have a shape of either:
-  * a single number
-  * an array of `[MIN_ALTITUDE, MAX_ALTITUDE]`
+* Debe ser un número, altitud MSL.
+* Debe tener siempre una de estas formas:
+  * un único número
+  * un array `[MIN_ALTITUDE, MAX_ALTITUDE]`
 
-### speed (* _for arrivals_)
+### speed (* _para llegadas_)
 
-Speed an aircraft spawns at, expressed in knots of indicated airspeed. This should be a _number_ (eg. `320`), _not a string_ (eg `"320"`).
+Velocidad a la que aparece la aeronave, expresada en nudos de velocidad indicada. Debe ser un _número_ (por ejemplo, `320`), _no una cadena_ (por ejemplo, `"320"`).
 
 ### method*
 
-Defines the method used to calculate delay between aircraft spawns.
+Define el método usado para calcular el retraso entre apariciones de aeronaves.
 
-* Should always be one of: `cyclic, random, surge, wave`
+* Debe ser siempre uno de: `cyclic, random, surge, wave`
 
-*See [spawnPatternMethodReadme.md](spawn-patterns-metodos.md) for more information*
+*Consulta [spawnPatternMethodReadme.md](spawn-patterns-metodos.md) para más información*
 
 ### rate*
 
-Rate at which aircraft spawn expressed in ACPH (aircraft per hour). This should be a _number_ (eg. `15`), _not a string_ (eg `"15"`).
+Ritmo al que aparecen las aeronaves, expresado en ACPH (aeronaves por hora). Debe ser un _número_ (por ejemplo, `15`), _no una cadena_ (por ejemplo, `"15"`).

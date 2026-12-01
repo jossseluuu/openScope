@@ -1,18 +1,18 @@
-# KBNA - Nashville International Airport
+# KBNA - Aeropuerto internacional de Nashville
 
-## About BNA
-Nashville International Airport (IATA: BNA, ICAO: KBNA, FAA LID: BNA) is a public/military airport in the southeastern section of Nashville, Tennessee, United States. Established in 1937, its original name was Berry Field, from which its ICAO and IATA identifiers are derived. The current terminal was built in 1987, and the airport took its current name in 1988. Nashville International Airport has four runways and covers 3,900 acres. (Wikipedia)
+## Acerca de BNA
+El aeropuerto internacional de Nashville (IATA: BNA, ICAO: KBNA, FAA LID: BNA) es un aeropuerto público/militar situado en la zona sureste de Nashville, Tennessee, Estados Unidos. Establecido en 1937, su nombre original era Berry Field, de donde derivan sus identificadores ICAO e IATA. La terminal actual se construyó en 1987 y el aeropuerto adoptó su nombre actual en 1988. El aeropuerto internacional de Nashville tiene cuatro pistas y ocupa 3.900 acres. (Wikipedia)
 
-## Airspace
-The BNA airspace is fairly large and covers multiple smaller airports in the region from the surface to 15,000'.
+## Espacio aéreo
+El espacio aéreo de BNA es bastante grande y abarca varios aeropuertos menores de la región desde la superficie hasta 15.000'.
 
-## Procedures
-BNA is served primarily by RNAV departure and arrival procedures. Although the RNAV SIDs are coded to have runway heading initially, tower may (and often does) assign a heading on departure. RNAV STARs are highly automated.
+## Procedimientos
+BNA está servido principalmente por procedimientos RNAV de salida y llegada. Aunque las SID RNAV están codificadas para mantener inicialmente el rumbo de pista, la torre puede asignar (y a menudo asigna) un rumbo en la salida. Las STAR RNAV están muy automatizadas.
 
-BNA has two recommended North Flows and one recommended South Flow.
+BNA tiene dos flujos norte recomendados y un flujo sur recomendado.
 
-| Flow          | Departure            | Arrival             |
+| Flujo         | Salida               | Llegada             |
 |---------------|----------------------|---------------------|
-| North & West (Default) | 31 & 2R              | 2C & 2R             | 
-| North         | 2L & 2R              | 2L & 2R             |
-| South         | 20C                  | 20L & 20R           |
+| Norte y oeste (por defecto) | 31 y 2R              | 2C y 2R             | 
+| Norte         | 2L y 2R              | 2L y 2R             |
+| Sur           | 20C                  | 20L y 20R           |

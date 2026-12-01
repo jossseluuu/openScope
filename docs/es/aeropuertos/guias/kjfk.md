@@ -1,12 +1,12 @@
-### About this facility
-New York TRACON (N90), Westbury, New York, USA
-1,957,764 annual operations in 2019 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+### Acerca de esta instalación
+TRACON de Nueva York (N90), Westbury, Nueva York, EE. UU.
+1.957.764 operaciones anuales en 2019 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-### Airspace
-Widely considered to be the most complex airspace in the world, the New York TRACON (N90) includes three major airports: KJFK, KEWR, and KLGA. Combined, they accumulated 1.29 million aircraft movements in 2019, and an additional 667,000 movements from various New York area satellite airports. With only 9 miles and 14 miles separating KLGA from KJFK and KEWR (respectively), these powerhouse airports are extremely close together, making simultaneous operations with changing runway configurations and countless crossing flows highly difficult.
+### Espacio aéreo
+Considerado ampliamente como el espacio aéreo más complejo del mundo, la TRACON de Nueva York (N90) incluye tres grandes aeropuertos: KJFK, KEWR y KLGA. En conjunto, acumularon 1,29 millones de movimientos de aeronaves en 2019, y otros 667.000 movimientos de diversos aeropuertos satélite del área de Nueva York. Con solo 9 y 14 millas separando KLGA de KJFK y de KEWR (respectivamente), estos aeropuertos gigantes están extremadamente cerca unos de otros, lo que hace muy difíciles las operaciones simultáneas con configuraciones de pista cambiantes y innumerables flujos que se cruzan.
 
-### Sectors Available in openScope
-N90 includes 5 different areas: Kennedy, LaGuardia, Newark, Islip, and Liberty. In this case, we are only simulating the Kennedy area, operating as the CAMRN sector, with all other Kennedy sectors combined at CAMRN.
+### Sectores disponibles en openScope
+N90 incluye 5 áreas distintas: Kennedy, LaGuardia, Newark, Islip y Liberty. En este caso solo simulamos el área de Kennedy, que opera como el sector CAMRN, con todos los demás sectores de Kennedy combinados en CAMRN.
 
 ```
 G - CAMRN (default)
@@ -16,32 +16,32 @@ S - satellite (unavailable)
 J - departure (unavailable)
 ```
 
-To the east, we overhang the Islip area (to acommodate descending the ROBER arrivals), and to the northwest, we overhang the LaGuardia and Newark areas (to accomodate descending the LENDY arrivals).
+Al este, sobrevolamos el área de Islip (para dar cabida al descenso de las llegadas ROBER) y, al noroeste, sobrevolamos las áreas de LaGuardia y Newark (para dar cabida al descenso de las llegadas LENDY).
 
-### Vectoring Departures
+### Vectorización de salidas
 
-With the exception of the SKORR4 departure, RNGRR transition, all departures will need to be vectored to join their route. When departing the 31s, due to airspace constraints (LGA/EWR traffic), all traffic will need a left turn to the west or south.
+Con la excepción de la salida SKORR4, transición RNGRR, todas las salidas necesitarán ser vectorizadas para incorporarse a su ruta. Al salir por las 31, debido a las restricciones del espacio aéreo (tráfico de LGA/EWR), todo el tráfico necesitará un viraje a la izquierda hacia el oeste o el sur.
 
-Aircraft routed over RBV (usually routed `SKORR4.RNGRR..RBV`) are not impacted, but all other aircraft will be issued a southbound heading, climbed above any relevant arrival traffic, and turned toward their departure fix. Departures to north fixes will be climbed above landing traffic, and turned northeasbound across the LENDY arrival flow before being cleared on course.
+Las aeronaves con ruta sobre RBV (normalmente con ruta `SKORR4.RNGRR..RBV`) no se ven afectadas, pero a todas las demás aeronaves se les dará un rumbo sur, se las ascenderá por encima de cualquier tráfico de llegada relevante y se las virará hacia su fijo de salida. Las salidas hacia fijos del norte serán ascendidas por encima del tráfico en aterrizaje y viradas hacia el noreste cruzando el flujo de llegada LENDY antes de ser autorizadas a la ruta.
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KJFK (Primary Airport)
+#### KJFK (aeropuerto principal)
 John F Kennedy Int'l
-463,198 annual operations
+463.198 operaciones anuales
 
-The primary airport of the Kennedy area of the New York TRACON, New York's John F Kennedy Int'l Airport is the second busiest airport in N90, behind Newark Liberty Int'l (KEWR). It is the 19th busiest in the world, and 10th busiest in the United States.
+El aeropuerto principal del área de Kennedy de la TRACON de Nueva York, el John F Kennedy Int'l de Nueva York, es el segundo aeropuerto más transitado de N90, por detrás de Newark Liberty Int'l (KEWR). Es el 19.º más transitado del mundo y el 10.º de Estados Unidos.
 
 #### KFRG
 Republic Field / Farmingdale
-219,672 annual operations
-17.5nm east of KJFK
+219.672 operaciones anuales
+17,5 nm al este de KJFK
 
-The only other airport within the Kennedy area of New York TRACON, Farmingdale is a popular GA airport attracting charters and high-end business jet traffic destined for Long Island and the city of New York. These arrivals used to also follow the CAMRN4 arrival, though now they are routed through the N90's Islip area, and come to the Kennedy area routed over DPK.
+El único otro aeropuerto dentro del área de Kennedy de la TRACON de Nueva York, Farmingdale es un popular aeropuerto de aviación general que atrae vuelos chárter y tráfico de jets ejecutivos de gama alta con destino a Long Island y la ciudad de Nueva York. Estas llegadas solían seguir también la llegada CAMRN4, aunque ahora se encaminan por el área de Islip de N90 y llegan al área de Kennedy con ruta sobre DPK.
 
-### Additional Resources
-<a href="https://youtu.be/LUI4T3sMp_Q" target="_blank">VASAviation: JFK Departure Sector (departing 13s)</a>
-<a href="https://youtu.be/Mf89B-UY1m4" target="_blank">VASAviation: CAMRN Sector (landing 4s)</a>
-<a href="https://youtu.be/mw4AUdXCWmc" target="_blank">VASAviation: CAMRN Sector (landing 13s)</a>
-<a href="https://youtu.be/lORVlatmHso" target="_blank">VASAviation: JFK Final Sector (landing 4s)</a>
-<a href="https://nyartcc.org/znywiki/index.php/JFK_SOP" target="_blank">VATSIM vZNY's JFK SOP</a>
+### Recursos adicionales
+<a href="https://youtu.be/LUI4T3sMp_Q" target="_blank">VASAviation: sector de salidas de JFK (salidas por las 13)</a>
+<a href="https://youtu.be/Mf89B-UY1m4" target="_blank">VASAviation: sector CAMRN (aterrizaje por las 4)</a>
+<a href="https://youtu.be/mw4AUdXCWmc" target="_blank">VASAviation: sector CAMRN (aterrizaje por las 13)</a>
+<a href="https://youtu.be/lORVlatmHso" target="_blank">VASAviation: sector de final de JFK (aterrizaje por las 4)</a>
+<a href="https://nyartcc.org/znywiki/index.php/JFK_SOP" target="_blank">SOP de JFK de vZNY de VATSIM</a>

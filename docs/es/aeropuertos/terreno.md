@@ -1,302 +1,300 @@
-# Table of Contents
+# Índice
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
-
-- [Table of Contents](#table-of-contents)
-- [Terrain Generation](#terrain-generation)
-  * [Introduction](#introduction)
-  * [Initial setup (QGIS 2.18)](#initial-setup-qgis-218)
-    + [Install QGIS version 2.18](#install-qgis-version-218)
-    + [Install Zonal Statistics plugin](#install-zonal-statistics-plugin)
-    + [Create a folder to dump all your files into](#create-a-folder-to-dump-all-your-files-into)
-    + [Obtain elevation data](#obtain-elevation-data)
-    + [Obtain airspace coordinates](#obtain-airspace-coordinates)
+- [Índice](#índice)
+- [Generación del terreno](#generación-del-terreno)
+  * [Introducción](#introducción)
+  * [Configuración inicial (QGIS 2.18)](#configuración-inicial-qgis-218)
+    + [Instalar QGIS versión 2.18](#instalar-qgis-versión-218)
+    + [Instalar el complemento Zonal Statistics](#instalar-el-complemento-zonal-statistics)
+    + [Crear una carpeta donde volcar todos los archivos](#crear-una-carpeta-donde-volcar-todos-los-archivos)
+    + [Obtener los datos de elevación](#obtener-los-datos-de-elevación)
+    + [Obtener las coordenadas del espacio aéreo](#obtener-las-coordenadas-del-espacio-aéreo)
   * [QGIS](#qgis)
-    + [Build Raster](#build-raster)
-    + [Import Airspace](#import-airspace)
-    + [Trim Raster](#trim-raster)
-    + [Build Contours](#build-contours)
-    + [Process Contours](#process-contours)
-    + [Prepare for Export](#prepare-for-export)
-    + [Export Terrain](#export-terrain)
-  * [Final Steps](#final-steps)
-  * [Congratulations](#congratulations)
-- [Terrain Generation (QGIS 3.4+)](#terrain-generation-qgis-34)
-  * [Initial setup (QGIS 3.4+)](#initial-setup-qgis-34)
-- [Manual generation of river water polygons](#manual-generation-of-river-water-polygons)
-  * [Preamble](#preamble)
-  * [Load the existing aiport terrain](#load-the-existing-aiport-terrain)
-  * [Load the WDBII rivers](#load-the-wdbii-rivers)
-  * [Convert the rivers to polygons](#convert-the-rivers-to-polygons)
-  * [Merge all the rivers into the water layer](#merge-all-the-rivers-into-the-water-layer)
-  * [Tidy up the generated polygons](#tidy-up-the-generated-polygons)
+    + [Construir el ráster](#construir-el-ráster)
+    + [Importar el espacio aéreo](#importar-el-espacio-aéreo)
+    + [Recortar el ráster](#recortar-el-ráster)
+    + [Construir las curvas de nivel](#construir-las-curvas-de-nivel)
+    + [Procesar las curvas de nivel](#procesar-las-curvas-de-nivel)
+    + [Preparar la exportación](#preparar-la-exportación)
+    + [Exportar el terreno](#exportar-el-terreno)
+  * [Últimos pasos](#últimos-pasos)
+  * [Enhorabuena](#enhorabuena)
+- [Generación del terreno (QGIS 3.4+)](#generación-del-terreno-qgis-34)
+  * [Configuración inicial (QGIS 3.4+)](#configuración-inicial-qgis-34)
+- [Generación manual de polígonos de agua para ríos](#generación-manual-de-polígonos-de-agua-para-ríos)
+  * [Preámbulo](#preámbulo)
+  * [Cargar el terreno existente del aeropuerto](#cargar-el-terreno-existente-del-aeropuerto)
+  * [Cargar los ríos de WDBII](#cargar-los-ríos-de-wdbii)
+  * [Convertir los ríos en polígonos](#convertir-los-ríos-en-polígonos)
+  * [Fusionar todos los ríos en la capa de agua](#fusionar-todos-los-ríos-en-la-capa-de-agua)
+  * [Limpiar los polígonos generados](#limpiar-los-polígonos-generados)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Índice generado con markdown-toc</a></i></small>
 
-# Terrain Generation
+# Generación del terreno
 
-## Introduction
+## Introducción
 
-This guide will show you how to generate a terrain file for any airport in openScope. This is mainly done using QGIS, a free and open source Geographic Information System. The process can be quite tedious and often frustrating, so if you get stuck somewhere, you can talk to us on [Slack](https://join.slack.com/t/openscopeatc/shared_invite/zt-g9wq2mch-B7Z9IltlgxgCBC2dBYPjiw), where we will be happy to help you!
+Esta guía explica cómo generar un archivo de terreno para cualquier aeropuerto de openScope. Se hace principalmente con QGIS, un sistema de información geográfica libre y de código abierto. El proceso puede ser bastante tedioso y a menudo frustrante, así que, si te atascas en algún punto, puedes [abrir una issue](https://github.com/jossseluuu/openScope/issues/new/choose) en este repositorio.
 
-## Initial setup (QGIS 2.18)
+## Configuración inicial (QGIS 2.18)
 
-### Install QGIS version 2.18
+### Instalar QGIS versión 2.18
 
-Download and install QGIS from the [QGIS website](http://www.qgis.org/en/site/forusers/download.html)
+Descarga e instala QGIS desde la [web de QGIS](http://www.qgis.org/en/site/forusers/download.html)
 
-*Note: QGIS version 3 is not compatible with the Zonal Statistics plugin.*
+*Nota: QGIS versión 3 no es compatible con el complemento Zonal Statistics.*
 
-### Install Zonal Statistics plugin
+### Instalar el complemento Zonal Statistics
 
-* Open QGIS and navigate to `Plugins->Manage and install plugins...`
-* Search for `Zonal statistics plugin` and enable plugin
+* Abre QGIS y ve a `Plugins->Manage and install plugins...`
+* Busca `Zonal statistics plugin` y activa el complemento
 
-### Create a folder to dump all your files into
+### Crear una carpeta donde volcar todos los archivos
 
-* The folder should be named after the airport's ICAO code, e.g. `~/KSEA/`
-*Note: Throughout this guide it will be referred to as `~/terrain/`*
+* La carpeta debe llamarse como el código ICAO del aeropuerto, por ejemplo `~/KSEA/`
+*Nota: a lo largo de esta guía se la denomina `~/terrain/`*
 
-### Obtain elevation data
+### Obtener los datos de elevación
 
-* Go to [this site](http://viewfinderpanoramas.org/Coverage%20map%20viewfinderpanoramas_org3.htm) and download all the tiles which cover your airport and its surrounding area
-* Extract the zip files into a new folder `~/terrain/DEM/`
+* Ve a [este sitio](http://viewfinderpanoramas.org/Coverage%20map%20viewfinderpanoramas_org3.htm) y descarga todas las teselas que cubran tu aeropuerto y sus alrededores
+* Extrae los archivos zip en una carpeta nueva `~/terrain/DEM/`
 
-### Obtain airspace coordinates
+### Obtener las coordenadas del espacio aéreo
 
-* Copy all the coordinates within the airspace key of your airport file
-* Convert the coordinates to the right format using [this web app](https://jakcharvat.github.io/polygonConverter/) *(Thanks @jakcharvat for this wonderful tool!)*
-* Copy the output and paste it on a new file.
-* Save the file as `~/terrain/airspace.csv/`
+* Copia todas las coordenadas de la clave airspace del archivo de tu aeropuerto
+* Convierte las coordenadas al formato correcto con [esta aplicación web](https://jakcharvat.github.io/polygonConverter/) *(¡gracias a @jakcharvat por esta estupenda herramienta!)*
+* Copia el resultado y pégalo en un archivo nuevo.
+* Guarda el archivo como `~/terrain/airspace.csv/`
 
 ## QGIS
 
-### Build Raster
+### Construir el ráster
 
-* Go to `Raster->Miscellaneous->Build Virtual Raster(Catalog)...`
-* Check `Choose input directory instead of files`
-* For input directory select `~/terrain/DEM/`
-* Check `Recurse subdirectories`
-* For Output file select `~/terrain/dem.vrt`
-* Check `Load into canvas when finished`
-* Click `OK`
+* Ve a `Raster->Miscellaneous->Build Virtual Raster(Catalog)...`
+* Marca `Choose input directory instead of files`
+* En el directorio de entrada selecciona `~/terrain/DEM/`
+* Marca `Recurse subdirectories`
+* En el archivo de salida selecciona `~/terrain/dem.vrt`
+* Marca `Load into canvas when finished`
+* Haz clic en `OK`
 
-*Note: After it completes, click `OK` on the popups and `Close` on the Build Virtual Raster window*.
+*Nota: cuando termine, haz clic en `OK` en las ventanas emergentes y en `Close` en la ventana Build Virtual Raster*.
 
-### Import Airspace
+### Importar el espacio aéreo
 
-* In QGIS, go to `Layer->Add Layer->Add Delimited Text Layer...`
-* For `File Name` browse `~/terrain/airspace.csv/`
-* For `File Format` check `Custom Delimiters`
-* For `Geometry Definition` check `Well Known Text (WKT)`
-* Click `OK`
+* En QGIS, ve a `Layer->Add Layer->Add Delimited Text Layer...`
+* En `File Name` busca `~/terrain/airspace.csv/`
+* En `File Format` marca `Custom Delimiters`
+* En `Geometry Definition` marca `Well Known Text (WKT)`
+* Haz clic en `OK`
 
-* Go to `Vector->Geometry Tools->Polygons to Lines...`
-* Input layer: `airspace`
-* Click `Run`
-* On the Layers Panel, Rename `Lines from polygons` to `perimeter`
+* Ve a `Vector->Geometry Tools->Polygons to Lines...`
+* Capa de entrada: `airspace`
+* Haz clic en `Run`
+* En el panel de capas, renombra `Lines from polygons` a `perimeter`
 
-### Trim Raster
+### Recortar el ráster
 
-* Go to `Vector->Geoprocessing Tools->Fixed distance buffer`
-* Input layer: `airspace`
-* Distance: `0.005`
-* Click `Run`
+* Ve a `Vector->Geoprocessing Tools->Fixed distance buffer`
+* Capa de entrada: `airspace`
+* Distancia: `0.005`
+* Haz clic en `Run`
 
-* Go to `Processing->Toolbox`
-* Search for `Clip raster by mask layer`
-* Input layer: `dem`
-* Mask Layer: `Buffer`
-* Click `Run`
+* Ve a `Processing->Toolbox`
+* Busca `Clip raster by mask layer`
+* Capa de entrada: `dem`
+* Capa de máscara: `Buffer`
+* Haz clic en `Run`
 
-*Note: QGIS may seem frozen while the algorithm is run, but it is still running. Try not clicking anywhere on the program to ensure it does not crash.*
+*Nota: QGIS puede parecer bloqueado mientras se ejecuta el algoritmo, pero sigue trabajando. Intenta no hacer clic en ningún sitio del programa para que no se cierre.*
 
-* Go to `Vector->Geometry Tools->Polygons to Lines`
-* Input layer: `Buffer`
-* Click `Run`
+* Ve a `Vector->Geometry Tools->Polygons to Lines`
+* Capa de entrada: `Buffer`
+* Haz clic en `Run`
 
-* On the Layers Panel, Rename `Lines from Polygons` layer to `clipping`
-* Remove `Buffer` layer
+* En el panel de capas, renombra la capa `Lines from Polygons` a `clipping`
+* Elimina la capa `Buffer`
 
-### Build Contours
+### Construir las curvas de nivel
 
-* Go to `Raster->Extraction->Contour...`
-* Input: `Clipped (mask)`
-* Output: `~/terrain/contours.shp/`
-* Interval between contour lines: `304.8` *(1000ft in meters)*
-* Click `OK`
+* Ve a `Raster->Extraction->Contour...`
+* Entrada: `Clipped (mask)`
+* Salida: `~/terrain/contours.shp/`
+* Intervalo entre curvas de nivel: `304.8` *(1000 ft en metros)*
+* Haz clic en `OK`
 
-*Note: After it completes, click `OK` on the popups and `Close` on the Contour window*.
+*Nota: cuando termine, haz clic en `OK` en las ventanas emergentes y en `Close` en la ventana Contour*.
 
-* Go to `Vector->Geometry Tools->Simplify geometries`
-* Input layer: `contours`
-* Tolerance: `0.002`
-* Click `Run`
+* Ve a `Vector->Geometry Tools->Simplify geometries`
+* Capa de entrada: `contours`
+* Tolerancia: `0.002`
+* Haz clic en `Run`
 
-* On the Layers Panel, remove `contours` layer
-* Rename `Simplified` layer to `contours`
+* En el panel de capas, elimina la capa `contours`
+* Renombra la capa `Simplified` a `contours`
 
-### Process Contours
+### Procesar las curvas de nivel
 
-* Go to `Vector->Data Management Tools->Merge Vector Layers`
-* Layers to Merge: `perimeter` & `contours`
-* Click `Run`
+* Ve a `Vector->Data Management Tools->Merge Vector Layers`
+* Capas a fusionar: `perimeter` y `contours`
+* Haz clic en `Run`
 
-* In the Processing Toolbox, seach for `Polygonize` tool
-* Input: `Merged`
-* Click `Run`
+* En la caja de herramientas de Processing, busca la herramienta `Polygonize`
+* Entrada: `Merged`
+* Haz clic en `Run`
 
-* Go to `Vector->Geoprocessing Tools->Clip`
-* Input: `Polygons from Lines`
-* Clip: `airspace`
-* Click `Run`
+* Ve a `Vector->Geoprocessing Tools->Clip`
+* Entrada: `Polygons from Lines`
+* Recorte: `airspace`
+* Haz clic en `Run`
 
-* In the Layers Panel, Remove `Polygons from Lines` layer
-* Go to `Vector->Geoprocessing tools->Eliminate Sliver Polygons`
-* Input layer: `Clipped`
-* Selection attribute: `area`  *(Note: May require changing input layer to `airspace` and back to `Clipped`)*
-* Comparison: `<=`
-* Value: `0.00005`
-* Merge selection: `Largest common boundary`
-* Click `Run`
+* En el panel de capas, elimina la capa `Polygons from Lines`
+* Ve a `Vector->Geoprocessing tools->Eliminate Sliver Polygons`
+* Capa de entrada: `Clipped`
+* Atributo de selección: `area`  *(Nota: puede hacer falta cambiar la capa de entrada a `airspace` y volver a `Clipped`)*
+* Comparación: `<=`
+* Valor: `0.00005`
+* Fusionar la selección: `Largest common boundary`
+* Haz clic en `Run`
 
-*Note: This step can sometimes take a while to complete.
+*Nota: este paso a veces tarda en completarse.*
 
-### Prepare for Export
+### Preparar la exportación
 
-* Go to `Raster->Zonal statistics->Zonal statistics`
-* Raster Layer: `Clipped (mask)`
-* Polygon layer: `Cleaned`
-* Statistics to calculate: `mean`
-* Click `OK`
+* Ve a `Raster->Zonal statistics->Zonal statistics`
+* Capa ráster: `Clipped (mask)`
+* Capa de polígonos: `Cleaned`
+* Estadísticas a calcular: `mean`
+* Haz clic en `OK`
 
-* In the Layers Panel, select `Cleaned` layer
-* Go to `Layer->Toggle Editing`
-* Go to `View->Select->Select by Expression...`
-* Expression: `"mean" < 304.8`
-* Click `Select`
-* Click `Close`
-* Go to `Edit->Delete selected`
+* En el panel de capas, selecciona la capa `Cleaned`
+* Ve a `Layer->Toggle Editing`
+* Ve a `View->Select->Select by Expression...`
+* Expresión: `"mean" < 304.8`
+* Haz clic en `Select`
+* Haz clic en `Close`
+* Ve a `Edit->Delete selected`
 
-* Open `Field Calculator` *(Button with an Abacus at the top of the screen)*
-* Check `Create virtual field`
-* Output field name: `elevation`
-* Output field type: `Decimal number (real)`
-* Expresion: `floor("mean" / 304.8) * 304.8`
-* Click `OK`
+* Abre `Field Calculator` *(el botón con un ábaco en la parte superior de la pantalla)*
+* Marca `Create virtual field`
+* Nombre del campo de salida: `elevation`
+* Tipo del campo de salida: `Decimal number (real)`
+* Expresión: `floor("mean" / 304.8) * 304.8`
+* Haz clic en `OK`
 
-* Go to `Layer->Save Layer Edits`
-* Go to `Layer->Toggle Editing`
+* Ve a `Layer->Save Layer Edits`
+* Ve a `Layer->Toggle Editing`
 
-### Export Terrain
+### Exportar el terreno
 
-* Go to `Layer->Save As...`
-* Format: `GeoJSON`
-* File Name: `~/terrain/icao.geojson/` where `icao` is the ICAO code of your airport, e.g. `KSEA.geojson`
+* Ve a `Layer->Save As...`
+* Formato: `GeoJSON`
+* Nombre de archivo: `~/terrain/icao.geojson/`, donde `icao` es el código ICAO de tu aeropuerto, por ejemplo `KSEA.geojson`
 * CRS: `EPSG:4326, WGS 84`
-* Fields to export: `elevation`
-* Coordinate precision: `10`
-* Click `OK`
+* Campos a exportar: `elevation`
+* Precisión de las coordenadas: `10`
+* Haz clic en `OK`
 
-* Go to `Project->Save As...`
-* Save as `~/terrain/icao.qgs/` where `icao` is the ICAO code of your airport, e.g. `KSEA.qgs`
-* Exit QGIS
-* Delete `DEM` folder from `~/terrain/`
+* Ve a `Project->Save As...`
+* Guárdalo como `~/terrain/icao.qgs/`, donde `icao` es el código ICAO de tu aeropuerto, por ejemplo `KSEA.qgs`
+* Cierra QGIS
+* Elimina la carpeta `DEM` de `~/terrain/`
 
-## Final Steps
+## Últimos pasos
 
-* Go to the [Airport Modelling Repo](https://github.com/openscope/airport-modeling/tree/master/airports)
-* Click `Upload Files`
-* Drag `~/terrain/` folder into the page.
-* Add a simple commit title
-* Check `Commit directly to the master branch`
-* Click `Commit changes`
+* Ve al [repositorio Airport Modelling](https://github.com/openscope/airport-modeling/tree/master/airports)
+* Haz clic en `Upload Files`
+* Arrastra la carpeta `~/terrain/` a la página.
+* Escribe un título de commit sencillo
+* Marca `Commit directly to the master branch`
+* Haz clic en `Commit changes`
 
-* Copy the `~/terrain/icao.geojson` file into `~/openscope/assets/airports/terrain/`
-* In the airport file, ensure `has_terrain` is set to `true`
+* Copia el archivo `~/terrain/icao.geojson` en `~/openscope/assets/airports/terrain/`
+* En el archivo del aeropuerto, asegúrate de que `has_terrain` es `true`
 
-## Congratulations
+## Enhorabuena
 
-If you've made it this far, you have successfully generated a terrain file for openScope. Give yourself a break now, you deserve it!
+Si has llegado hasta aquí, has generado con éxito un archivo de terreno para openScope. Ahora tómate un descanso, te lo has ganado.
 
-If you're having any problems while following this guide, you can talk to us on [Slack](https://join.slack.com/t/openscopeatc/shared_invite/zt-g9wq2mch-B7Z9IltlgxgCBC2dBYPjiw), where we will be happy to help you!
+Si tienes algún problema al seguir esta guía, puedes [abrir una issue](https://github.com/jossseluuu/openScope/issues/new/choose) en este repositorio.
 
-# Terrain Generation (QGIS 3.4+)
+# Generación del terreno (QGIS 3.4+)
 
-## Initial setup (QGIS 3.4+)
+## Configuración inicial (QGIS 3.4+)
 
-Using QGIS 3.4 and above, there is now a plugin - [qgsopenscope](https://github.com/openscope/qgsopenscope) that:
+Con QGIS 3.4 y posteriores hay un complemento, [qgsopenscope](https://github.com/openscope/qgsopenscope), que:
 
-* Loads the airport.json files
-* Automates the terrain generation process described above
-* Generates water polygons from the NOAA's [Global Self-consistent, Hierarchical, High-resolution Geography Database (GSHHG)](https://www.ngdc.noaa.gov/mgg/shorelines/) database.
+* Carga los archivos airport.json
+* Automatiza el proceso de generación de terreno descrito arriba
+* Genera polígonos de agua a partir de la base de datos [Global Self-consistent, Hierarchical, High-resolution Geography Database (GSHHG)](https://www.ngdc.noaa.gov/mgg/shorelines/) de la NOAA.
 
-Intructions on how to install and use the plugin are located in the repository, as well as some videos (no audio, but subtitled) on YouTube that demonstrate the usage:
+Las instrucciones para instalar y usar el complemento están en el repositorio, así como algunos vídeos en YouTube (sin audio, pero subtitulados) que muestran su uso:
 
-* [The qgsopenscope repository](https://github.com/openscope/qgsopenscope)
-* Video - [Installing and using the QgsOpenScope plugin for QGIS](https://youtu.be/V0A83VNzLCU)
-* Video - [Reshaping water polygons to match the video map](https://youtu.be/5-rSBTLS3kA)
-* Video - [Adding River Polygons to openScope terrain](https://youtu.be/WHJtp36RYck)
+* [El repositorio qgsopenscope](https://github.com/openscope/qgsopenscope)
+* Vídeo - [Instalar y usar el complemento QgsOpenScope para QGIS](https://youtu.be/V0A83VNzLCU)
+* Vídeo - [Remodelar los polígonos de agua para que coincidan con el mapa de vídeo](https://youtu.be/5-rSBTLS3kA)
+* Vídeo - [Añadir polígonos de ríos al terreno de openScope](https://youtu.be/WHJtp36RYck)
 
-# Manual generation of river water polygons
+# Generación manual de polígonos de agua para ríos
 
-## Preamble
+## Preámbulo
 
-The GSHHG database only contains coastlines and lakes. In order to generate river polygons, the lines can be imported from the [CIA World DataBank II (Rivers and Political Boundaries)](https://www.evl.uic.edu/pape/data/WDB/). If you've already downloaded the shapefiles required by the qgsopenscope plugin, then you will have these files. Otherwise, [downloaded the shapefile archive](https://www.ngdc.noaa.gov/mgg/shorelines/data/gshhg/latest/), and unpack it.
+La base de datos GSHHG solo contiene costas y lagos. Para generar polígonos de ríos, se pueden importar las líneas de la [CIA World DataBank II (Rivers and Political Boundaries)](https://www.evl.uic.edu/pape/data/WDB/). Si ya has descargado los shapefiles que necesita el complemento qgsopenscope, ya tienes estos archivos. Si no, [descarga el archivo comprimido de shapefiles](https://www.ngdc.noaa.gov/mgg/shorelines/data/gshhg/latest/) y descomprímelo.
 
-## Load the existing aiport terrain
+## Cargar el terreno existente del aeropuerto
 
-There are a few ways of loading the existing terrain:
+Hay varias formas de cargar el terreno existente:
 
-1. Generate the terrain using the qgsopenscope plugin
-This will generate the airspace an terrain for the current airport data.
-2. Open the QGIS project file from the [airport-modeling](https://github.com/openscope/airport-modeling) repository
-If you do this, make sure that the project airspace matches the current airport data.
-3. Add the existing aiport.geoson file into a new QGIS project. You will also need to load the airspace to determine the bounds.
+1. Genera el terreno con el complemento qgsopenscope
+Esto generará el espacio aéreo y el terreno a partir de los datos actuales del aeropuerto.
+2. Abre el archivo de proyecto de QGIS del repositorio [airport-modeling](https://github.com/openscope/airport-modeling)
+Si lo haces, asegúrate de que el espacio aéreo del proyecto coincide con los datos actuales del aeropuerto.
+3. Añade el archivo geojson del aeropuerto existente a un proyecto nuevo de QGIS. También tendrás que cargar el espacio aéreo para determinar los límites.
 
-**Note**: Ensure the project CRS is `WGS84` (`EPSG: 4326`)
+**Nota**: asegúrate de que el CRS del proyecto es `WGS84` (`EPSG: 4326`)
 
-## Load the WDBII rivers
+## Cargar los ríos de WDBII
 
-This is a relatively arbitrary process and you will have to decide which rivers to include. The CIA World DataBank II (WDBII) databases contains 11 levels of waterways. Levels 1, 2 and 3 should be sufficient. The levels we're mainly interested in are:
+Este es un proceso relativamente arbitrario y tendrás que decidir qué ríos incluir. Las bases de datos de la CIA World DataBank II (WDBII) contienen 11 niveles de cursos de agua. Los niveles 1, 2 y 3 deberían bastar. Los niveles que nos interesan principalmente son:
 
-The _"fine"_ data should be of a sufficient quality, so add the following layers into QGIS:
+Los datos _«fine»_ deberían tener calidad suficiente, así que añade a QGIS las capas siguientes:
 
-* WDBII_shp/f/WDBII_river_f_L01.shp - Double-lined rivers (river-lakes)
-* WDBII_shp/f/WDBII_river_f_L02.shp - Permanent major rivers
-* WDBII_shp/f/WDBII_river_f_L03.shp - Additional major rivers
+* WDBII_shp/f/WDBII_river_f_L01.shp - Ríos de doble línea (ríos-lago)
+* WDBII_shp/f/WDBII_river_f_L02.shp - Ríos principales permanentes
+* WDBII_shp/f/WDBII_river_f_L03.shp - Ríos principales adicionales
 
-1. Also add the OpenStreetMap layer to the project, and use this to determine which rivers should be used. A rough rule is to include rivers at least 200m wide.
-2. Select the features that you want to use
-3. Paste the features as a new Temporary Scratch Layer (`Ctrl+Alt+V`) and call it "Rivers"
-4. Hide all the "WDBII*" layers (we don't want to accidentally modify them)
-5. Toggle editing on the "Rivers" layer and select all the features.
-6. Select all the segments for each river, and use the `Merge Selected Features` tool.
-6. Use the `Simplify Features` tool, set the tolerance to `0.0005` and select `Map Units`.
-7. Toggle editing and save any changes.
+1. Añade también la capa de OpenStreetMap al proyecto y úsala para decidir qué ríos usar. Como regla aproximada, incluye los ríos de al menos 200 m de ancho.
+2. Selecciona los elementos que quieras usar
+3. Pega los elementos como una nueva capa temporal (Temporary Scratch Layer) (`Ctrl+Alt+V`) y llámala «Rivers»
+4. Oculta todas las capas «WDBII*» (no queremos modificarlas por accidente)
+5. Activa la edición en la capa «Rivers» y selecciona todos los elementos.
+6. Selecciona todos los segmentos de cada río y usa la herramienta `Merge Selected Features`.
+6. Usa la herramienta `Simplify Features`, pon la tolerancia en `0.0005` y selecciona `Map Units`.
+7. Desactiva la edición y guarda los cambios.
 
-## Convert the rivers to polygons
+## Convertir los ríos en polígonos
 
-Open the `Processing Toolbox` (`Ctrl+Alt+T`), and then for each river:
+Abre la `Processing Toolbox` (`Ctrl+Alt+T`) y, para cada río:
 
-1. Select the feaures
-2. Open the `Measure Line` tool (`Ctrl+Shift+M`) to measure the width agains the OpenStreeMap layer, using the _units as degrees_.
-3. Open the `Vector Geometry -> Multi-ring Buffer` tool
-4. Use "Rivers" as the `Input Layer`
-5. Check the `Selected Features Only` box
-6. `Number of Rings` should be 1.
-7. Enter the measurement from Step # 1 into the `Distance between Rings` box.
-8. And run.
+1. Selecciona los elementos
+2. Abre la herramienta `Measure Line` (`Ctrl+Shift+M`) para medir la anchura sobre la capa de OpenStreetMap, usando _grados como unidades_.
+3. Abre la herramienta `Vector Geometry -> Multi-ring Buffer`
+4. Usa «Rivers» como `Input Layer`
+5. Marca la casilla `Selected Features Only`
+6. `Number of Rings` debe ser 1.
+7. Introduce la medida del paso 2 en la casilla `Distance between Rings`.
+8. Y ejecuta.
 
-## Merge all the rivers into the water layer
+## Fusionar todos los ríos en la capa de agua
 
-1. Copy all the new river polygons into the terrain or water layer.
-2. Toggle editing on the "Water" layer
-3. Select all the rivers, and use the `Modify Attributes` tool to ensure each polygon's `elevation` attributes is `0`
-4. Save changes to the layer
+1. Copia todos los polígonos de río nuevos en la capa de terreno o de agua.
+2. Activa la edición en la capa «Water»
+3. Selecciona todos los ríos y usa la herramienta `Modify Attributes` para asegurar que el atributo `elevation` de cada polígono es `0`
+4. Guarda los cambios de la capa
 
-## Tidy up the generated polygons
+## Limpiar los polígonos generados
 
-* Use the `Merge Selected Features` tool to merge any water polygons that intersect.
-* Remove any extraneous nodes.
-* Use the `Reshape Features` tool to remove any segments that are outside the airspace.
+* Usa la herramienta `Merge Selected Features` para fusionar los polígonos de agua que se intersecten.
+* Elimina los nodos sobrantes.
+* Usa la herramienta `Reshape Features` para eliminar los segmentos que queden fuera del espacio aéreo.

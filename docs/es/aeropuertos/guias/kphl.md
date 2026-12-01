@@ -1,15 +1,15 @@
-# Philadelphia International Airport
+# Aeropuerto Internacional de Filadelfia
 
-### About This Facility
-The Philadelphia International Airport (PHL) is a large hub airport in Philadelphia, PA. PHL is currently a hub airport for American Airlines and UPS. PHL has four runways: two long parallel runways used by air carriers (9L/27R & 9R/27L), a third, shorter parallel (8/26) which is used by business and GA aircraft. Finally, there is a crosswind runway (17/35) that is used by smaller air carrier aircraft and GA aircraft.
+### Sobre esta instalación
+El Aeropuerto Internacional de Filadelfia (PHL) es un gran aeropuerto centro de conexiones en Filadelfia, PA. Actualmente PHL es centro de conexiones de American Airlines y UPS. PHL tiene cuatro pistas: dos pistas paralelas largas usadas por las compañías aéreas (9L/27R y 9R/27L), una tercera paralela más corta (8/26) que usan la aviación de negocios y la aviación general, y, por último, una pista de viento cruzado (17/35) que usan las aeronaves de compañía más pequeñas y la aviación general.
 
-### Airspace
-The airspace around PHL (Class B) is highly complex, with PHL TRACON owning multiple areas from the surface up to 13,000 ft. 
+### Espacio aéreo
+El espacio aéreo alrededor de PHL (clase B) es muy complejo, y el TRACON de PHL es responsable de varias áreas desde la superficie hasta 13.000 ft. 
 
-### Instrument Procedures
-PHL is served by four RNAV arrivals. The arrivals are not automated and have a number of "expect" altitudes. All "expect" altitudes that would have been assigned by the center prior to entering PHL's airspace have been included in the sim. PHL only has one departure procedure, the PHL2. It is a radar-vectored departure to several departure fixes. An aircraft's initial heading on departure is based on the departure fix. These headings have been included in the sim and do not have to be specifically assigned by the player. However, for your information, the table of headings is below.
+### Procedimientos de instrumentos
+PHL está servido por cuatro llegadas RNAV. Las llegadas no están automatizadas y tienen varias altitudes "esperadas". En el simulador se han incluido todas las altitudes "esperadas" que habría asignado el centro antes de entrar en el espacio aéreo de PHL. PHL solo tiene un procedimiento de salida, el PHL2, una salida con vectores radar hacia varios fijos de salida. El rumbo inicial de una aeronave en la salida depende del fijo de salida. Estos rumbos se han incluido en el simulador y no hace falta que el jugador los asigne expresamente. No obstante, a título informativo, la tabla de rumbos figura a continuación.
 
-| Fixes         | Heading (RWY 9L/R)   | Heading (RWY 27L/R) |
+| Fijos         | Rumbo (PISTA 9L/R)   | Rumbo (PISTA 27L/R) |
 |---------------|----------------------|---------------------|
 | PTW           | 095                  | 265                 | 
 | ARD           | 095                  | 265                 |
@@ -18,4 +18,3 @@ PHL is served by four RNAV arrivals. The arrivals are not automated and have a n
 | OOD           | 125                  | 230                 |
 | MXE           | 125                  | 265                 |
 | STOEN         | 080                  | 245                 |
-

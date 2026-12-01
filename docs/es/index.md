@@ -1,6 +1,6 @@
 # openScope (fork): documentación
 
-Simulador de control de tráfico aéreo en HTML5, basado en [openScope](https://github.com/openscope/openscope),
+Simulador de control de tráfico aéreo en HTML5, fork independiente de [openScope](https://github.com/openscope/openscope) ([origen y licencia](https://github.com/jossseluuu/openScope/blob/main/NOTICE)),
 con tres añadidos principales:
 
 - **Controladores automáticos (bots)** que llevan un aeropuerto entero (llegadas, aproximación, aterrizaje,
@@ -32,5 +32,4 @@ regresiones de bots y documentación) y los cambios publicados, en `CHANGELOG.md
 se registran en [Decisiones (ADR)](adr/index.md).
 
 !!! note "Idioma"
-    La documentación nueva está en español. Las páginas heredadas de openScope siguen en inglés (lo indica un
-    aviso al principio) y se traducen cuando se modifican.
+    La documentación está disponible en español e inglés: usa el selector de idioma de la parte superior de la página.

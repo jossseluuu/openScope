@@ -1,73 +1,73 @@
-# EIDW - Dublin Airport
+# EIDW - Aeropuerto de Dublín
 
-## About EIDW
-Dublin Airport (IATA: DUB, ICAO: EIDW) is an international airport serving Dublin, the capital of The Republic of Ireland. It is the 13th busiest airport in Europe, and by far the busiest in Ireland.
+## Sobre EIDW
+El aeropuerto de Dublín (IATA: DUB, OACI: EIDW) es un aeropuerto internacional que sirve a Dublín, la capital de la República de Irlanda. Es el 13.º aeropuerto más concurrido de Europa y, con diferencia, el más concurrido de Irlanda.
 
-The airport was initially know as Collinstown Aerodrome when it opened in 1917 as a base for the British Royal Flying Corps. The site was then used as an internment camp during the Irish Civil War and left abandoned until 1937, when work began to convert the field into a civil airport for the newly established civil airline, Aer Lingus. By 1950 Dublin Airport had welcomed a total of 920,000 passengers and featured three new concrete runways, the longest of which (16/34) is still used today, although the other two are still clearly visible from the air. Runway 10R/28L was opened in 1989 and a new runway measuring 3,110 m (10,203 ft) is currently under construction to the north of and parallel to the existing runway 10R/28L.
+El aeropuerto se conocía inicialmente como Collinstown Aerodrome cuando se inauguró en 1917 como base del Royal Flying Corps británico. Después el emplazamiento se usó como campo de internamiento durante la Guerra Civil Irlandesa y quedó abandonado hasta 1937, cuando comenzaron las obras para convertir el campo en un aeropuerto civil para la recién creada aerolínea civil Aer Lingus. En 1950 el aeropuerto de Dublín había recibido un total de 920.000 pasajeros y contaba con tres nuevas pistas de hormigón, la más larga de las cuales (16/34) sigue usándose hoy, aunque las otras dos aún se aprecian claramente desde el aire. La pista 10R/28L se abrió en 1989 y actualmente se construye una nueva pista de 3.110 m (10.203 ft) al norte de la 10R/28L y paralela a ella.
 
-### Statistcs
-31,495,604 passengers in 2018, up 6.5% from 2017
+### Estadísticas
+31.495.604 pasajeros en 2018, un 6,5% más que en 2017
 
-226,181 aircraft movements in 2018, up 4.8% from 2017
+226.181 movimientos de aeronaves en 2018, un 4,8% más que en 2017
 
-## About the Shannon Area Control Centre
-The Shannon Area Control Centre is operated by the Irish Aviation Authority (IAA) and controls most of the air traffic over the Republic of Ireland between FL75 and FL245. The centre is located in Ballycasey, County Clare in the West of Ireland. In addition, the centre handles over 90% of all air traffic over the North Atlantic, via Shanwick Oceanic Control.
+## Sobre el centro de control de área de Shannon
+El centro de control de área de Shannon está operado por la Autoridad de Aviación Irlandesa (IAA) y controla la mayor parte del tráfico aéreo sobre la República de Irlanda entre FL75 y FL245. El centro está situado en Ballycasey, condado de Clare, en el oeste de Irlanda. Además, el centro gestiona más del 90% de todo el tráfico aéreo sobre el Atlántico Norte, a través de Shanwick Oceanic Control.
 
-### Dublin CTA
-A large area around Dublin and the province of Leinster is available for your contol within openScope as well as a few areas over the Irish Sea, outside of the Shannon FIR, which are delegated to Dublin Control for arrivals into Dublin. These include:
+### CTA de Dublín
+En openScope está disponible para tu control una gran área alrededor de Dublín y de la provincia de Leinster, así como algunas áreas sobre el mar de Irlanda, fuera de la FIR de Shannon, que se delegan en Dublin Control para las llegadas a Dublín. Incluyen:
 
-Withing the Shannon FIR:
-| Name | Lower Limit | Upper Limit |
+Dentro de la FIR de Shannon:
+| Nombre | Límite inferior | Límite superior |
 | --- | -- | --- |
-| Dublin CTR | SFC | 5,000 ft |
-| Dublin CTA | 1,500 ft | FL245 |
-| Dublin CTA (Stub) | 1,500 ft | FL245 |
-| Dublin CTA | 2,500 ft | FL245 |
-| Dublin CTA | 3,000 ft | FL245 |
-| Dublin CTA | 3,500 ft | FL245 |
-| Dublin CTA | 4,500 ft | FL245 |
-| Dublin CTA (East) | 4,500 ft | FL245 |
-| Dublin CTA | 5,000 ft | FL245 |
+| Dublin CTR | SFC | 5.000 ft |
+| Dublin CTA | 1.500 ft | FL245 |
+| Dublin CTA (Stub) | 1.500 ft | FL245 |
+| Dublin CTA | 2.500 ft | FL245 |
+| Dublin CTA | 3.000 ft | FL245 |
+| Dublin CTA | 3.500 ft | FL245 |
+| Dublin CTA | 4.500 ft | FL245 |
+| Dublin CTA (East) | 4.500 ft | FL245 |
+| Dublin CTA | 5.000 ft | FL245 |
 | Dublin CTA | FL075 | FL245 |
 
-## Instrument Procedures
-Dublin has numerous instrument departures and standard terminal arrival routes.
+## Procedimientos instrumentales
+Dublín tiene numerosas salidas instrumentales y rutas normalizadas de llegada.
 
-### Departures
-| Runway | Category | Suffix | Chart |
+### Salidas
+| Pista | Categoría | Sufijo | Carta |
 | --- | -- | -- | --- |
 | 28L | C/D | A | <a href="http://iaip.iaa.ie/iaip/Published%20Files/AIP%20Files/AD/Chart%20Files/EIDW/EI_AD_2_EIDW_24-11.1_en.pdf" target="_blank">EIDW AD 2.24-11</a> |
 | 10R | C/D | E | <a href="http://iaip.iaa.ie/iaip/Published%20Files/AIP%20Files/AD/Chart%20Files/EIDW/EI_AD_2_EIDW_24-17.1_en.pdf" target="_blank">EIDW AD 2.24-17</a> |
 | 16 | C/D | M | <a href="http://iaip.iaa.ie/iaip/Published%20Files/AIP%20Files/AD/Chart%20Files/EIDW/EI_AD_2_EIDW_24-19.1_en.pdf" target="_blank">EIDW AD 2.24-19</a> |
 | 34 | C/D | G | <a href="http://iaip.iaa.ie/iaip/Published%20Files/AIP%20Files/AD/Chart%20Files/EIDW/EI_AD_2_EIDW_24-21.1_en.pdf" target="_blank">EIDW AD 2.24-21</a> |
 
-Note: PELIG departures are not available when the EIR16 military airspace is active.
+Nota: las salidas PELIG no están disponibles cuando el espacio aéreo militar EIR16 está activo.
 
-### Arrivals
-Dublin Airport was one of the first airports in the world to adopt a point merge system, minimizing conflicts between departing and arriving aircraft as well as reducing fuel consumption. Once within the point merge arches, aircraft can be given shortcuts or vectors to join the ILS approach. Point merge approaches are used for aircraft landing on runways 28L and 10R. Although all STARs include both altitude and speed restrictions, actual descent clearances are given by ATC.
+### Llegadas
+El aeropuerto de Dublín fue uno de los primeros del mundo en adoptar un sistema de point merge, que minimiza los conflictos entre aeronaves en salida y en llegada y reduce el consumo de combustible. Una vez dentro de los arcos del point merge, se puede dar a las aeronaves atajos o vectores para incorporarse a la aproximación ILS. Las aproximaciones con point merge se usan para las aeronaves que aterrizan en las pistas 28L y 10R. Aunque todas las STAR incluyen restricciones de altitud y de velocidad, las autorizaciones de descenso reales las da ATC.
 
-| Runway | Suffix | Point Merge | Chart |
+| Pista | Sufijo | Point merge | Carta |
 | --- | -- | -- | --- |
-| 28L | L | Yes | <a href="http://iaip.iaa.ie/iaip/Published%20Files/AIP%20Files/AD/Chart%20Files/EIDW/EI_AD_2_EIDW_24-22.1_en.pdf" target="_blank">EIDW AD 2.24-22</a> |
-| 10R | R | Yes | <a href="http://iaip.iaa.ie/iaip/Published%20Files/AIP%20Files/AD/Chart%20Files/EIDW/EI_AD_2_EIDW_24-23.1_en.pdf" target="_blank">EIDW AD 2.24-23</a> |
+| 28L | L | Sí | <a href="http://iaip.iaa.ie/iaip/Published%20Files/AIP%20Files/AD/Chart%20Files/EIDW/EI_AD_2_EIDW_24-22.1_en.pdf" target="_blank">EIDW AD 2.24-22</a> |
+| 10R | R | Sí | <a href="http://iaip.iaa.ie/iaip/Published%20Files/AIP%20Files/AD/Chart%20Files/EIDW/EI_AD_2_EIDW_24-23.1_en.pdf" target="_blank">EIDW AD 2.24-23</a> |
 | 16 | U/K | No | <a href="http://iaip.iaa.ie/iaip/Published%20Files/AIP%20Files/AD/Chart%20Files/EIDW/EI_AD_2_EIDW_24-24.1_en.pdf" target="_blank">EIDW AD 2.24-24</a> |
 | 34 | S/K | No | <a href="http://iaip.iaa.ie/iaip/Published%20Files/AIP%20Files/AD/Chart%20Files/EIDW/EI_AD_2_EIDW_24-25.1_en.pdf" target="_blank">EIDW AD 2.24-25</a> |
 
-## Restricted Airspace
-There are several restricted and prohibited areas within the Dublin CTA. Most notably, EIR16 is a large area Southwest of Dublin used for military training up to FL240. There are also a few spots over the city of Dublin where flying is prohibited below 1,000ft
+## Espacio aéreo restringido
+Hay varias áreas restringidas y prohibidas dentro de la CTA de Dublín. La más destacada es EIR16, una gran área al suroeste de Dublín usada para instrucción militar hasta FL240. También hay algunos puntos sobre la ciudad de Dublín donde está prohibido volar por debajo de 1.000ft
 
-## Airports of Interest
+## Aeropuertos de interés
 
-### EIWT - Weston Airport  
-9nm Southwest of EIDW  
+### EIWT - Aeropuerto de Weston  
+9nm al suroeste de EIDW  
 
-Located on the border between the counties of Kildare and Dublin, Weston Airport is a small airport 15km West of Dublin serving primarily private and commercial flight training as well as business/executive traffic. The airport also has a full-size Boeing B737 flight simulator, which is open for use by the public.
+Situado en el límite entre los condados de Kildare y Dublín, el aeropuerto de Weston es un pequeño aeropuerto a 15km al oeste de Dublín que sirve principalmente a la formación de vuelo privada y comercial, así como al tráfico de negocios/ejecutivo. El aeropuerto cuenta además con un simulador de vuelo completo del Boeing B737, abierto al uso del público.
 
-### EIME - Baldonnel / Casement Aerodrome
-10nm Southwest of EIDW  
+### EIME - Aeródromo de Baldonnel / Casement
+10nm al suroeste de EIDW  
 
-Baldonnel / Casement Aerodrome is a military airbase to the southwest of Dublin. Property of the Irish Department of Defence, it is the headquarters and the sole airfield of the Irish Air Corps and home of the Garda Air Support Unit.
+El aeródromo de Baldonnel / Casement es una base aérea militar al suroeste de Dublín. Propiedad del Departamento de Defensa irlandés, es la sede y el único aeródromo del Cuerpo Aéreo irlandés y la base de la Unidad de Apoyo Aéreo de la Garda.
 
-## Additional Resources
-- <a href="http://iaip.iaa.ie/iaip/index.htm" target="_blank">Ireland AIP</a>
-- <a href="http://iaip.iaa.ie/iaip/aip_eidw_charts.htm" target="_blank">EIDW Charts</a>
+## Recursos adicionales
+- <a href="http://iaip.iaa.ie/iaip/index.htm" target="_blank">AIP de Irlanda</a>
+- <a href="http://iaip.iaa.ie/iaip/aip_eidw_charts.htm" target="_blank">Cartas de EIDW</a>

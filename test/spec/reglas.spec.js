@@ -12,7 +12,7 @@ import { RULE } from '../../src/assets/scripts/client/realism/Rulebook';
 
 /* eslint-disable global-require, import/no-dynamic-require */
 
-const SPEC_FILE = path.join(__dirname, '..', '..', 'docs', 'especificacion', 'reglas.yaml');
+const SPEC_FILE = path.join(__dirname, '..', '..', 'docs', 'es', 'especificacion', 'reglas.yaml');
 const CLIENT = path.join(__dirname, '..', '..', 'src', 'assets', 'scripts', 'client');
 const spec = yaml.safeLoad(fs.readFileSync(SPEC_FILE, 'utf8'));
 

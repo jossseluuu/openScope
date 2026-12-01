@@ -1,7 +1,7 @@
 import { AGENT, AGENT_LABEL } from '../bot/botC/agents';
 
 /**
- * Copilot levels (docs/bots/automatizacion.md). Delegation (levels 4 and 5 of the scale) is given with the
+ * Copilot levels (docs/en/bots/automatizacion.md). Delegation (levels 4 and 5 of the scale) is given with the
  * `delegate` command and works with any of these levels.
  *
  * @property COPILOT_LEVEL

@@ -1,69 +1,69 @@
-### About the Langen Flight Information Region
-The Langen FIR is one of Germany's area control centres, operated by the Deutsche Flugsicherung (German Air Traffic Control). There are four ACCs, Bremen, Muenchen, Langen and Karlsruhe. Langen controls the west side of Germany, which includes major airports such as Frankfurt, Duesseldorf and Stuttgart.
+### Sobre la región de información de vuelo de Langen
+La FIR de Langen es uno de los centros de control de área de Alemania, operado por la Deutsche Flugsicherung (control del tráfico aéreo alemán). Hay cuatro ACC: Bremen, Múnich, Langen y Karlsruhe. Langen controla el oeste de Alemania, que incluye aeropuertos importantes como Fráncfort, Düsseldorf y Stuttgart.
 
 ### Flughafen Frankfurt am Main
-Frankfurt Airport is a major international airport that serves one of the world's leading financial centres, Frankfurt. It covers 5,683 acres of land with two large passenger terminals, four runways and a large cargo apron. It is the fourth busiest airport in Europe after London Heathrow, Paris CDG and Amsterdam Schiphol.
+El aeropuerto de Fráncfort es un gran aeropuerto internacional que sirve a uno de los principales centros financieros del mundo, Fráncfort. Ocupa 5.683 acres de terreno, con dos grandes terminales de pasajeros, cuatro pistas y una gran plataforma de carga. Es el cuarto aeropuerto más concurrido de Europa, tras Londres-Heathrow, París-CDG y Ámsterdam-Schiphol.
 
-The south side of the airport was originally a US Air Force base built in 1945. It was taken over by Fraport in 2005 when it closed.
+La parte sur del aeropuerto fue originalmente una base de la Fuerza Aérea de EE. UU. construida en 1945. Fraport se hizo cargo de ella en 2005, cuando cerró.
 
-The airport opened in 1936 and celebrated 80 years in July 2016. Since opening, the airport has seen various expansions, including:
-* A third runway (runway 18) in 1984;
-* A second terminal in 1994;
-* Renovations to support the Airbus A380 between 2005 and 2007;
-* A fourth runway (runway 07L/25R) in 2011.
+El aeropuerto se inauguró en 1936 y celebró sus 80 años en julio de 2016. Desde su apertura ha tenido diversas ampliaciones, entre ellas:
+* Una tercera pista (la 18) en 1984;
+* Una segunda terminal en 1994;
+* Reformas para dar soporte al Airbus A380 entre 2005 y 2007;
+* Una cuarta pista (07L/25R) en 2011.
 
-### Statistics for EDDF, 2015-2016
-60,792,308 passengers
-2,150,000 tonnes of cargo
-462,885 aircraft movements
+### Estadísticas de EDDF, 2015-2016
+60.792.308 pasajeros
+2.150.000 toneladas de carga
+462.885 movimientos de aeronaves
 
-### Preferential Runways
-Landing direction 25 is the preferred direction to be assigned to landing aircraft provided that the tailwind component does not exceed 5 knots.
-Runways 18 and 25C are preferred for takeoff.
+### Pistas preferentes
+La dirección de aterrizaje 25 es la preferente para las aeronaves que aterrizan siempre que la componente de viento en cola no supere los 5 nudos.
+Las pistas 18 y 25C son las preferentes para el despegue.
 
-| Direction | Departure                | Preferred runway |
+| Dirección | Salida                   | Pista preferente |
 |:---------:|:------------------------:|:----------------:|
-| NW        | OBOKA                    | 25C              |
+| NO        | OBOKA                    | 25C              |
 | N         | MARUN                    | 25C              |
 | NE        | TOBAK                    | 25C              |
-| SW        | SOBRA, ULKIG             | 18               |
+| SO        | SOBRA, ULKIG             | 18               |
 | SE        | CINDY                    | 18               |
 | E         | SULUS                    | 18               |
 
-There are also rules as to how the runways should be used:
+También hay reglas sobre cómo deben usarse las pistas:
 
-| Runway                     | Orientation    | Rule                                                |
+| Pista                      | Orientación    | Regla                                               |
 |:---------------------------|:---------------|:----------------------------------------------------|
-| 07C/25C (runway north)     | East to West   | Mainly take-offs, but landings are allowed          |
-| 07R/25L (runway south)     | East to West   | Takeoffs and landings                               |
-| 07L/25R (runway northwest) | East to West   | Landings only (not allowed for A380, B74x and MD11) |
-| 18 (runway northwest)      | North to South | Takeoffs in Southbound direction only               |
+| 07C/25C (pista norte)      | Este a oeste   | Principalmente despegues, pero se permiten aterrizajes |
+| 07R/25L (pista sur)        | Este a oeste   | Despegues y aterrizajes                             |
+| 07L/25R (pista noroeste)   | Este a oeste   | Solo aterrizajes (no permitida para A380, B74x y MD11) |
+| 18 (pista noroeste)        | Norte a sur    | Despegues solo en sentido sur                       |
 
-Runway 18 *is a one way runway*. There are no markings at the opposite end of the runway.
-You can read more about why runway 18 is a one way runway on <a href="https://aviation.stackexchange.com/a/20807" target="_blank">StackExchange</a>.
+La pista 18 *es una pista de un solo sentido*. No hay marcas en el extremo opuesto de la pista.
+Puedes leer más sobre por qué la pista 18 es de un solo sentido en <a href="https://aviation.stackexchange.com/a/20807" target="_blank">StackExchange</a>.
 
 
-### Instrument Procedures
-##### Departures
-Frankfurt has a variety of departures. However, there are certain rules as to when certain departures can be used.  
+### Procedimientos instrumentales
+##### Salidas
+Fráncfort tiene una gran variedad de salidas. Sin embargo, hay reglas sobre cuándo se puede usar cada una.  
 
-| Departure Name     | Rule                                                                                                              |
-|:-------------------|:-----------------------------------------------------------------------------------------------------------------:|
-| KOMIB              | Only for flights terminating within the EDDN (Nuernberg) area                                                     |
-| Metro (MTR)        | Special permission required, non RNAV equipped aircraft only                                                      |
-| Ried (RID)         | Special permission required, non RNAV equipped aircraft only                                                      |
-| SOBRA              | For flights intending to proceed via Y180/Y181 airways                                                            |
-| SULUS              | Not for flights terminating within the EDDN area                                                                  |
-| Taunus (TAI)       | Special permission required; non RNAV equipped aircraft only                                                      |
-| TOBAK              | Not for flights proceeding via airway Z10                                                                         |
-| ULKIG              | For flights intending to proceed via Y180/Y181 airways                                                            |
+| Nombre de la salida | Regla                                                                                                            |
+|:--------------------|:----------------------------------------------------------------------------------------------------------------:|
+| KOMIB              | Solo para vuelos con destino en el área de EDDN (Núremberg)                                                       |
+| Metro (MTR)        | Requiere permiso especial, solo aeronaves sin equipo RNAV                                                         |
+| Ried (RID)         | Requiere permiso especial, solo aeronaves sin equipo RNAV                                                         |
+| SOBRA              | Para vuelos que pretendan continuar por las aerovías Y180/Y181                                                    |
+| SULUS              | No para vuelos con destino en el área de EDDN                                                                     |
+| Taunus (TAI)       | Requiere permiso especial; solo aeronaves sin equipo RNAV                                                         |
+| TOBAK              | No para vuelos que procedan por la aerovía Z10                                                                    |
+| ULKIG              | Para vuelos que pretendan continuar por las aerovías Y180/Y181                                                    |
 
-##### Arrivals
-Frankfurt primarily uses the transitions to position aircraft onto downwind or base legs to establish onto instrument procedures for the runways. The STARs are rarely used; they are generally used in the case that an aircraft has lost communications.
+##### Llegadas
+Fráncfort usa principalmente las transiciones para colocar a las aeronaves en tramos de viento en cola o de base y establecerlas en los procedimientos instrumentales de las pistas. Las STAR se usan rara vez; generalmente se emplean cuando una aeronave ha perdido las comunicaciones.
 
-Transitions with the suffix 07N/25N are used to sequence aircraft for arrival onto 07L/25R; 07S/25S for 07C/25C and 07R/25L.
+Las transiciones con el sufijo 07N/25N se usan para secuenciar las llegadas a la 07L/25R; las 07S/25S, para la 07C/25C y la 07R/25L.
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 Langen Radar (Departure)
 Langen Radar (North Approach)
@@ -71,36 +71,36 @@ Langen Radar (South Approach)
 Frankfurt Director
 ```
 
-### Other aerodromes within the Frankfurt Terminal Area
+### Otros aeródromos dentro del área terminal de Fráncfort
 
 ##### Lucius D. Clay Kaserne, ETOU
-Lucius D. Clay Kaserne (Flugplatz Wiesbaden-Erbenheim) is a military use airport, operated by the US Army. It is the headquarters of United States Army Europe. The land here was originally a horse race track in the 1910, but it was converted into an airfield in 1926. The German Luftwaffe took over the field in 1936. The airfield was captured by the US in 1945. The US Army Air Force decided to use the base for its operations in Germany.
+Lucius D. Clay Kaserne (Flugplatz Wiesbaden-Erbenheim) es un aeropuerto de uso militar operado por el Ejército de EE. UU. Es la sede del Ejército de EE. UU. en Europa. El terreno fue originalmente un hipódromo en la década de 1910, pero se convirtió en aeródromo en 1926. La Luftwaffe alemana tomó el campo en 1936. Fue capturado por EE. UU. en 1945. La Fuerza Aérea del Ejército de EE. UU. decidió usar la base para sus operaciones en Alemania.
 
-Runway 07/25, 2100m, concrete
+Pista 07/25, 2100m, hormigón
 
-##### Mainz-Finthen Airport, EDFZ
-Mainz-Finthen Airport (Flugplatz Mainz-Finthen) is an airport 3 miles southwest of Mainz, intended to serve the general aviation community. Mainz-Fithen offers training for helicopters, ultralight aircraft and gyrocopters.
+##### Aeropuerto de Mainz-Finthen, EDFZ
+El aeropuerto de Mainz-Finthen (Flugplatz Mainz-Finthen) está a 3 millas al suroeste de Maguncia y está destinado a la comunidad de aviación general. Mainz-Finthen ofrece formación en helicópteros, ultraligeros y giroplanos.
 
-Runway 08/26, 1000m, asphalt
-Runway 08R/26L, 1000m, grass
+Pista 08/26, 1000m, asfalto
+Pista 08R/26L, 1000m, hierba
 
-##### Frankfurt-Egelsbach Airport, EDFE
-Frankfurt-Egelsbach (Flugplatz Frankfurt-Egelsbach) is the busiest general aviation airport in Germany. In 2007, it saw 77,000 aircraft movements.
+##### Aeropuerto de Frankfurt-Egelsbach, EDFE
+Frankfurt-Egelsbach (Flugplatz Frankfurt-Egelsbach) es el aeropuerto de aviación general más concurrido de Alemania. En 2007 registró 77.000 movimientos de aeronaves.
 
-Runway 08/26, 1400m, asphalt
-Runway 08/26, 670m, grass
+Pista 08/26, 1400m, asfalto
+Pista 08/26, 670m, hierba
 
-### Videomap
-Provided with the videomap is a top down view of Frankfurt Airport.
+### Mapa de vídeo
+El mapa de vídeo incluye una vista cenital del aeropuerto de Fráncfort.
 
-The videomap also contains:
-* Top down view of Flugplatz Wiesbaden-Erbenheim;
-* Top down view of Mainz-Finthen Airport;
-* Top down view of Frankfurt-Egelsbach Airport;
-* All NDBs and VORs within and outside of Frankfurt airspace;
-* Various radials used by the non-RNAV SIDs;
-* Extended centrelines.
+El mapa de vídeo contiene además:
+* Vista cenital de Flugplatz Wiesbaden-Erbenheim;
+* Vista cenital del aeropuerto de Mainz-Finthen;
+* Vista cenital del aeropuerto de Frankfurt-Egelsbach;
+* Todos los NDB y VOR dentro y fuera del espacio aéreo de Fráncfort;
+* Varias radiales usadas por las SID sin RNAV;
+* Prolongaciones del eje de pista.
 
 
-### Additional Resources
-<a href="http://www.vacc-sag.org/airport/EDDF" target="_blank">VATSIM Germany</a>
+### Recursos adicionales
+<a href="http://www.vacc-sag.org/airport/EDDF" target="_blank">VATSIM Alemania</a>

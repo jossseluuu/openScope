@@ -1,84 +1,84 @@
-### About this facility
+### Sobre esta instalación
 
-Norcal TRACON, San Francisco, USA  
-470,166 aircraft movements in 2018 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+TRACON de Norcal, San Francisco, EE. UU.  
+470.166 movimientos de aeronaves en 2018 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-This is the TRACON position at SFO, serving San Francisco International Airport, one of three major commercial airports in the San Francisco/San Jose/Oakland area.
+Esta es la posición de TRACON en SFO, que da servicio al Aeropuerto Internacional de San Francisco, uno de los tres grandes aeropuertos comerciales del área de San Francisco/San José/Oakland.
 
-### Airspace
+### Espacio aéreo
 
-Class B airspace extends to 19,000 feet above sea level, encompassing the area around the airport.
+El espacio aéreo de clase B llega hasta 19.000 ft sobre el nivel del mar y abarca el área alrededor del aeropuerto.
 
-### Instrument Procedures
+### Procedimientos de instrumentos
 
-##### San Francisco International Airport has 13 STAR procedures, and 12 SID procedures.
+##### El Aeropuerto Internacional de San Francisco tiene 13 procedimientos STAR y 12 procedimientos SID.
 
-##### SIDs
+##### SID
 
-| PROCEDURES → | CIITY3 | GAPPP7 | GNNRR2 | MOLEN8 | NIITE3 | OFFSH2   |
+| PROCEDIMIENTOS → | CIITY3 | GAPPP7 | GNNRR2 | MOLEN8 | NIITE3 | OFFSH2   |
 |--------------|--------|--------|--------|--------|--------|----------|
-| RUNWAYS ↓    | City   | Gap    | Gunner | Molen  | Night  | Offshore |
+| PISTAS ↓     | City   | Gap    | Gunner | Molen  | Night  | Offshore |
 | 1's          |        | ✔      |        | ✔      | ✔      | ✔        |
 | 10's         | ✔      | ✔      |        | ✔      |        |          |
 | 19's         | ✔      | ✔      |        | ✔      |        |          |
 | 28's         |        | ✔      | ✔      | ✔      | ✔      | ✔        |
 
-| PROCEDURES → | SAHEY3 | SFO4          | SNTNA2  | SSTIK4 | TRUKN2   | WESLA4 |
+| PROCEDIMIENTOS → | SAHEY3 | SFO4          | SNTNA2  | SSTIK4 | TRUKN2   | WESLA4 |
 |--------------|--------|---------------|---------|--------|----------|--------|
-| RUNWAYS ↓    | Sahey  | San Francisco | Santana | Stick  | Truckin' | Wesla  |
+| PISTAS ↓     | Sahey  | San Francisco | Santana | Stick  | Truckin' | Wesla  |
 | 1's          |        | ✔             |         | ✔      | ✔        |        |
 | 10's         | ✔      |               |         |        |          |        |
 | 19's         | ✔      |               |         |        |          |        |
 | 28's         |        | ✔             | ✔       |        | ✔        | ✔      |
 
 
-#### STARs
+#### STAR
 
-| PROCEDURES → | ALWYS2 | BDEGA3 | BSR3    | DYAMD   | MOD9    | PIRAT2 | PYE3        |
+| PROCEDIMIENTOS → | ALWYS2 | BDEGA3 | BSR3    | DYAMD   | MOD9    | PIRAT2 | PYE3        |
 |--------------|--------|--------|---------|---------|---------|--------|-------------|
-| RUNWAYS ↓    | Always | Bodega | Big Sur | Diamond | Modesto | Pirate | Point Reyes |
+| PISTAS ↓     | Always | Bodega | Big Sur | Diamond | Modesto | Pirate | Point Reyes |
 | 1's          |        |        |         |         |         |        | ✔           |
 | 10's         |        |        |         |         |         |        | ✔           |
 | 19's         | ✔      |        |         |         |         | ✔      | ✔           |
-| 28's         |        | ✔      | ✔       | ✔       | ✔       | ✔      | ✔           |
+| 28's         |        | ✔      | ✔       | ✔      | ✔       | ✔      | ✔           |
 
-| PROCEDURES → | RISTI1 | SERFR3 | STINS3 | STLER3  | WWAVS1 | YOSEM3 |
+| PROCEDIMIENTOS → | RISTI1 | SERFR3 | STINS3 | STLER3  | WWAVS1 | YOSEM3 |
 |--------------|--------|--------|--------|---------|--------|--------|
-| RUNWAYS ↓    | Risti  | Surfer | Stins  | Stiller | Waves  | Yosem  |
+| PISTAS ↓     | Risti  | Surfer | Stins  | Stiller | Waves  | Yosem  |
 | 1's          | ✔      |        | ✔      |         |        |        |
 | 10's         | ✔      |        | ✔      |         |        |        |
 | 19's         | ✔      |        | ✔      | ✔       | ✔      |        |
 | 28's         | ✔      | ✔      | ✔      |         |        | ✔      |
 
 
-#### Operation
+#### Operación
 
-##### Preferential RWY
-- With prevailing winds, departures will be off of 28L, 1L, and 1R, and arrivals will be to 28L and R with arrivals from the South landing 28L and from the North landing on 28R
+##### Pista preferente
+- Con vientos predominantes, las salidas serán por la 28L, la 1L y la 1R, y las llegadas a la 28L y la 28R, con las llegadas desde el sur aterrizando en la 28L y las del norte en la 28R
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KSFO (Primary Airport)
+#### KSFO (aeropuerto principal)
 
-San Francisco International Airport  
-470,166 annual operations
+Aeropuerto Internacional de San Francisco  
+470.166 operaciones anuales
 
-San Francisco is the largest international airport in Northern California. It is a hub for United and Alaska Airlines.
+San Francisco es el mayor aeropuerto internacional del norte de California. Es centro de conexiones de United y Alaska Airlines.
 
 #### KOAK
 
-Oakland International Airport
-241,703 annual operations
+Aeropuerto Internacional de Oakland
+241.703 operaciones anuales
 
-Oakland is a large commercial airport to the northeast of San Francisco in Oakland, and serves as a hub for Fedex. This is where Oakland ARTCC and Norcal TRACON are located.
+Oakland es un gran aeropuerto comercial al noreste de San Francisco, en Oakland, y es centro de conexiones de Fedex. Aquí se encuentran el ARTCC de Oakland y el TRACON de Norcal.
 
 #### KSJC
 
-San Jose Norman Y Mineta International Airport
-213,237 annual operations
+Aeropuerto Internacional Norman Y. Mineta de San José
+213.237 operaciones anuales
 
-San Jose is a large commercial airport to the southeast of San Francisco in San Jose.
+San José es un gran aeropuerto comercial al sureste de San Francisco, en San José.
 
-### Additional Resources
-<a href="https://skyvector.com/airport/SFO" target="_blank">KSFO Charts</a>
-<a href="https://www.oakartcc.org/standard-operating-procedures/san-francisco-atct-sop/" target="_blank">VATSIM SOP</a>
+### Recursos adicionales
+<a href="https://skyvector.com/airport/SFO" target="_blank">Cartas de KSFO</a>
+<a href="https://www.oakartcc.org/standard-operating-procedures/san-francisco-atct-sop/" target="_blank">SOP de VATSIM</a>

@@ -12,7 +12,7 @@ refuses requests without a browser User-Agent):
 - EH-ENR 2.1 / 4.1 / 4.4-en-GB.html saved as ENR-2.1.html, ENR-4.1.html, ENR-4.4.html
 - the chart PDFs (EHAM-SID-*.pdf, EHAM-STAR.pdf, EHAM-TRAN-*.pdf, EHAM-IAC-*.pdf), whose waypoint
   coordinate tables are read with `pdftotext -layout`
-See docs/aeropuertos/crear-aeropuerto.md.
+See docs/en/aeropuertos/crear-aeropuerto.md.
 
 Written by hand, with their source:
 - runway combinations: Schiphol selects them from a preferential runway system without a fixed table

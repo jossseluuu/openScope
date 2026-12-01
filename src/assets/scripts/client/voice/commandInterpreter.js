@@ -8,7 +8,7 @@ import { cleanText, normalizePhraseology } from './phraseologyNormalizer';
  * Deterministic: a grammar per instruction, no external service. The callsign is looked up only among the
  * aircraft on the scope, by ICAO code or by the airline's radio telephony.
  *
- * The phraseology of each instruction follows the bot command matrix (docs/bots/matriz-comandos.md).
+ * The phraseology of each instruction follows the bot command matrix (docs/en/bots/matriz-comandos.md).
  */
 
 /**

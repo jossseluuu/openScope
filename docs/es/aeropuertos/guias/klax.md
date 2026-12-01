@@ -1,24 +1,24 @@
-## KLAX - Los Angeles International Airport
+## KLAX - Aeropuerto internacional de Los Ángeles
 
-### About this facility
-Southern California TRACON (SCT), San Diego, California, USA
-2,278,058 annual operations in 2019 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+### Acerca de esta instalación
+TRACON del Sur de California (SCT), San Diego, California, EE. UU.
+2.278.058 operaciones anuales en 2019 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-### Airspace
-The Southern California TRACON, or SoCal TRACON, as it is nicknamed, provides radar air traffic approach control services to all arriving and departing aircraft for most airports in southern California. SCT's airspace covers a massive area from 20 miles north of Burbank to the US/Mexican border and from San Bernardino to Santa Catalina Island. Airports receiving SCT services include Burbank Airport, John Wayne Airport, Los Angeles International Airport, Long Beach Airport, March AFB, MCAS Miramar, NAS North Island, Ontario Airport, San Diego International Airport, Van Nuys Airport and many more smaller airports that service general aviation, making it one of the busiest air traffic control facilities in the world.
+### Espacio aéreo
+La TRACON del Sur de California, o SoCal TRACON, como se la conoce popularmente, presta servicios de control de aproximación radar a todas las aeronaves en llegada y salida de la mayoría de los aeropuertos del sur de California. El espacio aéreo de SCT cubre una enorme área, desde 20 millas al norte de Burbank hasta la frontera entre EE. UU. y México, y desde San Bernardino hasta la isla de Santa Catalina. Los aeropuertos que reciben servicios de SCT incluyen el aeropuerto de Burbank, el aeropuerto John Wayne, el aeropuerto internacional de Los Ángeles, el aeropuerto de Long Beach, March AFB, MCAS Miramar, NAS North Island, el aeropuerto de Ontario, el aeropuerto internacional de San Diego, el aeropuerto de Van Nuys y muchos otros aeropuertos menores que sirven a la aviación general, lo que la convierte en una de las instalaciones de control de tránsito aéreo más transitadas del mundo.
 
-#### Sectors Available in openScope
-SCT is divided into 6 main areas, each of which has multiple individual sectors that are worked by controllers.
+#### Sectores disponibles en openScope
+SCT se divide en 6 áreas principales, cada una con varios sectores individuales que atienden los controladores.
 
-| Area            | Sector         | Callsign  | Available in openScope |
+| Área            | Sector         | Indicativo | Disponible en openScope |
 |-----------------|----------------|-----------|------------------------|
 | 1 - Burbank     | M - Moorpark   | BUR_M_APP | No                     |
 | 1 - Burbank     | V - Valley     | BUR_V_APP | No                     |
 | 1 - Burbank     | W - Woodland   | BUR_W_APP | No                     |
-| 2 - Los Angeles | D - Downey     | LAX_D_APP | Yes                    |
-| 2 - Los Angeles | F - Feeder     | LAX_F_APP | Yes                    |
-| 2 - Los Angeles | U - Stadium    | LAX_U_APP | Yes                    |
-| 2 - Los Angeles | Z - Zuma       | LAX_Z_APP | Yes                    |
+| 2 - Los Angeles | D - Downey     | LAX_D_APP | Sí                     |
+| 2 - Los Angeles | F - Feeder     | LAX_F_APP | Sí                     |
+| 2 - Los Angeles | U - Stadium    | LAX_U_APP | Sí                     |
+| 2 - Los Angeles | Z - Zuma       | LAX_Z_APP | Sí                     |
 | 3 - Empire      | N - Norton     | ONT_N_APP | No                     |
 | 3 - Empire      | P - Pomona     | ONT_P_APP | No                     |
 | 3 - Empire      | S - Springs    | PSP_S_APP | No                     |
@@ -28,82 +28,82 @@ SCT is divided into 6 main areas, each of which has multiple individual sectors 
 | 5 - San Diego   | E - East       | SAN_E_APP | No                     |
 | 5 - San Diego   | N - North      | SAN_N_APP | No                     |
 | 5 - San Diego   | W - West/Wizky | SAN_W_APP | No                     |
-| 6 - Del Rey     | N - Malibu     | LAX_N_DEP | Yes                    |
-| 6 - Del Rey     | S - Manhattan  | LAX_S_DEP | Yes                    |
-| 6 - Del Rey     | X - Newport    | LAX_X_DEP | Yes                    |
+| 6 - Del Rey     | N - Malibu     | LAX_N_DEP | Sí                     |
+| 6 - Del Rey     | S - Manhattan  | LAX_S_DEP | Sí                     |
+| 6 - Del Rey     | X - Newport    | LAX_X_DEP | Sí                     |
 
-The area available for control in openScope is a combination of the Los Angeles area (responsible for arrivals into LAX) and the Del Rey area (responsible for departures out of LAX) in a West configuration (landing and departing 24L/R & 25L/R).
+El área disponible para el control en openScope es una combinación del área de Los Ángeles (responsable de las llegadas a LAX) y del área de Del Rey (responsable de las salidas de LAX) en configuración oeste (aterrizando y despegando por 24L/R y 25L/R).
 
-### Procedures
-LAX is obviously a very complex airport with numerous departing and arriving procedures (47 to be precise!). These procedures are designed carefully to minimize conflict between aircraft flying within the SCT and reduce noise around the Los Angeles area.
+### Procedimientos
+LAX es, obviamente, un aeropuerto muy complejo, con numerosos procedimientos de salida y llegada (¡47 para ser exactos!). Estos procedimientos están diseñados con cuidado para minimizar los conflictos entre las aeronaves que vuelan dentro de SCT y reducir el ruido en el área de Los Ángeles.
 
-#### SIDs
-Most departure procedures have a 'mirror' procedure to be used at night, designed for noise reduction. Aircraft in openScope will file for either the day or night procedures, although these can be changed with the `SID` or `route` commands, if you'd like. Some procedures also require ATC to vector aircraft to different waypoints before continuing on the departure. The table bellow summarizes this information.
+#### SID
+La mayoría de los procedimientos de salida tienen un procedimiento «espejo» para su uso nocturno, diseñado para reducir el ruido. Las aeronaves de openScope presentarán plan con el procedimiento diurno o el nocturno, aunque pueden cambiarse con los comandos `SID` o `route`, si lo deseas. Algunos procedimientos también requieren que el ATC vectorice a las aeronaves hacia distintos puntos de recorrido antes de continuar con la salida. La tabla siguiente resume esta información.
 
-| SID    | RNAV | Runways       | Time of Day |  Vectors to  | Top Altitude    |
+| SID    | RNAV | Pistas        | Franja horaria | Vectores a   | Altitud máxima  |
 |--------|------|---------------|-------------|--------------|-----------------|
-| SXC8   | No   | 6L/R & 7L/R   | Any         | SXC          | Assigned by ATC |
-| CHATY5 | No   | 6L/R & 7L/R   | Any         | V23 to CHATY | Assigned by ATC |
-| DARRK3 | Yes  | 24L/R & 25L/R | Night Only  | n/a          | FL230           |
-| DOTSS2 | Yes  | 24L/R & 25L/R | Any         | n/a          | 17000ft         |
-| GARDY3 | Yes  | 6L/R & 7L/R   | Any         | TRAAP (7L/R) | Assigned by ATC |
-| GMN7   | No   | All           | Day Only    | V23 to GMN   | Assigned by ATC |
-| LADYJ4 | Yes  | 24L/R & 25L/R | Day Only    | n/a          | 8000ft          |
-| LAXX1  | No   | All           | Any         | SLI          | Assigned by ATC |
-| MOOOS2 | Yes  | 24L/R & 25L/R | Any         | DTAIL        | 9000ft          |
-| MUELR4 | Yes  | 24L/R & 25L/R | Any         | n/a          | 10000ft         |
-| ORCKA4 | Yes  | 24L/R & 25L/R | Day Only    | KLIPR        | FL230           |
-| OSHNN8 | Yes  | 24L/R & 25L/R | Night Only  | n/a          | 17000ft         |
-| PRCH3  | No   | All           | Any         | DINTY/FICKY  | Assigned by ATC |
-| PNDAH2 | Yes  | 24L/R & 25L/R | Any         | n/a          | FL200           |
-| SLI8   | No   | All           | Any         | SLI          | Assigned by ATC |
-| SEBBY3 | No   | 24L/R & 25L/R | Any         | SLI          | Assigned by ATC |
-| SKWRL2 | Yes  | 24L/R & 25L/R | Any         | RCKYY        | Assigned by ATC |
-| SUMMR2 | Yes  | 24L/R & 25L/R | Any         | n/a          | FL230           |
-| TRTON2 | Yes  | 6L/R & 7L/R   | Any         | TRTON        | FL230           |
-| TUSTI2 | Yes  | 6L/R & 7L/R   | Any         | BUULI        | 17000ft         |
-| VTU8   | No   | All           | Any         | VTU          | Assigned by ATC |
-| WNNDY3 | Yes  | 6L/R & 7L/R   | Any         | JRGSN (7L/R) | FL230           |
-| ZILLI4 | Yes  | 24L/R & 25L/R | Any         | n/a          | 14000ft         |
+| SXC8   | No   | 6L/R y 7L/R   | Cualquiera  | SXC          | Asignada por ATC |
+| CHATY5 | No   | 6L/R y 7L/R   | Cualquiera  | V23 a CHATY  | Asignada por ATC |
+| DARRK3 | Sí   | 24L/R y 25L/R | Solo noche  | n/a          | FL230           |
+| DOTSS2 | Sí   | 24L/R y 25L/R | Cualquiera  | n/a          | 17000ft         |
+| GARDY3 | Sí   | 6L/R y 7L/R   | Cualquiera  | TRAAP (7L/R) | Asignada por ATC |
+| GMN7   | No   | Todas         | Solo día    | V23 a GMN    | Asignada por ATC |
+| LADYJ4 | Sí   | 24L/R y 25L/R | Solo día    | n/a          | 8000ft          |
+| LAXX1  | No   | Todas         | Cualquiera  | SLI          | Asignada por ATC |
+| MOOOS2 | Sí   | 24L/R y 25L/R | Cualquiera  | DTAIL        | 9000ft          |
+| MUELR4 | Sí   | 24L/R y 25L/R | Cualquiera  | n/a          | 10000ft         |
+| ORCKA4 | Sí   | 24L/R y 25L/R | Solo día    | KLIPR        | FL230           |
+| OSHNN8 | Sí   | 24L/R y 25L/R | Solo noche  | n/a          | 17000ft         |
+| PRCH3  | No   | Todas         | Cualquiera  | DINTY/FICKY  | Asignada por ATC |
+| PNDAH2 | Sí   | 24L/R y 25L/R | Cualquiera  | n/a          | FL200           |
+| SLI8   | No   | Todas         | Cualquiera  | SLI          | Asignada por ATC |
+| SEBBY3 | No   | 24L/R y 25L/R | Cualquiera  | SLI          | Asignada por ATC |
+| SKWRL2 | Sí   | 24L/R y 25L/R | Cualquiera  | RCKYY        | Asignada por ATC |
+| SUMMR2 | Sí   | 24L/R y 25L/R | Cualquiera  | n/a          | FL230           |
+| TRTON2 | Sí   | 6L/R y 7L/R   | Cualquiera  | TRTON        | FL230           |
+| TUSTI2 | Sí   | 6L/R y 7L/R   | Cualquiera  | BUULI        | 17000ft         |
+| VTU8   | No   | Todas         | Cualquiera  | VTU          | Asignada por ATC |
+| WNNDY3 | Sí   | 6L/R y 7L/R   | Cualquiera  | JRGSN (7L/R) | FL230           |
+| ZILLI4 | Sí   | 24L/R y 25L/R | Cualquiera  | n/a          | 14000ft         |
 
-#### STARs
-Arrival procedures into KLAX bring aircraft from outside the SCT to a small area surrounding the ILSs. ATC must vector aircraft from the IAFs to the ILSs. The diagram below (from the VATSIM vZLA) shows the usual vectoring procedures followed by ATC:  
+#### STAR
+Los procedimientos de llegada a KLAX llevan a las aeronaves desde fuera de SCT hasta una pequeña área que rodea los ILS. El ATC debe vectorizar a las aeronaves desde los IAF hasta los ILS. El diagrama siguiente (de vZLA de VATSIM) muestra los procedimientos habituales de vectorización que sigue el ATC:  
 
-![Vectoring Diagram](https://laartcc.org/uploads/lightbox/KLAX%20FINALS%20WEST.png)
+![Diagrama de vectorización](https://laartcc.org/uploads/lightbox/KLAX%20FINALS%20WEST.png)
 
-NOTE: Aircraft on the HLYWD and ANJLL arrivals are too far away to intercept the ILS glidepath at KRAIN/SKOLL. We recommend descending aircraft to 7000ft-8000ft to allow aircraft to descend on the glidepath once the ILS is captured.
+NOTA: Las aeronaves en las llegadas HLYWD y ANJLL están demasiado lejos para interceptar la trayectoria de planeo del ILS en KRAIN/SKOLL. Recomendamos descender las aeronaves a 7000ft-8000ft para que puedan descender por la trayectoria de planeo una vez capturado el ILS.
 
-#### Operation
+#### Operación
 
-##### Preferential RWYs
-- With prevailing winds from the West, departures will be off of 24L and 25R, and arrivals will be to 24R and 25L with arrivals from the South and East usually landing 25L and from the North and West landing on 24R
-- KLAX usually operates an "Over Ocean" configuration at night, where aircraft will depart from runways 24L and 25R and land in the opposite direction on 6L and 7R. This configuration is not simulated in openScope.
+##### Pistas preferentes
+- Con vientos predominantes del oeste, las salidas serán por 24L y 25R, y las llegadas a 24R y 25L; las llegadas desde el sur y el este aterrizan normalmente en 25L y las del norte y el oeste en 24R
+- KLAX suele operar una configuración «Over Ocean» por la noche, en la que las aeronaves despegan por las pistas 24L y 25R y aterrizan en sentido contrario por 6L y 7R. Esta configuración no se simula en openScope.
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KLAX (Primary Airport)  
-Los Angeles International Airport  
-710,989 annual operations  
+#### KLAX (aeropuerto principal)  
+Aeropuerto internacional de Los Ángeles  
+710.989 operaciones anuales  
 
-Commonly referred to as LAX, it is the primary international airport serving Los Angeles and its surrounding metropolitan area. In 2019, LAX handled 88,068,013 passengers, making it the world's third busiest and the United States' second busiest airport. LAX is a major international gateway to the United States, and also serves a connection point for passengers traveling internationally. The airport holds the record for the world's busiest origin and destination airport, since relative to other airports, many more travelers begin or end their trips in Los Angeles than use it as a connection. It is also the only airport to rank among the top five U.S. airports for both passenger and cargo traffic.
+Comúnmente conocido como LAX, es el principal aeropuerto internacional que sirve a Los Ángeles y a su área metropolitana. En 2019, LAX gestionó 88.068.013 pasajeros, lo que lo convierte en el tercer aeropuerto más transitado del mundo y el segundo de Estados Unidos. LAX es una importante puerta de entrada internacional a Estados Unidos y también sirve como punto de conexión para pasajeros que viajan a nivel internacional. El aeropuerto ostenta el récord de aeropuerto de origen y destino más transitado del mundo, ya que, en comparación con otros aeropuertos, muchos más viajeros comienzan o terminan su viaje en Los Ángeles que los que lo usan como conexión. Es también el único aeropuerto que figura entre los cinco primeros de EE. UU. tanto en tráfico de pasajeros como de carga.
 
 #### KHHR
-Jack Northrop Field/Hawthorne Municipal Airport  
-80,793 annual operations  
-3.8nm East of KLAX  
+Jack Northrop Field/Aeropuerto municipal de Hawthorne  
+80.793 operaciones anuales  
+3,8 nm al este de KLAX  
 
-This small GA airport is in very close proximity to the considerably larger Los Angeles International Airport so special consideration must be paid to avoid encroaching on the LAX airspace. The airport is the home base for approximately 150 general aviation aircraft, and multiple flight training schools. Tesla Design Studio, SpaceX and The Boring Company are all located at the airport.
+Este pequeño aeropuerto de aviación general está muy próximo al considerablemente mayor aeropuerto internacional de Los Ángeles, por lo que hay que prestar especial atención para evitar invadir el espacio aéreo de LAX. El aeropuerto es la base de unas 150 aeronaves de aviación general y de varias escuelas de formación de vuelo. Tesla Design Studio, SpaceX y The Boring Company están todas ubicadas en el aeropuerto.
 
 #### KTOA
-Torrance/Zamperini Field Airport  
-135,620 annual operations  
-9.0nm Southeast of KLAX  
+Aeropuerto Torrance/Zamperini Field  
+135.620 operaciones anuales  
+9,0 nm al sureste de KLAX  
 
-Zamperini Field is a small airport three miles (5 km) southwest of downtown Torrance, in Los Angeles County. It's home to the Western Museum of Flight as well as the Robinson Helicopter Company. Their entire production, assembly, and testing facilities are on the southeast side of the airfield and are the largest buildings at the field.
+Zamperini Field es un pequeño aeropuerto situado a tres millas (5 km) al suroeste del centro de Torrance, en el condado de Los Ángeles. Alberga el Western Museum of Flight y la Robinson Helicopter Company. Todas sus instalaciones de producción, montaje y pruebas están en el lado sureste del aeródromo y son los edificios más grandes del campo.
 
-### Additional Resources
-<a href="https://www.youtube.com/watch?v=UHwg3yrOgtE" target="_blank">VASAviation: Los Angeles Stadium Sector (West Configuration)</a>  
-<a href="https://laartcc.org/uploads/lightbox/KLAX%20FINALS%20WEST.png" target="_blank">VATSIM vZLA's Vectoring Diagram</a>  
-<a href="https://laartcc.org/document/socal-tracon-general-sop" target="_blank">VATSIM vZLA's SCT General SOP</a>  
-<a href="https://laartcc.org/document/socal-tracon-area-2-los-angeles" target="_blank">VATSIM vZLA's SCT Los Angeles Area SOP</a>  
-<a href="https://laartcc.org/document/socal-tracon-area-6-del-rey" target="_blank">VATSIM vZLA's SCT Del Rey Area SOP</a>  
+### Recursos adicionales
+<a href="https://www.youtube.com/watch?v=UHwg3yrOgtE" target="_blank">VASAviation: sector Stadium de Los Ángeles (configuración oeste)</a>  
+<a href="https://laartcc.org/uploads/lightbox/KLAX%20FINALS%20WEST.png" target="_blank">Diagrama de vectorización de vZLA de VATSIM</a>  
+<a href="https://laartcc.org/document/socal-tracon-general-sop" target="_blank">SOP general de SCT de vZLA de VATSIM</a>  
+<a href="https://laartcc.org/document/socal-tracon-area-2-los-angeles" target="_blank">SOP del área de Los Ángeles de SCT de vZLA de VATSIM</a>  
+<a href="https://laartcc.org/document/socal-tracon-area-6-del-rey" target="_blank">SOP del área de Del Rey de SCT de vZLA de VATSIM</a>  

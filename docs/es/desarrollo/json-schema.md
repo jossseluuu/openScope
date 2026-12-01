@@ -1,86 +1,86 @@
-# JSON Schema Standards
+# Estándares de JSON Schema
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+## Visión general
 
-## Overview
+### Motivación
 
-### Rationale
+Usamos muchos archivos JSON para guardar distintos tipos de datos, entre ellos el contenido del simulador (aeronaves,
+aerolíneas y aeropuertos), pero también configuración (por ejemplo, la lista de aeropuertos que se cargan) y otras
+funcionalidades, como el autocompletado y el tutorial. Existe documentación para desarrolladores que detalla la
+estructura y el formato de algunos de estos archivos, pero incluso esa se queda a veces desfasada a medida que se
+implementan funcionalidades nuevas.
 
-We use lots of JSON files to store various types of data, including simulator content such as aircraft, airlines and airports,
-but also for configuration, e.g. the airport load list, and for other features, such as autcomplete and the tutorial. There is 
-developer documentation that details the structure and format of some of these files, but even those sometimes get outdated as
-new features get implemented.
+La [issue #1777](https://github.com/openscope/openscope/issues/1777) es una iniciativa para adoptar la validación
+automática de JSON como parte de nuestro flujo de desarrollo. Ayudará a detectar problemas en los archivos JSON, que
+hasta ahora se han basado sobre todo en la revisión manual de las pull requests y en las pruebas de juego.
 
-[Issue #1777](https://github.com/openscope/openscope/issues/1777) is an initiative to adopt automatic JSON validation as part of
-our development workflow. This will help with catching problems in JSON files, which has hitherto relied primarily on manual
-review of pull requests and playtesting.
+### Qué es JSON Schema
 
-### What is JSON Schema?
+[JSON Schema](https://json-schema.org/understanding-json-schema/about.html) es una especificación que permite
+describir la estructura de los datos JSON. Está escrita en JSON y ofrece un método legible por personas y por
+máquinas para codificar los formatos de datos de nuestros archivos JSON. Esto sirve como documentación de nuestros
+formatos de datos y puede usarse para hacer pruebas automáticas que garanticen que los datos son válidos.
 
-[JSON Schema](https://json-schema.org/understanding-json-schema/about.html) is a specification that provides a way to describe
-the structure of JSON data. Itself written in JSON, it offers a human- & machine-readable method to encode the data formats of
-our JSON files. This helps serve as documentation of our data formats, and can be used to perform automated testing to ensure
-that data is valid.
+### Este documento
 
-### This Document
+Este documento recoge los estándares y las convenciones de JSON Schema que se usan en todo este repositorio, para dar
+un mayor nivel de coherencia que el de limitarse a cumplir la especificación de JSON Schema (es decir, ser un JSON
+Schema válido). Igual que las convenciones de código mejoran la legibilidad y el mantenimiento del código, este
+documento ofrece una lista de comprobación para que nuestros archivos JSON Schema tengan un aspecto coherente entre
+sí, e impone un nivel mínimo de información para documentar de forma significativa los formatos de datos que se
+describen.
 
-This document outlines standards and conventions for JSON Schema used throughout this repository, providing for a greater level
-of consistency beyond simply complying with the JSON Schema specification (i.e. being a valid JSON Schema). Just as coding
-conventions improve the readability and maintainability of code, this document provides a checklist to help ensure that our
-JSON Schema files look consistent with one another, and enforces a bare minimum level of information required to provide
-meaningful documentation of the data formats being described.
-
-As we are just beginning to adopt JSON Schema, this document currently only serves as a starting point. These conventions may
-evolve to meet emerging needs as we gradually expand the use of JSON Schema and automatic validation to cover more types of
-JSON data and files.
+Como estamos empezando a adoptar JSON Schema, este documento es por ahora solo un punto de partida. Estas convenciones
+pueden evolucionar para atender necesidades nuevas a medida que ampliemos gradualmente el uso de JSON Schema y de la
+validación automática a más tipos de datos y archivos JSON.
 
 ---
 
-### JSON Schema Documents
+### Documentos JSON Schema
 
-Files with extension `*.schema.json`; these must:
+Archivos con extensión `*.schema.json`; deben:
 
-- identify the version of JSON Schema meta-schema used, e.g.:  
+- identificar la versión del metaesquema de JSON Schema que usan, por ejemplo:  
   `"$schema": "https://json-schema.org/draft/2019-09/schema"`
-- validate against the meta-schema specified (= be a valid schema)
-- have `$id` specifying its absolute URI in the root schema  
-  this should match glob `http://openscope.io/assets/**/*.schema.json`
-- have a `title`; `description` is optional
-- order: `$schema`, `$id`, `title`, `description` (optional), `type`, then etc.; and finally `$defs` (if any)
+- validar contra el metaesquema indicado (= ser un esquema válido)
+- tener `$id` con su URI absoluta en el esquema raíz  
+  debe coincidir con el patrón `http://openscope.io/assets/**/*.schema.json`
+- tener un `title`; `description` es opcional
+- orden: `$schema`, `$id`, `title`, `description` (opcional), `type`, luego el resto; y por último `$defs` (si hay)
 
-### Sub-schemas
+### Subesquemas
 
-i.e. each described field/property; these must:
+Es decir, cada campo o propiedad descrita; deben:
 
-- provide an explanatory `description`; `title` is optional
-  - exception: description optional when inlining a re-usable sub-schema via `"$ref": "..."`  
-    these would already have been described in their own definition, and have a meaningful name
-  - exception: description optional for arrays using list validation  
-    it's a list of whatever is described under its `items`, so further explanation may be elided to avoid being redundant
-    - arrays using tuple validation are not exempt!
-- order: `title` (optional), `description`, `type`, then etc.
+- aportar una `description` explicativa; `title` es opcional
+  - excepción: `description` es opcional al incluir en línea un subesquema reutilizable mediante `"$ref": "..."`  
+    ya estarían descritos en su propia definición y tienen un nombre con significado
+  - excepción: `description` es opcional en los arrays con validación de lista  
+    es una lista de lo que se describa en `items`, así que puede omitirse más explicación para no ser redundante
+    - ¡los arrays con validación de tupla no están exentos!
+- orden: `title` (opcional), `description`, `type`, luego el resto
 
-### Re-usable Sub-schemas
+### Subesquemas reutilizables
 
-These must:
+Deben:
 
-- be defined in `$defs` property of root schema
-  - do not use `definitions` (obsolete method, but still appears in some older tutorials/docs)
-  - for ease of lookup, must be immediate child of `$defs`, not nested elsewhere
-- be defined under a camelCase key, e.g. `tutorialStep`
-  - key is a straightforward noun describing what it is
-  - do not append "definition"/"def" e.g. ~`tutorialStepDefinition`~ / ~`tutorialStepDef`~
-- have `$anchor` value, identical to the key
-  - do not use `$id`!
-- order: `$anchor`, `title` (optional), `description`, `type`, then etc.
+- definirse en la propiedad `$defs` del esquema raíz
+  - no usar `definitions` (método obsoleto, aunque aún aparece en algunos tutoriales y documentos antiguos)
+  - para facilitar la búsqueda, deben ser hijos directos de `$defs`, no estar anidados en otro sitio
+- definirse bajo una clave en camelCase, por ejemplo `tutorialStep`
+  - la clave es un sustantivo sencillo que describe lo que es
+  - no añadir «definition»/«def», por ejemplo ~`tutorialStepDefinition`~ / ~`tutorialStepDef`~
+- tener un valor `$anchor` idéntico a la clave
+  - ¡no usar `$id`!
+- orden: `$anchor`, `title` (opcional), `description`, `type`, luego el resto
 
-### Comments
+### Comentarios
 
-JSON does not allow javascript-style comments; these are workarounds that we use
+JSON no permite comentarios al estilo de JavaScript; estas son las soluciones alternativas que usamos
 
 - `$comment`
-  - this key is defined by the JSON Schema specification as a way to add comments in schema documents
+  - esta clave la define la especificación de JSON Schema como una forma de añadir comentarios en los documentos de esquema
 
 - `_comment`
-  - standardized key to be used for comments in JSON files
-  - this should be included as an allowable optional property of objects wherever someone might reasonably want to add a dev comment about the data in a JSON file
+  - clave estandarizada para usar en comentarios dentro de archivos JSON
+  - debe incluirse como propiedad opcional permitida en los objetos siempre que alguien pueda querer razonablemente añadir un comentario de desarrollo sobre los datos de un archivo JSON

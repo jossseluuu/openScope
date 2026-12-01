@@ -1,58 +1,58 @@
-### About Manchester
-Manchester Ringway International Airport is an international airport, serving the North of England. It is located 14km from Manchester city centre, on the rural-urban fringe.
+### Sobre Manchester
+El Aeropuerto Internacional de Manchester Ringway es un aeropuerto internacional que sirve al norte de Inglaterra. Está situado a 14km del centro de la ciudad de Manchester, en la franja de transición entre lo rural y lo urbano.
 
-The airport was initially known as Ringway Airport when it opened in 1938. It was used as an RAF base in World War Two, then later bought out by the Manchester Airports Group which owns various other airports such as East Midlands Airport and London Stansted Airport.
+El aeropuerto se conocía inicialmente como Ringway Airport cuando se inauguró en 1938. Se usó como base de la RAF durante la Segunda Guerra Mundial y más tarde fue adquirido por Manchester Airports Group, que posee otros aeropuertos como East Midlands y Londres-Stansted.
 
-### Statistics
-27,791,274 passengers in 2016-2017
-203,631 aircraft movement in 2016-2017
+### Estadísticas
+27.791.274 pasajeros en 2016-2017
+203.631 movimientos de aeronaves en 2016-2017
 
-### About the Manchester Area Control Centre
-The Manchester Area Control Centre controls most aircraft over the north of England, the Midlands and North Wales between 2,500ft and FL285. It is located in the operations centre of NATS in Prestwick, hence the callsign "Scottish Control". The west sector is available for you to control within openScope.
+### Sobre el centro de control de área de Manchester
+El centro de control de área de Manchester (MACC) controla la mayoría de las aeronaves sobre el norte de Inglaterra, las Midlands y el norte de Gales entre 2.500ft y FL285. Está situado en el centro de operaciones de NATS en Prestwick, de ahí el indicativo «Scottish Control». El sector oeste está disponible para que lo controles en openScope.
 
-The file "MAN West and East xxxx_xx.pdf" from <a href="https://vatsim.uk/download/info/?downloadID=00200" target="_blank">here</a> may be useful to understand the MACC.
-
-
-### Standard Operating Procedures
-###### Preferential Runway
-Runways 23L and R should be used for all movements when the tailwind component is not greater than 5kt on the runway or at 2000ft.
-During dual-runway operations, 23L should be used for takeoffs and 23R for landing. Dual-runway operations should only be used during peak times or in exceptional circumstances. Otherwise, single-runway operations is in use where 23R is used for both takeoffs and landings, as runway 23L does not have an Instrument Landing System.
-
-##### Noise Limits
-Each aircraft should, after takeoff be operated method possible. Aircraft exceeding the following noise restrictions will be fined £750 sterling, plus an additional £150 for each decibel thereafter.
-
-|  Time (local) | Maximum level in decibels |
-|:-------------:|:-------------------------:|
-|  0600 - 0700  |           82              |
-|  0700 - 2300  |           90              |
-|  2300 - 2330  |           82              |
-|  2330 - 0600  |           81              |
+El archivo «MAN West and East xxxx_xx.pdf» de <a href="https://vatsim.uk/download/info/?downloadID=00200" target="_blank">aquí</a> puede ser útil para entender el MACC.
 
 
-### Instrument Procedures
-Manchester has various instrument departures and standard terminal arrival routes.
+### Procedimientos operativos normalizados
+###### Pista preferente
+Las pistas 23L y 23R deben usarse para todos los movimientos cuando la componente de viento en cola no sea superior a 5kt en la pista ni a 2000ft.
+En operaciones con doble pista, la 23L debe usarse para despegues y la 23R para aterrizajes. Las operaciones con doble pista solo deben usarse en horas punta o en circunstancias excepcionales. En caso contrario se opera con una sola pista, la 23R, para despegues y aterrizajes, ya que la pista 23L no tiene sistema de aterrizaje por instrumentos (ILS).
 
-##### Departures
-Noise Abatement Procedures are built into all departures. There are a few rules as to when some departures can be used.
-A maximum speed of 250 knots should be maintained below FL100.
+##### Límites de ruido
+Cada aeronave debe operarse, tras el despegue, por el método posible para reducir el ruido. Las aeronaves que superen las siguientes restricciones de ruido serán multadas con 750 libras esterlinas, más 150 libras adicionales por cada decibelio de exceso.
 
-|       Departure       |                                               Rule                                                     |
+|  Hora (local) | Nivel máximo en decibelios |
+|:-------------:|:--------------------------:|
+|  0600 - 0700  |            82              |
+|  0700 - 2300  |            90              |
+|  2300 - 2330  |            82              |
+|  2330 - 0600  |            81              |
+
+
+### Procedimientos instrumentales
+Manchester tiene varias salidas instrumentales y rutas normalizadas de llegada.
+
+##### Salidas
+Todas las salidas incorporan procedimientos de atenuación de ruido. Hay algunas reglas sobre cuándo pueden usarse ciertas salidas.
+Debe mantenerse una velocidad máxima de 250 nudos por debajo de FL100.
+
+|       Salida          |                                               Regla                                                    |
 |:---------------------:|:------------------------------------------------------------------------------------------------------:|
-| ASMIM1S/1Z            | Only for runways 05L/R                                                                                 |
-| DESIG1S/1Z            | Only for runways 05L/R                                                                                 |
-| EKLAD1R/1Y            | Only for runways 23L/R                                                                                 |
-| KUXEM1R/1Y            | Only for runways 23L/R                                                                                 |
-| LISTO2R/2Y            | Non-jet aircraft; for aircraft leaving via airways and for leaving controlled airspace via Trent (TNT) |
-| LISTO2S/2Z            | For aircraft leaving via airways and for leaving controlled airspace via Trent (TNT)                   |
-| MONTY1R/1S/1Y/1Z      | For aircraft leaving controlled airspace at MONTY                                                      |
-| Pole Hill 5R/1Y/4S/1Z | For aircraft leaving controlled airspace via airways                                                   |
-| SANBA1R/1Y            | Jet-aircraft only, for runway 23L/R only                                                               |
-| SONEX1R/1Y            | Only for runways 23L/R                                                                                 |
+| ASMIM1S/1Z            | Solo para las pistas 05L/R                                                                             |
+| DESIG1S/1Z            | Solo para las pistas 05L/R                                                                             |
+| EKLAD1R/1Y            | Solo para las pistas 23L/R                                                                             |
+| KUXEM1R/1Y            | Solo para las pistas 23L/R                                                                             |
+| LISTO2R/2Y            | Aeronaves que no son de reacción; para aeronaves que salen por aerovías y para salir del espacio aéreo controlado por Trent (TNT) |
+| LISTO2S/2Z            | Para aeronaves que salen por aerovías y para salir del espacio aéreo controlado por Trent (TNT)        |
+| MONTY1R/1S/1Y/1Z      | Para aeronaves que salen del espacio aéreo controlado en MONTY                                         |
+| Pole Hill 5R/1Y/4S/1Z | Para aeronaves que salen del espacio aéreo controlado por aerovías                                     |
+| SANBA1R/1Y            | Solo aeronaves de reacción, solo para las pistas 23L/R                                                 |
+| SONEX1R/1Y            | Solo para las pistas 23L/R                                                                             |
 
-##### Arrivals
-Aircraft arriving from airways, or via the following fixes should expect the following arrivals
+##### Llegadas
+Las aeronaves que llegan por aerovías, o por los siguientes fijos, deben esperar las siguientes llegadas
 
-|    Fix/Airways    | Arrival |
+|    Fijo/Aerovías  | Llegada |
 |:-----------------:|:-------:|
 | MONTY N864        | MIRSI1A |
 | MALUD             | MIRSI2B |
@@ -65,9 +65,9 @@ Aircraft arriving from airways, or via the following fixes should expect the fol
 | GOLES L975        | ROSUN2E |
 | TILNI P18         | ROSUN4D |
 
-DALEY STARs should be used instead of ROSUN STARs when the Manchester VOR is unserviceable.  
+Las STAR DALEY deben usarse en lugar de las STAR ROSUN cuando el VOR de Manchester no esté operativo.  
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 Manchester Radar
 Manchester Director
@@ -75,77 +75,77 @@ Scottish Control (MACC West)
 Scottish Control (MACC East, FL195-)
 ```
 
-### Other aerodromes of interest
-The videomap includes the positions of various aerodromes within the Manchester Area Control Zone, including:
-* Manchester (_'Ringway'_) International Airport (EGCC)
-* Liverpool John Lennon Airport (EGGP)
-* Hawarden Airport (EGNR)
-* Blackpool Airport (EGNH)
-* Warton Aerodrome (EGNO)
-* Barrow Walney Island Airport (EGNL)
+### Otros aeródromos de interés
+El mapa de vídeo incluye las posiciones de varios aeródromos dentro de la zona de control de área de Manchester, entre ellos:
+* Aeropuerto Internacional de Manchester (_«Ringway»_) (EGCC)
+* Aeropuerto de Liverpool John Lennon (EGGP)
+* Aeropuerto de Hawarden (EGNR)
+* Aeropuerto de Blackpool (EGNH)
+* Aeródromo de Warton (EGNO)
+* Aeropuerto de Barrow Walney Island (EGNL)
 
-Isle of Man Ronaldsway Airport is also on the videomap, however, it is outside the Manchester Area Control Zone.
+El aeropuerto de Ronaldsway, en la Isla de Man, también aparece en el mapa de vídeo, aunque queda fuera de la zona de control de área de Manchester.
 
-##### Liverpool John Lennon Airport, EGGP
-Liverpool John Lennon Airport is an international airport which serves Liverpool. In 2001, the airport was named after a founding member of the band The Beatles, John Lennon, 21 years after his death. The airport is relatively small, and only serves 5 airlines including budget airlines FlyBe, Ryanair, EasyJet and Wizz Air.
+##### Aeropuerto de Liverpool John Lennon, EGGP
+El aeropuerto de Liverpool John Lennon es un aeropuerto internacional que sirve a Liverpool. En 2001 el aeropuerto recibió el nombre de uno de los miembros fundadores del grupo The Beatles, John Lennon, 21 años después de su muerte. El aeropuerto es relativamente pequeño y solo atiende a 5 aerolíneas, entre ellas las de bajo coste FlyBe, Ryanair, EasyJet y Wizz Air.
 
-Runway 09/27, Asphalt, 2285m
+Pista 09/27, asfalto, 2285m
 
-##### Hawarden Airport (Maes Awyr Penarlâg), EGNR
-Hawarden Airport is a small airport located near Hawarden in Flintshire, Wales. It is close to the border between England and Wales; 6km southwest of Chester. The airport has no scheduled commerical flights, however, an Airbus factory which produces aircraft wings is located here.
+##### Aeropuerto de Hawarden (Maes Awyr Penarlâg), EGNR
+El aeropuerto de Hawarden es un pequeño aeropuerto situado cerca de Hawarden, en Flintshire, Gales. Está cerca de la frontera entre Inglaterra y Gales, a 6km al suroeste de Chester. El aeropuerto no tiene vuelos comerciales regulares, pero aquí hay una fábrica de Airbus que produce alas de aeronaves.
 
-Runway 03/21, Asphalt, 1255m
-Runway 08/26, Asphalt, 1837m
+Pista 03/21, asfalto, 1255m
+Pista 08/26, asfalto, 1837m
 
-##### Blackpool Airport, EGNH
-Blackpool Airport is an airport located just outside the English seaside town of Blackpool. Over the years, Blackpool Airport has been struggling quite a lot; it closed in 2014 due to financial struggles and reopened in 2015. Today, the airport has no commercial air services as Citywing Airlines ceased operations in March 2017. However, the airport does serve helicopters, with one of the main operators being Babcock which operates services to various gas fields.
+##### Aeropuerto de Blackpool, EGNH
+El aeropuerto de Blackpool es un aeropuerto situado a las afueras de la localidad costera inglesa de Blackpool. A lo largo de los años ha pasado por grandes dificultades; cerró en 2014 por problemas económicos y reabrió en 2015. Hoy el aeropuerto no tiene servicios aéreos comerciales, ya que Citywing Airlines cesó sus operaciones en marzo de 2017. Sin embargo, sí atiende a helicópteros, siendo uno de los principales operadores Babcock, que presta servicios a varios campos de gas.
 
-Runway 10/28, Asphalt, 1869m
-Runway 13/31, Asphalt, 998m
+Pista 10/28, asfalto, 1869m
+Pista 13/31, asfalto, 998m
 
-### Restricted Airspace
+### Espacio aéreo restringido
 ##### EG R311 Capenhurst
-**Description**: A circle, 2 nm radius centred at 531550N 0025708W
-**Limits**: SFC - 2200ft
-**Purpose**: To protect Sellafield, a nuclear power plant
+**Descripción**: Un círculo de 2 nm de radio centrado en 531550N 0025708W
+**Límites**: SFC - 2200ft
+**Finalidad**: Proteger Sellafield, una central nuclear
 
 ##### EG R312 Springfields
-**Description**: A circle, 2 nm radius centred at 534634N 0024815W
-**Limits**: SFC - 2100ft
-**Purpose**: To protect Westinghouse Springfields, a nuclear power plant
+**Descripción**: Un círculo de 2 nm de radio centrado en 534634N 0024815W
+**Límites**: SFC - 2100ft
+**Finalidad**: Proteger Westinghouse Springfields, una central nuclear
 
 ##### EG R319 Manchester
-**Description**: A circle, 1 nm radius centred at 532934N 0021450W
-**Limits**: SFC - 1700ft
-**Purpose**: Restriction for helicopters
-(not enforced in openScope, however is plotted on the videomap)
+**Descripción**: Un círculo de 1 nm de radio centrado en 532934N 0021450W
+**Límites**: SFC - 1700ft
+**Finalidad**: Restricción para helicópteros
+(no se aplica en openScope, pero está dibujada en el mapa de vídeo)
 
 ##### EG R322 Wyfla
-**Description**: A circle, 2 nm radius centred at 532458N 0042852W
-**Limits**: SFC - 2100ft
-**Purpose**: To protect the closed Wylfa Nuclear Power Station
+**Descripción**: Un círculo de 2 nm de radio centrado en 532458N 0042852W
+**Límites**: SFC - 2100ft
+**Finalidad**: Proteger la central nuclear de Wylfa, ya cerrada
 
 ##### EG R444 Heysham
-**Description**: A circle, 2 nm radius centred at 540147N 0025452W
-**Limits**: SFC - 2000ft
-**Purpose**: To protect the Heysham Nuclear Power Station
+**Descripción**: Un círculo de 2 nm de radio centrado en 540147N 0025452W
+**Límites**: SFC - 2000ft
+**Finalidad**: Proteger la central nuclear de Heysham
 
 ##### EG R445 Barrow in Furness
-**Description**: A circle, 0.5 nm radius centred at 540635N 0031410W
-**Limits**: SFC - 2000ft
-**Purpose**: To protect Devonshire Dock and BAE Systems
+**Descripción**: Un círculo de 0,5 nm de radio centrado en 540635N 0031410W
+**Límites**: SFC - 2000ft
+**Finalidad**: Proteger Devonshire Dock y BAE Systems
 
-### Videomap
-Provided with the videomap is a top down view of the airport's taxiways and runways. Each horizontal line on the extended centreline represents one (1) nautical mile, with each vertical line representing four (4) nautical miles.
+### Mapa de vídeo
+El mapa de vídeo incluye una vista cenital de las calles de rodaje y las pistas del aeropuerto. Cada línea horizontal sobre la prolongación del eje de pista representa una (1) milla náutica, y cada línea vertical representa cuatro (4) millas náuticas.
 
-The lines representing radials on the videomap originating from the VHF omnidirectional range stations, Manchester, Honiley, Trent, Wallasey and Pole Hill each represent four (4) nautical miles.
+Las líneas que representan radiales en el mapa de vídeo, originadas en las estaciones de radiofaro omnidireccional VHF de Manchester, Honiley, Trent, Wallasey y Pole Hill, representan cada una cuatro (4) millas náuticas.
 
-All restricted airspaces are plotted too.
+También se dibujan todos los espacios aéreos restringidos.
 
 
-### Additional Resources
-<a href="http://www.nats-uk.ead-it.com/public/index.php%3Foption=com_content&task=blogcategory&id=99&Itemid=148.html" target="_blank">Manchester Aerodrome Charts (NATS)</a>
-<a href="http://www.nats-uk.ead-it.com/public/index.php%3Foption=com_content&task=blogcategory&id=165&Itemid=3.html" target="_blank">The UK Intergrated Aeronautical Information Package</a>
+### Recursos adicionales
+<a href="http://www.nats-uk.ead-it.com/public/index.php%3Foption=com_content&task=blogcategory&id=99&Itemid=148.html" target="_blank">Cartas del aeródromo de Manchester (NATS)</a>
+<a href="http://www.nats-uk.ead-it.com/public/index.php%3Foption=com_content&task=blogcategory&id=165&Itemid=3.html" target="_blank">Paquete Integrado de Información Aeronáutica del Reino Unido</a>
 <a href="https://vatsim.uk/egcc" target="_blank">VATSIM UK</a>
-<a href="https://vatsim.uk/download/info/?downloadID=00194" target="_blank">VATSIM UK Manchester Virtual Manual of Air Traffic Services</a>
-<a href="https://vatsim.uk/download/info/?downloadID=00349" target="_blank">VATSIM UK Manchester Cribsheet</a>
+<a href="https://vatsim.uk/download/info/?downloadID=00194" target="_blank">Manual virtual de servicios de tránsito aéreo de Manchester de VATSIM UK</a>
+<a href="https://vatsim.uk/download/info/?downloadID=00349" target="_blank">Hoja de ayuda (cribsheet) de Manchester de VATSIM UK</a>

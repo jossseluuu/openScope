@@ -6,7 +6,7 @@
  * `{ x, y }` position in nm (x east, y north), `vx, vy` ground velocity in nm/s, `altitude` ft,
  * `verticalSpeed` ft/s, `targetAltitude` ft (the aircraft levels off there).
  *
- * Rule ids refer to docs/especificacion/reglas.yaml (STC-*, TCA-*).
+ * Rule ids refer to docs/es/especificacion/reglas.yaml (STC-*, TCA-*).
  */
 
 /**

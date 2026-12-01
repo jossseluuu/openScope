@@ -1,57 +1,57 @@
-# Potomac Consolidated TRACON
+# TRACON consolidada del Potomac
 
-### About this facility
-The Potomac Consolidated Terminal Radar Approach Control is a FAA air traffic control facility which provides radar services to the Washington D.C. and Special Fight Rules Area. The PCT is a combination of four TRACON facilities for the region’s four major airports: Washington Dulles (IAD), Washington National (DCA), Baltimore-Washington (BWI) and Richmond (RIC).
+### Acerca de esta instalación
+El Control de Aproximación Radar de Terminal Consolidado del Potomac (Potomac Consolidated TRACON, PCT) es una instalación de control de tránsito aéreo de la FAA que proporciona servicios radar al área de Washington D.C. y a la Special Flight Rules Area. El PCT es la combinación de cuatro instalaciones TRACON de los cuatro aeropuertos principales de la región: Washington Dulles (IAD), Washington National (DCA), Baltimore-Washington (BWI) y Richmond (RIC).
 
-Ronald Reagan Washington National Airport is an airport just 3 miles south of downtown Washington. It covers 861 hectares, acting as a fortress hub for American Airlines.
+El aeropuerto nacional Ronald Reagan de Washington es un aeropuerto situado a solo 3 millas al sur del centro de Washington. Ocupa 861 hectáreas y actúa como hub fortaleza de American Airlines.
 
-In an effort to send more air traffic to the larger Washington Dulles Airport, flights in and out of the airport must not exceed 1,250 statute miles in any direction. There are a few exemptions issued by The US Department of Transportation.
+Con el fin de derivar más tráfico aéreo al mayor aeropuerto de Washington Dulles, los vuelos desde y hacia el aeropuerto no deben superar las 1.250 millas terrestres en ninguna dirección. El Departamento de Transporte de EE. UU. ha concedido algunas exenciones.
 
-There are no international routes from DCA; the only international flights that go to DCA are business jets that must depart from US Customs and Border Protection pre-clearance facilities.
+No hay rutas internacionales desde DCA; los únicos vuelos internacionales que van a DCA son jets ejecutivos que deben salir de instalaciones de preautorización de la Oficina de Aduanas y Protección Fronteriza de EE. UU.
 
-The airport is known by many pilots for its River Visual procedure for runway 19 which requires at least 3 statute miles of visibility. It uses the Potomac River and various bridges including the Roosevelt Bridge, Memorial Bridge, Rochambeau Bridge and more.
+El aeropuerto es conocido por muchos pilotos por su procedimiento River Visual para la pista 19, que requiere al menos 3 millas terrestres de visibilidad. Utiliza el río Potomac y varios puentes, entre ellos el Roosevelt Bridge, el Memorial Bridge, el Rochambeau Bridge y otros.
 
-As of <a href="https://www.mwaa.com/sites/default/files/12-19_ats_2.10.20.pdf" target="_blank">December 2019</a>, DCA has 579 daily departures via 17 airlines to 87 unique destinations.
+A <a href="https://www.mwaa.com/sites/default/files/12-19_ats_2.10.20.pdf" target="_blank">diciembre de 2019</a>, DCA tiene 579 salidas diarias con 17 aerolíneas a 87 destinos distintos.
 
-### Airspace: Mount Vernon Area (MTV)
-The Mount Vernon Area is the part of the Potomac PCT which mainly covers DCA. The airspace is relatively large, so <a href="https://image.prntscr.com/image/fRaW9wieSJ_Ibi9KRix4Kg.png" target="_blank">here is a diagram</a> of the airspace Mount Vernon owns.
+### Espacio aéreo: Área de Mount Vernon (MTV)
+El Área de Mount Vernon es la parte del PCT del Potomac que cubre principalmente DCA. El espacio aéreo es relativamente grande, por lo que <a href="https://image.prntscr.com/image/fRaW9wieSJ_Ibi9KRix4Kg.png" target="_blank">aquí tienes un diagrama</a> del espacio aéreo que controla Mount Vernon.
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KDCA/DCA - Washington Dulles International Airport (Primary Airport)
-More information above under *About this facility*.
+#### KDCA/DCA - Aeropuerto internacional de Washington Dulles (aeropuerto principal)
+Más información arriba, en *Acerca de esta instalación*.
 
-Mount Vernon (MTV) covers Washington National and certain other minor airports in the area.
+Mount Vernon (MTV) cubre Washington National y algunos otros aeropuertos menores de la zona.
 
-#### KIAD/IAD - Washington Dulles International Airport
-IAD is an international airport 26 miles west of downtown Washington. Dulles handles 90% of all international traffic within the Baltimore-Washington region, with 67,000+ passengers passing through its airport daily with routes to/from 116 destinations (<a href="https://www.mwaa.com/sites/default/files/12-19_ats_2.10.20.pdf" target="_blank">December 2019</a>)
+#### KIAD/IAD - Aeropuerto internacional de Washington Dulles
+IAD es un aeropuerto internacional situado a 26 millas al oeste del centro de Washington. Dulles gestiona el 90 % de todo el tráfico internacional de la región Baltimore-Washington, con más de 67.000 pasajeros diarios y rutas desde/hacia 116 destinos (<a href="https://www.mwaa.com/sites/default/files/12-19_ats_2.10.20.pdf" target="_blank">diciembre de 2019</a>)
 
-#### KBWI/BWI - Baltimore-Washington International Airport
-Baltimore/Washington International Thurgood Marshall Airport is 9 miles south of downtown Baltimore and 32 miles northeast of Washington. BWI handles the most passengers out of all the three major airports within the Baltimore-Washington area. The airport handled 248,585 aircraft movements in 2015-2016; the majority of those flights being operated by Southwest Airlines, which has a fortress hub here.
+#### KBWI/BWI - Aeropuerto internacional de Baltimore-Washington
+El aeropuerto internacional Baltimore/Washington Thurgood Marshall está a 9 millas al sur del centro de Baltimore y a 32 millas al noreste de Washington. BWI es el que más pasajeros gestiona de los tres aeropuertos principales del área Baltimore-Washington. El aeropuerto gestionó 248.585 movimientos de aeronaves en 2015-2016; la mayoría de esos vuelos fueron operados por Southwest Airlines, que tiene aquí un hub fortaleza.
 
-Chesapeake (CHP) covers Baltimore and the northern area of the PCT.
+Chesapeake (CHP) cubre Baltimore y la zona norte del PCT.
 
-#### KRIC/RIC - Richmond International Airport
-Richmond International Airport is the smallest of the four major airports within the Potomac Consolidated TRACON, 7 miles southeast of downtown Richmond. During 2015-2016 it handled 3,818,759 passengers across 10,073 aircraft movements.
+#### KRIC/RIC - Aeropuerto internacional de Richmond
+El aeropuerto internacional de Richmond es el más pequeño de los cuatro aeropuertos principales de la TRACON consolidada del Potomac, a 7 millas al sureste del centro de Richmond. Durante 2015-2016 gestionó 3.818.759 pasajeros en 10.073 movimientos de aeronaves.
 
-James River (JRV) covers Richmond and the southern area of the PCT.
+James River (JRV) cubre Richmond y la zona sur del PCT.
 
-### Instrument Procedures
-The instrument procedures are as of AIRAC 2007.
+### Procedimientos de vuelo por instrumentos
+Los procedimientos instrumentales corresponden al AIRAC 2007.
 
-DCA has very strict noise restrictions, however security is the number one priority. The areas around the National Mall and US Naval Observatory are both prohibited airspace with a ceiling of 18,000ft. This means that aircraft departing to the North must climb quickly and sharply turn left.
+DCA tiene restricciones de ruido muy estrictas; sin embargo, la seguridad es la prioridad número uno. Las áreas alrededor del National Mall y del Observatorio Naval de EE. UU. son espacio aéreo prohibido con un techo de 18.000 ft. Esto significa que las aeronaves que salen hacia el norte deben ascender rápidamente y virar bruscamente a la izquierda.
 
-##### Departures
-DCA has various instrument departures which are all available for usage in openScope. The only departure which is not assigned automatically is the National Seven (NATNL7) departure as it is used much less frequently than the others.
+##### Salidas
+DCA tiene varias salidas instrumentales, todas disponibles para su uso en openScope. La única salida que no se asigna automáticamente es la National Seven (NATNL7), ya que se utiliza mucho menos que las demás.
 
-##### Arrivals
-There are 9 Standard Terminal Arrival Routes (STARs) into Washington National.
+##### Llegadas
+Hay 9 rutas estándar de llegada en área terminal (STAR) a Washington National.
 
-Pilots are expected to descend to meet certain altitude and speed restrictions when they are cleared to "descend via the STAR".
+Se espera que los pilotos desciendan para cumplir ciertas restricciones de altitud y velocidad cuando se les autoriza a «descend via the STAR».
 
-Unfortunately it isn't possible to simulate the RIVER 3 approach for runway 19; runway 01 is preferred for departure and arrival in openScope.
+Lamentablemente no es posible simular la aproximación RIVER 3 a la pista 19; en openScope se prefiere la pista 01 tanto para salidas como para llegadas.
 
-It's also worth looking at fix names for a few of the STARs such as the FRDMM#, NUMMY# and TRUPS# arrivals which were introduced to honour those who died in the September 11th attacks.
+También merece la pena fijarse en los nombres de los fijos de algunas de las STAR, como las llegadas FRDMM#, NUMMY# y TRUPS#, que se introdujeron para honrar a quienes murieron en los atentados del 11 de septiembre.
 
 ```
 CAPSS#
@@ -65,16 +65,16 @@ TIKEE#
 TRUPS#
 ```
 
-### Washington National Runways
-DCA is home to three runways:
-|Runway|Length (ft)|Width (ft)|Surface|
+### Pistas de Washington National
+DCA cuenta con tres pistas:
+|Pista|Longitud (ft)|Anchura (ft)|Superficie|
 |---|---|---|---|
-|1/19|7,169|150|Asphalt/grooved|
-|15/33|5,204|150|Asphalt/grooved|
-|4/22|5,000|150|Asphalt/grooved|
+|1/19|7.169|150|Asfalto/ranurado|
+|15/33|5.204|150|Asfalto/ranurado|
+|4/22|5.000|150|Asfalto/ranurado|
 
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 Potomac Approach (OJAAY Sector, feeder)
 Potomac Approach (DCA East Arrival)
@@ -89,100 +89,96 @@ Potomac Approach (ADW Final Radar)
 Potomac Approach (ADW Arrival)
 ```
 
-### Restricted Airspace
-With Washington National's close proximity to downtown Washington, D.C., it is important to be cognizant of the various restricted airspace in the region. The areas around the National Mall and US Naval Observatory are both prohibited airspace with a ceiling of 18,000ft.
+### Espacio aéreo restringido
+Dada la gran proximidad de Washington National al centro de Washington, D.C., es importante ser consciente de los distintos espacios aéreos restringidos de la región. Las áreas alrededor del National Mall y del Observatorio Naval de EE. UU. son espacio aéreo prohibido con un techo de 18.000 ft.
 
-For details of other restricted airspaces, see <a href="https://www.faa.gov/documentLibrary/media/Order/FAA_Order_JO_7400.8Z_Special_Use_Airspace.pdf" target="_blank">FAA Order JO 7400.8Z</a>
+Para más detalles sobre otros espacios aéreos restringidos, consulta la <a href="https://www.faa.gov/documentLibrary/media/Order/FAA_Order_JO_7400.8Z_Special_Use_Airspace.pdf" target="_blank">Orden JO 7400.8Z de la FAA</a>
 
 ##### P-56A, P-56B
-P-56A is the airspace which seeks to protect the National Mall and various other monuments in Washington D.C.
+P-56A es el espacio aéreo que busca proteger el National Mall y otros monumentos de Washington D.C.
 
-P-56B is a circle of 0.5nm radius around the U.S. Naval Observatory.
+P-56B es un círculo de 0,5 nm de radio alrededor del Observatorio Naval de EE. UU.
 
-Designated altitudes. Surface to 18,000 feet MSL.
-Time of designation. Continuous.
-Using agency. United States Secret Service, Washington, DC.
+Altitudes designadas. Superficie a 18.000 ft MSL.
+Horario de designación. Continuo.
+Agencia usuaria. Servicio Secreto de los Estados Unidos, Washington, DC.
 
-##### Hill Military Operations Area
-Hill MOA is in the south of the Mount Vernon Area.
+##### Área de operaciones militares Hill
+El MOA de Hill está al sur del Área de Mount Vernon.
 
-Altitudes. Surface to and including 3,000 feet MSL.
-Times of use. Sunrise to sunset.
-Controlling agency. FAA, Potomac Approach.
-Using Agency. U.S. Army, Fort A. P. Hill, Bowling Green, VA.
+Altitudes. Superficie hasta 3.000 ft MSL inclusive.
+Horario de uso. De la salida a la puesta del sol.
+Agencia controladora. FAA, Potomac Approach.
+Agencia usuaria. Ejército de EE. UU., Fort A. P. Hill, Bowling Green, VA.
 
-##### Demo 1 Military Operations Area
-The Demo 1 MOA is in the southwest of the Mount Vernon Area.
+##### Área de operaciones militares Demo 1
+El MOA de Demo 1 está al suroeste del Área de Mount Vernon.
 
-Altitudes. 500 feet to 5,000 feet MSL.
-Times of use. Intermittent by NOTAM.
-Controlling agency. FAA, Potomac TRACON.
-Using agency. U.S. Marine Corps, Commanding General, Marine Corps Base, Quantico, VA.
+Altitudes. 500 ft a 5.000 ft MSL.
+Horario de uso. Intermitente según NOTAM.
+Agencia controladora. FAA, TRACON del Potomac.
+Agencia usuaria. Cuerpo de Marines de EE. UU., General Comandante, Base del Cuerpo de Marines, Quantico, VA.
 
-### Other airports within the Mount Vernon Area
-##### KIAD/IAD - Washington Dulles International Airport
-Washington Dulles is controlled by the Potomac TRACON but not directly controlled by the Mount Vernon sector. For more details about KIAD, see the top of this guide.
+### Otros aeropuertos dentro del Área de Mount Vernon
+##### KIAD/IAD - Aeropuerto internacional de Washington Dulles
+Washington Dulles está controlado por la TRACON del Potomac, pero no directamente por el sector de Mount Vernon. Para más detalles sobre KIAD, consulta el principio de esta guía.
 
-|Runway|Length (ft)|Width (ft)|Surface|
+|Pista|Longitud (ft)|Anchura (ft)|Superficie|
 |---|---|---|---|
-|1L/19R|9,400|150|Concrete/grooved|
-|1C/19C|11,500|150|Concrete/grooved|
-|1R/19L|11,500|150|Concrete/grooved|
-|12/30|10,501|150|Concrete/grooved|
+|1L/19R|9.400|150|Hormigón/ranurado|
+|1C/19C|11.500|150|Hormigón/ranurado|
+|1R/19L|11.500|150|Hormigón/ranurado|
+|12/30|10.501|150|Hormigón/ranurado|
 
 ##### W32 - Washington Executive Airport / Hyde Field
-Washington Executive Airport, also known as Washington Executive Airpark or Hyde Field, is a general aviation airport 2 miles southwest of Clinton's central business district in Maryland. It is just 1nm east of Potomac Airfield. It is subject to the Special Flight Rules Area restrictions which were introduced by the FAA after the September 11 attacks.
+El Washington Executive Airport, también conocido como Washington Executive Airpark o Hyde Field, es un aeropuerto de aviación general situado a 2 millas al suroeste del distrito central de negocios de Clinton, en Maryland. Está a solo 1 nm al este de Potomac Airfield. Está sujeto a las restricciones de la Special Flight Rules Area que introdujo la FAA tras los atentados del 11 de septiembre.
 
-|Runway|Length (ft)|Width (ft)|Surface|
+|Pista|Longitud (ft)|Anchura (ft)|Superficie|
 |---|---|---|---|
-|5/23|3,000|60|Asphalt|
+|5/23|3.000|60|Asfalto|
 
 ##### KVKX - Potomac Airfield
-Potomac Airfield is a public-use airport within Fort Washington. It is also subject to the Special Flight Rules Area restrictions, imposed by the FAA after the September 11 attacks.
+Potomac Airfield es un aeropuerto de uso público dentro de Fort Washington. También está sujeto a las restricciones de la Special Flight Rules Area impuestas por la FAA tras los atentados del 11 de septiembre.
 
-|Runway|Length (ft)|Width (ft)|Surface|
+|Pista|Longitud (ft)|Anchura (ft)|Superficie|
 |---|---|---|---|
-|6/24|2,665|40|Asphalt|
+|6/24|2.665|40|Asfalto|
 
 ##### DAA/KDAA - Davison Army Airfield
-Davison AAF is an airport for military use in Fort Belvoir. The airfield provided support between 1957 and 1976 for "Army One", the callsign of a US Army Aircraft carrying the United States president.
+Davison AAF es un aeródromo de uso militar en Fort Belvoir. Entre 1957 y 1976 el aeródromo prestó apoyo a «Army One», el indicativo de una aeronave del Ejército de EE. UU. que transporta al presidente de los Estados Unidos.
 
-|Runway|Length (ft)|Width (ft)|Surface|
+|Pista|Longitud (ft)|Anchura (ft)|Superficie|
 |---|---|---|---|
-|14/32|5,421|75|Asphalt|
+|14/32|5.421|75|Asfalto|
 
-##### MNZ/KHEF - Manassas Regional Airport
-Manassas Regional Airport, also known as Harry P. Davis Field, is a public airport located 30 miles west of Washington D.C and 7km southwest of the CBD of Manassas. The airport was home to 85,000 aircraft operations in 2010-2011.
+##### MNZ/KHEF - Aeropuerto regional de Manassas
+El aeropuerto regional de Manassas, también conocido como Harry P. Davis Field, es un aeropuerto público situado a 30 millas al oeste de Washington D.C. y a 7 km al suroeste del distrito central de negocios de Manassas. El aeropuerto registró 85.000 operaciones de aeronaves en 2010-2011.
 
-|Runway|Length (ft)|Width (ft)|Surface|
+|Pista|Longitud (ft)|Anchura (ft)|Superficie|
 |---|---|---|---|
-|16L/34R|6,200|100|Asphalt|
-|16R/34L|3,700|100|Asphalt|
+|16L/34R|6.200|100|Asfalto|
+|16R/34L|3.700|100|Asfalto|
 
 ##### NYG/KNYG - Marine Corps Air Facility Quantico
-MCAF Quantico is a United States Marine Corps field within the Marine Corps Base Quantico in Virginia. It is base for HMX-1, the USMC helicopter squadron which is responsible for carrying the President of the United States.
+MCAF Quantico es un aeródromo del Cuerpo de Marines de Estados Unidos dentro de la Base del Cuerpo de Marines de Quantico, en Virginia. Es la base del HMX-1, el escuadrón de helicópteros del USMC responsable de transportar al presidente de los Estados Unidos.
 
-|Runway|Length (ft)|Width (ft)|Surface|
+|Pista|Longitud (ft)|Anchura (ft)|Superficie|
 |---|---|---|---|
-|2/20|4,250|200|Asphalt|
+|2/20|4.250|200|Asfalto|
 
-### Videomap
-The videomap contains the following:
+### Mapa de vídeo
+El mapa de vídeo contiene lo siguiente:
 
-* Restricted Airspaces;
-* Extended centerline for runway 01;
-* Various airports within in and around the Mount Vernon Area;
-* Locations of important fixes;
-* The Potomac River
+* Espacios aéreos restringidos;
+* Prolongación del eje de pista para la pista 01;
+* Varios aeropuertos dentro y alrededor del Área de Mount Vernon;
+* Ubicación de fijos importantes;
+* El río Potomac
 
-The map is courtesy of VATSIM's vZDC vSTARS file.
+El mapa es cortesía del archivo vSTARS de vZDC de VATSIM.
 
-### Additional Resources
-<<<<<<< HEAD
-<a href="https://vzdc.org/storage/files/PCT%20%7C%20Potomac%20Consolidated%20TRACON%20SOP_1579909027.pdf" target="_blank">vZDC PCT SOP</a>
-=======
-<a href="https://image.prntscr.com/image/fRaW9wieSJ_Ibi9KRix4Kg.png" target="_blank">MTV Airspace Diagram</a> 
-<a href="https://vzdc.org/storage/files/PCT%20%7C%20Potomac%20Consolidated%20TRACON%20SOP_1579909027.pdf" target="_blank">vZDC PCT SOP</a>  
->>>>>>> enhancement/1538 - Update kdca airport guide
-<a href="https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=dca" target="_blank">FAA Airport Information</a>
-<a href="https://flightaware.com/resources/airport/KDCA/procedures" target="_blank">FAA Charts (via FlightAware)</a>
+### Recursos adicionales
+<a href="https://image.prntscr.com/image/fRaW9wieSJ_Ibi9KRix4Kg.png" target="_blank">Diagrama del espacio aéreo de MTV</a> 
+<a href="https://vzdc.org/storage/files/PCT%20%7C%20Potomac%20Consolidated%20TRACON%20SOP_1579909027.pdf" target="_blank">SOP del PCT de vZDC</a>  
+<a href="https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=dca" target="_blank">Información del aeropuerto de la FAA</a>
+<a href="https://flightaware.com/resources/airport/KDCA/procedures" target="_blank">Cartas de la FAA (vía FlightAware)</a>

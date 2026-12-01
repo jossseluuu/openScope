@@ -1,29 +1,29 @@
-### About Abu Dhabi International Airport
-Abu Dhabi International Airport is located in the United Arab Emirates, serving the capital of the UAE. Abu Dhabi's main operator is Etihad Airways, the UAE's national flag carrier and the second largest airline within the UAE. The airport sees a fair amount of international traffic due to its location within the world; the Middle East serves as a transfer hub for travelling between Europe and the East. Despite serving the capital of the Emirates, Abu Dhabi is the 4th busiest in the Middle East.
+### Sobre el Aeropuerto Internacional de Abu Dabi
+El Aeropuerto Internacional de Abu Dabi se encuentra en los Emiratos Árabes Unidos y sirve a la capital del país. Su principal operador es Etihad Airways, la aerolínea de bandera de los EAU y la segunda mayor del país. El aeropuerto recibe un buen volumen de tráfico internacional por su situación: Oriente Medio es un centro de transferencia para viajar entre Europa y Asia oriental. A pesar de servir a la capital de los Emiratos, Abu Dabi es el cuarto aeropuerto más concurrido de Oriente Medio.
 
-### Statistics
-25,964,178 passengers in 2015-2016
-207,486 aircraft movements in 2015-2016
-984,388 tonnes of cargo handled in 2015-2016
+### Estadísticas
+25.964.178 pasajeros en 2015-2016
+207.486 movimientos de aeronaves en 2015-2016
+984.388 toneladas de carga manejadas en 2015-2016
 
-### Sheikh Zayed Air Navigation Center
-The Sheikh Zayed Air Navigation Center is located next to Abu Dhabi Airport. The center is where the UAE's General Civil Aviation Authority bases the majority of its operations including providing Air Traffic Services. Here is where communications are based alongside various units such as approach control and en-route control. The center was opened in 2009, named after Sheikh Zayed, the driving force behind the formation of the United Arab Emirates.
+### Centro de Navegación Aérea Sheikh Zayed
+El Centro de Navegación Aérea Sheikh Zayed está junto al aeropuerto de Abu Dabi. Es el centro desde el que la Autoridad General de Aviación Civil de los EAU gestiona la mayor parte de sus operaciones, incluida la prestación de servicios de tránsito aéreo. Allí se encuentran las comunicaciones y varias unidades, como el control de aproximación y el control en ruta. El centro se inauguró en 2009 y lleva el nombre del jeque Zayed, impulsor de la formación de los Emiratos Árabes Unidos.
 
-### Standard Operating Procedures
-###### Preferential Runway
-Parallel runway operations can be used during peak times; during times when there are reduced traffic, single runway operations should be used. Usage of the northern runway (ie. 13L/31R) should be minimised. In openScope, single runway operation is in use.
+### Procedimientos operativos estándar
+###### Pista preferente
+Las operaciones en pistas paralelas pueden usarse en horas punta; cuando hay menos tráfico debe usarse una sola pista. Debe minimizarse el uso de la pista norte (es decir, 13L/31R). En openScope se usa la operación con una sola pista.
 
-When parallel runway operations are in use, one runway should be used for departure, the other for arrival.
+Cuando se usan pistas paralelas, una pista debe usarse para salidas y la otra para llegadas.
 
-##### Speed Restrictions
-ATC should typically enforce the following speed restrictions:
-* 210kt - 250kt IAS from CTA entry to downwind;
-* 180kt - 230kt IAS from downwind to base leg;
-* 160kt - 210kt IAS on base leg and heading towards final approach;
-* 180kt IAS or less to 8nm from touchdown;
-* 160kt IAS or less to 4nm from touchdown.
+##### Restricciones de velocidad
+ATC debería imponer normalmente las siguientes restricciones de velocidad:
+* 210-250 kt IAS desde la entrada en la CTA hasta el viento en cola;
+* 180-230 kt IAS desde el viento en cola hasta el tramo base;
+* 160-210 kt IAS en el tramo base y al dirigirse a la aproximación final;
+* 180 kt IAS o menos hasta 8 nm del toque;
+* 160 kt IAS o menos hasta 4 nm del toque.
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 Abu Dhabi Radar Central
 Abu Dhabi Radar West
@@ -31,11 +31,11 @@ Abu Dhabi Radar North
 Abu Dhabi Radar East
 ```
 
-### Videomap
-Provided with the videomap is a top down view of the airport's taxiways and runways. Each horizontal line on the extended centreline represents one (1) nautical mile, with each small 'T' representing four (4) nautical miles.
+### Mapa de vídeo
+El mapa de vídeo ofrece una vista cenital de las calles de rodaje y las pistas del aeropuerto. Cada línea horizontal sobre la prolongación del eje de pista representa una (1) milla náutica, y cada pequeña "T" representa cuatro (4) millas náuticas.
 
-All restricted airspaces are displayed on the map, alongside key waypoints on the border of the airspace.
+Todos los espacios aéreos restringidos se muestran en el mapa, junto con los puntos de notificación clave en el límite del espacio aéreo.
 
 
-### Additional Resources
-<a href="https://www.gcaa.gov.ae/en/ais/pages/aip.aspx" target="_blank">UAE AIP (free registration required)</a>
+### Recursos adicionales
+<a href="https://www.gcaa.gov.ae/en/ais/pages/aip.aspx" target="_blank">AIP de los EAU (requiere registro gratuito)</a>

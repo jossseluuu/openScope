@@ -1,89 +1,89 @@
-### About Dubai International Airport
-Dubai International Airport is the world's busiest airport by international passenger traffic, third busiest in the world by total passenger traffic and the world's sixth-busiest cargo airport. Dubai only has two runways, making it the world's busiest dual-runway airport. The airport is located in the United Arab Emirates in the Middle East, acting as an excellent transit point for passengers travelling from Europe to the Far East.
+### Sobre el Aeropuerto Internacional de Dubái
+El Aeropuerto Internacional de Dubái es el aeropuerto con más tráfico internacional de pasajeros del mundo, el tercero del mundo por tráfico total de pasajeros y el sexto aeropuerto de carga del mundo. Dubái solo tiene dos pistas, lo que lo convierte en el aeropuerto de doble pista más concurrido del mundo. El aeropuerto está en los Emiratos Árabes Unidos, en Oriente Medio, y actúa como un excelente punto de tránsito para los pasajeros que viajan de Europa al Lejano Oriente.
 
-### Statistics
-88,242,099 passengers handled in 2017
-2,654,494 tonnes of cargo handled in 2017
-418,220 aircraft movements in 2016
+### Estadísticas
+88.242.099 pasajeros atendidos en 2017
+2.654.494 toneladas de carga manejadas en 2017
+418.220 movimientos de aeronaves en 2016
 
-Sources: <a href="http://www.dubaiairports.ae/corporate/media-centre/factsheets-list/detail/dubai-airports" target="_blank">Dubai Airports</a>, <a href="https://en.wikipedia.org/wiki/Dubai_International_Airport#cite_note-ACI-3" target="_blank">ACI</a>
+Fuentes: <a href="http://www.dubaiairports.ae/corporate/media-centre/factsheets-list/detail/dubai-airports" target="_blank">Dubai Airports</a>, <a href="https://en.wikipedia.org/wiki/Dubai_International_Airport#cite_note-ACI-3" target="_blank">ACI</a>
 
-### Dubai Air Navigation Services
-Dubai Air Navigation Services is the air navigation services provider for Dubai Airports, Al Minhad Air Base and some of the airports in the North of the UAE, based in Terminal 1 of Dubai International. dans is well-respected in the industry due to its unique air traffic management solutions. Furthermore, it is partnered with global leading aviation organisations, such as Eurocontrol.
+### Servicios de Navegación Aérea de Dubái
+Dubai Air Navigation Services es el proveedor de servicios de navegación aérea de Dubai Airports, la base aérea de Al Minhad y algunos de los aeropuertos del norte de los EAU, y tiene su sede en la Terminal 1 de Dubái Internacional. dans goza de gran prestigio en el sector por sus soluciones únicas de gestión del tránsito aéreo. Además, colabora con organizaciones líderes de la aviación mundial, como Eurocontrol.
 
-### Positions
-|Callsign                     | Frequency  | Remarks
+### Posiciones
+|Indicativo                   | Frecuencia | Observaciones
 |-----------------------------|:----------:|:------------------------------------------------------------------------:|
-| "Dubai Arrrivals North"     | 124.450MHz | Secondary 120.250MHz, approach arrival radar services                    |
-| "Dubai Arrivals South"      | 124.900MHz | Secondary 120.250MHz, approach arrival radar services                    |
+| "Dubai Arrrivals North"     | 124.450MHz | Secundaria 120.250MHz, servicios de radar de llegadas de aproximación    |
+| "Dubai Arrivals South"      | 124.900MHz | Secundaria 120.250MHz, servicios de radar de llegadas de aproximación    |
 |                             |            |                                                                          |
-| "Dubai Director"            | 127.900MHz | Final approach radar services                                            |
+| "Dubai Director"            | 127.900MHz | Servicios de radar de aproximación final                                 |
 |                             |            |                                                                          |
-| "Dubai Departures North"    | 126.200MHz | Secondary 120.250MHz                                                     |
-| "Dubai Departures South"    | 121.025MHz | Secondary 126.025MHz                                                     |
+| "Dubai Departures North"    | 126.200MHz | Secundaria 120.250MHz                                                    |
+| "Dubai Departures South"    | 121.025MHz | Secundaria 126.025MHz                                                    |
 |                             |            |                                                                          |
-| "Dubai Tower" (Air North)   | 118.750MHz | Secondary 119.050MHz                                                     |
-| "Dubai Tower" (Air South)   | 119.550MHz | Secondary 119.050MHz                                                     |
+| "Dubai Tower" (Air North)   | 118.750MHz | Secundaria 119.050MHz                                                    |
+| "Dubai Tower" (Air South)   | 119.550MHz | Secundaria 119.050MHz                                                    |
 | "Dubai Tower" (VFR)         | 121.725MHz |                                                                          |
-| "Dubai Ground" (GMC 1)      | 118.350MHz | Secondary 118.850MHz                                                     |
-| "Dubai Ground" (GMC 2)      | 121.650MHz | Secondary 118.850MHz, aprons C, E, Q & S, taxiway P and Emirates hangar  |
+| "Dubai Ground" (GMC 1)      | 118.350MHz | Secundaria 118.850MHz                                                    |
+| "Dubai Ground" (GMC 2)      | 121.650MHz | Secundaria 118.850MHz, plataformas C, E, Q y S, calle de rodaje P y hangar de Emirates |
 | "Dubai Delivery"            | 120.350MHz |                                                                          |
 |                             |            |                                                                          |
-| "Dubai Airport"             | 131.700MHz | ATIS for departures                                                      |
-| "Dubai Airport"             | 126.275MHZ | ATIS for arrivals                                                        |
+| "Dubai Airport"             | 131.700MHz | ATIS de salidas                                                          |
+| "Dubai Airport"             | 126.275MHZ | ATIS de llegadas                                                         |
 
-### About the Dubai Control Areas
-The airspace boundaries for the Dubai Control Areas are enlisted within ENR 2.1 of the United Arab Emirates AIP, available from the <a href="https://www.gcaa.gov.ae/en/ais/Pages/default.aspx" target="_blank">General Civil Aviation Authority</a>.
+### Sobre las áreas de control de Dubái
+Los límites del espacio aéreo de las áreas de control de Dubái figuran en ENR 2.1 del AIP de los Emiratos Árabes Unidos, disponible en la <a href="https://www.gcaa.gov.ae/en/ais/Pages/default.aspx" target="_blank">Autoridad General de Aviación Civil</a>.
 
-### Standard Operating Procedures
-###### Preferential Runway
-As mentioned previously, Dubai is the world's busiest dual runway airport in terms of traffic. It is common to see one runway designated to departures, and one designated to arrivals. However, it is not uncommon for a few aircraft to land on the departure runway.
+### Procedimientos operativos estándar
+###### Pista preferente
+Como se ha mencionado, Dubái es el aeropuerto de doble pista más concurrido del mundo en términos de tráfico. Es habitual que una pista se destine a salidas y otra a llegadas. Sin embargo, no es raro que algunas aeronaves aterricen en la pista de salidas.
 
-When parallel runway operations are in use, one runway should be used for departures, the other for arrivals.
+Cuando se usan pistas paralelas, una pista debe usarse para salidas y la otra para llegadas.
 
-When winds favour the operation of runways 12L/R:
-- 12L for landing
-- 12R for takeoff
+Cuando el viento favorece la operación de las pistas 12L/R:
+- 12L para aterrizar
+- 12R para despegar
 
-When winds favour the operation of runways 30L/R:
-- 30L for landing
-- 30R for takeoff
+Cuando el viento favorece la operación de las pistas 30L/R:
+- 30L para aterrizar
+- 30R para despegar
 
-In openScope, a 30 configuration is simulated, with aircraft automatically being assigned runways according to their flight type (departure/arrival). A few arriving aircraft will be automatically assigned 30R.
+En openScope se simula una configuración 30, y las aeronaves reciben pista automáticamente según su tipo de vuelo (salida/llegada). A algunas aeronaves de llegada se les asignará automáticamente la 30R.
 
-###### Low Visibility Operations
-Low Visibility Operations are enforced when any of the following criteria is met:
-- Touchdown RVR readings indicate a visibility of 600m or below
-- METAR visibility indicates visibility of 600m or less
-- Reported cloud ceiling is less than 300ft.
+###### Operaciones con baja visibilidad
+Las operaciones con baja visibilidad se aplican cuando se cumple cualquiera de los siguientes criterios:
+- Las lecturas de RVR en la zona de toma indican una visibilidad de 600 m o menos
+- La visibilidad del METAR indica 600 m o menos
+- El techo de nubes notificado es inferior a 300 ft.
 
-In this situation, runway 30L/12R are used for landing and 30R/12L are used for takeoff, with the ILS for the departing runway disabled.
+En esta situación, las pistas 30L/12R se usan para aterrizar y las 30R/12L para despegar, con el ILS de la pista de salida desactivado.
 
-##### Speed Restrictions
-According to the AIP, "ATC has zero tolerance with regards to the compliance with speed control instructions. Pilots shall adhere to the speed (IAS) approved or assigned by ATC and shall request ATC approval before making any changes thereto".
+##### Restricciones de velocidad
+Según el AIP, "ATC tiene tolerancia cero respecto al cumplimiento de las instrucciones de control de velocidad. Los pilotos deberán ceñirse a la velocidad (IAS) aprobada o asignada por ATC y solicitarán su aprobación antes de realizar cualquier cambio".
 
-Air Traffic Control would normally issue the following speed control restrictions:
-* 210 – 250 KT: from CTA entry to downwind;
-* 180 – 230 KT: from downwind to base leg;
-* 160 – 210 KT: on base leg and closing heading to final approach;
-* 180 KT: 10 NM from touchdown;
-* 160 KT: 4 NM from touchdown
+El control de tránsito aéreo emitiría normalmente las siguientes restricciones de control de velocidad:
+* 210 – 250 KT: desde la entrada en la CTA hasta el viento en cola;
+* 180 – 230 KT: desde el viento en cola hasta el tramo base;
+* 160 – 210 KT: en el tramo base y al dirigirse a la aproximación final;
+* 180 KT: a 10 NM del toque;
+* 160 KT: a 4 NM del toque
 
-All speed restrictions on the STAR coding tables will be followed by the pilot automatically. These can only be bypassed with permission.
+El piloto cumplirá automáticamente todas las restricciones de velocidad de las tablas de codificación de las STAR. Solo pueden omitirse con permiso.
 
-For departures, the restriction is 250KT below 10,000ft.
+En las salidas, la restricción es 250 KT por debajo de 10.000 ft.
 
-##### Reduced Wake Turbulence Separation for Parallel Approaches
-|     Leading Aircraft 30L     | Trailing Aircraft 30R | Minimum Separation |
-| any wake turbulance category |   Super Heavy/Heavy   |   None required    |
-|            Heavy             |         Medium        |     2.5nm/3nm      |
-|         Super Heavy          |         Medium        |       4.5nm        |
-|            Medium            |         Medium        |       2.5nm        |
+##### Separación reducida por estela turbulenta en aproximaciones paralelas
+|     Aeronave líder 30L       | Aeronave siguiente 30R | Separación mínima |
+| cualquier categoría de estela turbulenta |   Super pesada/Pesada   |   No se requiere   |
+|            Pesada            |         Media          |     2,5nm/3nm      |
+|         Super pesada         |         Media          |       4,5nm        |
+|            Media             |         Media          |       2,5nm        |
 
-### Instrument Procedures
-Dubai's instrument procedures all require aircraft to have RNAV capabilities. Furthermore, Dubai's procedures require almost little input from the controller; climb and descent instructions must be issued by the controller. Vectors are rarely used, as all STARs end on the extended centrelines, where an approach clearance (ie. ILS approach) can be issued. Shortcuts on downwind may be given, if possible.
+### Procedimientos de instrumentos
+Todos los procedimientos de instrumentos de Dubái exigen que las aeronaves tengan capacidad RNAV. Además, los procedimientos de Dubái requieren muy poca intervención del controlador; las instrucciones de ascenso y descenso deben darlas el controlador. Los vectores se usan rara vez, ya que todas las STAR terminan en las prolongaciones del eje de pista, donde puede darse una autorización de aproximación (p. ej., aproximación ILS). Pueden darse atajos en el viento en cola, si es posible.
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 Dubai Departures North
 Dubai Departures South
@@ -92,41 +92,41 @@ Dubai Arrivals North
 Dubai Arrivals South
 ```
 
-### Other aerodromes within the Dubai CTA
-##### Sharjah International Airport, OMSJ/SHJ
-Sharjah International Airport is the third largest Middle East airfreight hub in terms of cargo handled, according to 2015 statistics from Airports Council International. It is also base to low-cost carrier Air Arabia, who have a headquarters in the Sharjah Freight Centre on the premises. The airport is 15km from Central Dubai.
+### Otros aeródromos dentro de la CTA de Dubái
+##### Aeropuerto Internacional de Sharjah, OMSJ/SHJ
+El Aeropuerto Internacional de Sharjah es el tercer mayor centro de carga aérea de Oriente Medio por carga manejada, según las estadísticas de 2015 del Consejo Internacional de Aeropuertos. También es la base de la aerolínea de bajo coste Air Arabia, que tiene su sede en el Sharjah Freight Centre dentro del recinto. El aeropuerto está a 15 km del centro de Dubái.
 
-Runway 12/30 - 4060m, Asphalt
+Pista 12/30 - 4060 m, asfalto
 
-11,993,887 passengers handled in 2015
-586,195 tonnes of cargo handled in 2015
-98,786 aircraft movements in 2015
+11.993.887 pasajeros atendidos en 2015
+586.195 toneladas de carga manejadas en 2015
+98.786 movimientos de aeronaves en 2015
 
-##### Al Minhad Air Base, OMDM/NHD
-Al Minhad Air Base is a military base operated by the United Arab Emirates Air Force, located 24km to the South of Dubai. The base also supports Australian operations within the Middle East.
+##### Base aérea de Al Minhad, OMDM/NHD
+La base aérea de Al Minhad es una base militar operada por la Fuerza Aérea de los Emiratos Árabes Unidos, situada a 24 km al sur de Dubái. La base también apoya operaciones australianas en Oriente Medio.
 
-Runway 09/27 - 3,953m, Asphalt
+Pista 09/27 - 3953 m, asfalto
 
-##### Al Maktoum International Airport, OMDW/DWC
-Al Maktoum International is an international airport located 37km South of Dubai, which opened in late-June 2010. It is the core piece of Dubai World Central, a planned mixed-use complex for residential, commercial and logistical purposes. The airport is planned to expand; the initial plan was to build 6 runways in total, but this number was reduced to 5. Up to four aircraft will be able to land simultaneously. DWC will complement Dubai International, and the two airports will be connected by high-speed rail, light railway and by the Dubai Metro.
+##### Aeropuerto Internacional de Al Maktoum, OMDW/DWC
+El Aeropuerto Internacional de Al Maktoum es un aeropuerto internacional situado a 37 km al sur de Dubái, inaugurado a finales de junio de 2010. Es la pieza central de Dubai World Central, un complejo de uso mixto planificado con fines residenciales, comerciales y logísticos. Está previsto ampliar el aeropuerto; el plan inicial contemplaba construir 6 pistas en total, pero la cifra se redujo a 5. Podrán aterrizar simultáneamente hasta cuatro aeronaves. DWC complementará a Dubái Internacional, y los dos aeropuertos estarán conectados por tren de alta velocidad, tren ligero y el metro de Dubái.
 
-As of current, the airport mainly serves cargo flights, hence the area's specialisation in logistics. However, a few passenger airlines operate flights seasonally, with Wizz Air and flydubai being the main commercial operators out of DWC. In the future, the airport will have 3 terminals, one dedicated to Emirates, one to other carriers, and the final one for low-cost carriers. In addition, the airport will be able to house A380 aircraft.
+Actualmente el aeropuerto atiende sobre todo vuelos de carga, de ahí la especialización de la zona en logística. No obstante, algunas aerolíneas de pasajeros operan vuelos de temporada, y Wizz Air y flydubai son los principales operadores comerciales en DWC. En el futuro el aeropuerto tendrá 3 terminales: una dedicada a Emirates, otra a otras compañías y la última a las aerolíneas de bajo coste. Además, podrá acoger aeronaves A380.
 
-Runway 12/30 - 4,500m, Asphalt
+Pista 12/30 - 4500 m, asfalto
 
-### Videomap
-In the videomap, there is a top down view of the airport's runways. Each dashed line on the extended centrelines represents one (1) nautical mile, with each small "T" representing four (4) nautical miles.
+### Mapa de vídeo
+El mapa de vídeo ofrece una vista cenital de las pistas del aeropuerto. Cada línea discontinua sobre la prolongación del eje de pista representa una (1) milla náutica, y cada pequeña "T" representa cuatro (4) millas náuticas.
 
-The videomap also contains:
-* All restricted airspaces
-* Extended centreline and runway for Sharjah International Airport
-* Extended centreline and runway for Al Maktoum International Airport
-* Extended centreline and runway for Ras Al Khaimah International Airport (outside Dubai CTA)
-* All the borders of the airspaces that are contained within the Dubai CTA
-* Entry points/exit points of aircraft in the Dubai CTA via STARs/SIDs
+El mapa de vídeo también contiene:
+* Todos los espacios aéreos restringidos
+* Prolongación del eje y pista del Aeropuerto Internacional de Sharjah
+* Prolongación del eje y pista del Aeropuerto Internacional de Al Maktoum
+* Prolongación del eje y pista del Aeropuerto Internacional de Ras Al Khaimah (fuera de la CTA de Dubái)
+* Todos los límites de los espacios aéreos contenidos en la CTA de Dubái
+* Puntos de entrada/salida de las aeronaves en la CTA de Dubái mediante STAR/SID
 
-* Section of the Dubai Coastline with the Palm Jebel Ali and the Palm Jumeirah
+* Un tramo de la costa de Dubái con la Palm Jebel Ali y la Palm Jumeirah
 
 
-### Additional Resources
-<a href="https://www.gcaa.gov.ae/en/ais/pages/aip.aspx" target="_blank">UAE AIP (free registration required)</a>
+### Recursos adicionales
+<a href="https://www.gcaa.gov.ae/en/ais/pages/aip.aspx" target="_blank">AIP de los EAU (requiere registro gratuito)</a>

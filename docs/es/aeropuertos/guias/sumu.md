@@ -1,65 +1,65 @@
-# SUMU - Montevideo Carrasco International Airport
+# SUMU - Aeropuerto Internacional de Montevideo Carrasco
 
-## About SUMU
-Montevideo Carrasco International Airport (IATA: MVD, ICAO: SUMU) is the international airport of Montevideo, the capital city of Uruguay. It also is the country's largest airport and is located in the namegiving Carrasco neighborhood located in the adjoining department of Canelones. The General Cesáreo Berisso Air Base, named in honour of Uruguayan aviation pioneer Cesáreo L. Berisso, is also located in the airport and is home to the Uruguayan Air Force. The airport offers flights to 15 different destinations in 10 different countries, operated by 15 airlines, resulting in just over 30 daily flights.
+## Sobre SUMU
+El Aeropuerto Internacional de Montevideo Carrasco (IATA: MVD, OACI: SUMU) es el aeropuerto internacional de Montevideo, capital de Uruguay. Es también el mayor aeropuerto del país y está situado en el barrio de Carrasco, del que toma el nombre, en el vecino departamento de Canelones. La Base Aérea General Cesáreo Berisso, que lleva el nombre del pionero de la aviación uruguaya Cesáreo L. Berisso, también se encuentra en el aeropuerto y alberga a la Fuerza Aérea Uruguaya. El aeropuerto ofrece vuelos a 15 destinos distintos en 10 países, operados por 15 aerolíneas, lo que supone algo más de 30 vuelos diarios.
 
-## About the Carrasco TMA
-The Carrasco Terminal Maneuvering Area controls a large area covering the southern part of Uruguay from the surface up to FL245. It borders Baires TMA to the southwest and Ezeiza Center to the South. The TMA controls flights in and out of the cities of Montevideo, Punta del Este (Maldonado), both of which sit on the mouth of the River Plate, the widest river in the world.
+## Sobre la TMA de Carrasco
+El Área de Maniobras Terminal de Carrasco controla una amplia zona que cubre el sur de Uruguay desde la superficie hasta FL245. Limita con la TMA de Baires al suroeste y con el Centro de Ezeiza al sur. La TMA controla los vuelos de entrada y salida de las ciudades de Montevideo y Punta del Este (Maldonado), ambas situadas en la desembocadura del Río de la Plata, el río más ancho del mundo.
 
-## Instrument Procedures
-Instrument procedures in and out of Montevideo are fairly simple, containing no altitude or speed restrictions. There are only procedures for RWY06 and RWY24, although RWY01 and RWY19 are often used for arrivals. aircraft landing at Montevideo are usually vectored for an RNAV approach into RWY06 or RWY19. It is the responsibility of air traffic control to climb and descend aircraft and maintain separation between other aircraft.
+## Procedimientos de instrumentos
+Los procedimientos de instrumentos de entrada y salida de Montevideo son bastante sencillos y no contienen restricciones de altitud ni de velocidad. Solo hay procedimientos para la RWY06 y la RWY24, aunque la RWY01 y la RWY19 se usan a menudo para llegadas. Las aeronaves que aterrizan en Montevideo suelen ser vectorizadas para una aproximación RNAV a la RWY06 o la RWY19. Es responsabilidad del control de tránsito aéreo hacer ascender y descender a las aeronaves y mantener la separación con otras aeronaves.
 
-## Sectors Available in openScope
+## Sectores disponibles en openScope
 
-`Carrasco TMA` from the ground up to FL245
+`Carrasco TMA` desde el suelo hasta FL245
 
-## Restricted Airspace
-The Carrasco TMA is home to many restricted and prohibited areas. These include:
+## Espacio aéreo restringido
+La TMA de Carrasco alberga muchas áreas restringidas y prohibidas. Entre ellas:
 
-| Name      | Height   |
+| Nombre    | Altura   |
 |:---------:|:--------:|
-| SU-D16    | Infinity |
-| SU-D8     | Infinity |
-| SU-P15    | 600m     |
-| SU-P2     | 600m     |
-| SU-P20    | 600m     |
-| SU-P21    | 600m     |
-| SU-P25    | 600m     |
-| SU-P26    | 600m     |
-| SU-P27    | 600m     |
-| SU-P28    | 600m     |
-| SU-P29    | 600m     |
-| SU-P30    | 600m     |
-| SU-P31    | 600m     |
-| SU-P33    | 600m     |
-| SU-P37    | 600m     |
-| SU-P41    | 450m     |
-| SU-P42    | 450m     |
-| SU-P9     | 600m     |
+| SU-D16    | Infinito |
+| SU-D8     | Infinito |
+| SU-P15    | 600 m    |
+| SU-P2     | 600 m    |
+| SU-P20    | 600 m    |
+| SU-P21    | 600 m    |
+| SU-P25    | 600 m    |
+| SU-P26    | 600 m    |
+| SU-P27    | 600 m    |
+| SU-P28    | 600 m    |
+| SU-P29    | 600 m    |
+| SU-P30    | 600 m    |
+| SU-P31    | 600 m    |
+| SU-P33    | 600 m    |
+| SU-P37    | 600 m    |
+| SU-P41    | 450 m    |
+| SU-P42    | 450 m    |
+| SU-P9     | 600 m    |
 | SU-R5 (E) | FL070    |
 | SU-R5 (W) | FL050    |
-| SU-R8     | 1000ft   |
+| SU-R8     | 1000 ft  |
 
-## Airports of Interest
+## Aeropuertos de interés
 
 ### SUAA
-Ángel S. Adami Airport  
-12nm Northwest of SUMU  
+Aeropuerto Ángel S. Adami  
+12 nm al noroeste de SUMU  
 
-Ángel S. Adami Airport is a controlled general aviation airport serving Montevideo, Uruguay, located in the northwestern outskirts of the metropolitan area. The airport and its surrounding area are commonly known as "Aviación" (Aviation) or, due to its location in the neighborhood of Lezica-Melilla, as "Aeródromo de Melilla" (Melilla Aerodrome).
+El Aeropuerto Ángel S. Adami es un aeropuerto controlado de aviación general que sirve a Montevideo, Uruguay, situado en las afueras noroccidentales del área metropolitana. El aeropuerto y su entorno se conocen comúnmente como "Aviación" o, por su ubicación en el barrio de Lezica-Melilla, como "Aeródromo de Melilla".
 
 ### SULS
-Capitán Corbeta C. A. Curbelo International Airport  
-46nm East of SUMU  
+Aeropuerto Internacional Capitán Corbeta C. A. Curbelo  
+46 nm al este de SUMU  
 
-formerly (and still popularly) called Laguna del Sauce International Airport, is an airport serving Punta del Este, Uruguay, located in the adjoining municipality of Maldonado. The airport is both civil and military. The National Navy of Uruguay has its main (and only) base here for the naval aviation arm (Armada). The airport typically sees a growth in passenger numbers during the southern hemisphere summer months. The airport has 32 weekly flights to Argentina, Brazil, Chile and Paraguay, operated by 8 different airlines.
+Antes (y todavía popularmente) llamado Aeropuerto Internacional Laguna del Sauce, es un aeropuerto que sirve a Punta del Este, Uruguay, situado en el vecino municipio de Maldonado. El aeropuerto es civil y militar. La Armada Nacional de Uruguay tiene aquí su base principal (y única) de aviación naval. El aeropuerto suele registrar un aumento de pasajeros durante los meses de verano del hemisferio sur. Tiene 32 vuelos semanales a Argentina, Brasil, Chile y Paraguay, operados por 8 aerolíneas distintas.
 
 ### SUPE
-El Jagüel Airport  
-55nm East of SUMU  
+Aeropuerto de El Jagüel  
+55 nm al este de SUMU  
 
-El Jagüel Airport is a general aviation airport serving Maldonado, Uruguay. The airport is in the El Jagüel neighborhood of Punta del Este, 1 mile (1.6 km) east of Maldonado. El Jagüel was formerly the main Punta del Este airport, but a major highway was built that cut 560 metres (1,840 ft) from its length, leaving 910 metres (2,990 ft); a displaced threshold on Runway 01 further reduced the marked runway length to 570 metres (1,870 ft). Laguna del Sauce Airport now serves the main international and regional airlines.
+El Aeropuerto de El Jagüel es un aeropuerto de aviación general que sirve a Maldonado, Uruguay. Está en el barrio de El Jagüel, en Punta del Este, a 1 milla (1,6 km) al este de Maldonado. El Jagüel fue antes el principal aeropuerto de Punta del Este, pero la construcción de una gran autopista le quitó 560 metros (1840 ft) de longitud, dejándolo en 910 metros (2990 ft); un umbral desplazado en la pista 01 redujo aún más la longitud marcada de la pista a 570 metros (1870 ft). Ahora el Aeropuerto de Laguna del Sauce atiende a las principales aerolíneas internacionales y regionales.
 
-## Additional Resources
-- <a href="https://www.dinacia.gub.uy/ais/aip-uruguay/english" target="_blank">Uruguay AIP (DINACIA)</a>
-- <a href="https://www.dinacia.gub.uy/ais/images/aip/english/ad/Ad2-9.pdf" target="_blank">SUMU Charts (DINACIA)</a>
+## Recursos adicionales
+- <a href="https://www.dinacia.gub.uy/ais/aip-uruguay/english" target="_blank">AIP de Uruguay (DINACIA)</a>
+- <a href="https://www.dinacia.gub.uy/ais/images/aip/english/ad/Ad2-9.pdf" target="_blank">Cartas de SUMU (DINACIA)</a>

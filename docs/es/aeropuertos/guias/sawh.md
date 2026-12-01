@@ -1,35 +1,35 @@
-# SAWH - Malvinas Argentinas Ushuaia International Airport
+# SAWH - Aeropuerto Internacional Malvinas Argentinas de Ushuaia
 
-## About SAWH
-Malvinas Argentinas Ushuaia International Airport is the world's southernmost international airport, located 4km south of the center of Ushuaia, a small remote city on the island of Tierra del Fuego, Argentina. The airport's controversial name reflects Argentina's claims of sovereignty over the Falkland Islands (Spanish: Islas Malvinas). The airport was opened in 1995 with the aim of serving all commercial traffic to Ushuaia. Previously, all traffic was handled by the Ushuaia Aeronautical Base, located just North of SAWH, but it's runway proved to be inadequate for civil aviation, due to its size and orientation. Ushuaia International Airport's only runway (07/25) was designed to comfortably accommodate the numerous Boeing 747s which would fly in from many European cities. Two chartered Air France Concordes also visited Ushuaia in 1999. Although most of the traffic today is made up of domestic flights from other cities in Argentina, it is often used by passengers from all over the world as a cruise-ship gateway to the Antarctic.
+## Sobre SAWH
+El Aeropuerto Internacional Malvinas Argentinas de Ushuaia es el aeropuerto internacional más austral del mundo, situado a 4 km al sur del centro de Ushuaia, una pequeña ciudad remota de la isla de Tierra del Fuego, Argentina. El controvertido nombre del aeropuerto refleja las reivindicaciones de soberanía de Argentina sobre las islas Malvinas (en inglés, Falkland Islands). El aeropuerto se inauguró en 1995 con el objetivo de atender todo el tráfico comercial de Ushuaia. Antes, todo el tráfico lo gestionaba la Base Aeronaval Ushuaia, situada justo al norte de SAWH, pero su pista resultó inadecuada para la aviación civil por su tamaño y orientación. La única pista del Aeropuerto Internacional de Ushuaia (07/25) se diseñó para acoger con holgura los numerosos Boeing 747 que llegarían desde muchas ciudades europeas. Dos Concorde fletados de Air France también visitaron Ushuaia en 1999. Aunque hoy la mayor parte del tráfico son vuelos nacionales desde otras ciudades de Argentina, a menudo lo usan pasajeros de todo el mundo como puerta de entrada en crucero a la Antártida.
 
-## About Ushuaia TMA
-The Ushuaia Terminal Maneuvering Area controls a relatively small, mostly rectangular area covering the Beagle Channel and the southern part of Tierra del Fuego from the surface up to FL450. It borders Río Grande TMA to the North and East and the Punta Arenas FIR to the South and West. However, in practice, a much larger area from the Río Grande TMA and the Punta Arenas FIR is delegated to the Ushuaia TMA for arrivals into Ushuaia, resulting in the 78nm-wide circular airspace available in openScope.
+## Sobre la TMA de Ushuaia
+El Área de Maniobras Terminal de Ushuaia controla una zona relativamente pequeña, mayormente rectangular, que cubre el Canal de Beagle y la parte sur de Tierra del Fuego desde la superficie hasta FL450. Limita con la TMA de Río Grande al norte y al este y con la FIR de Punta Arenas al sur y al oeste. Sin embargo, en la práctica, una zona mucho mayor de la TMA de Río Grande y de la FIR de Punta Arenas se delega a la TMA de Ushuaia para las llegadas a Ushuaia, lo que da lugar al espacio aéreo circular de 78 nm de ancho disponible en openScope.
 
-## Instrument Procedures
-Due to the challenging terrain surrounding Ushuaia, all departure procedures take aircraft over the Beagle Channel to gain some altitude before turning towards their departure waypoints. There is just one arrival into Ushuaia, DABLI2, which takes aircraft from the North border of the TMA onto the ILS for RWY25. It contains strict altitude restrictions for terrain avoidance.
+## Procedimientos de instrumentos
+Debido al difícil terreno que rodea Ushuaia, todos los procedimientos de salida llevan a las aeronaves sobre el Canal de Beagle para ganar algo de altitud antes de girar hacia sus puntos de recorrido de salida. Solo hay una llegada a Ushuaia, DABLI2, que lleva a las aeronaves desde el límite norte de la TMA hasta el ILS de la RWY25. Contiene estrictas restricciones de altitud para evitar el terreno.
 
-## Sectors Available in openScope
+## Sectores disponibles en openScope
 
-`Ushuaia TMA` including areas from the `Río Grande TMA` and `Punta Arenas FIR` (delegated to Ushuaia TMA for arriving traffic)
+`Ushuaia TMA`, incluidas zonas de la `Río Grande TMA` y de la `Punta Arenas FIR` (delegadas a la TMA de Ushuaia para el tráfico de llegada)
 
-## Restricted Airspace
-There is no restricted airspace within or in the vicinity of the Ushuaia TMA, but the terrain is challenging enough.
+## Espacio aéreo restringido
+No hay espacio aéreo restringido dentro de la TMA de Ushuaia ni en sus inmediaciones, pero el terreno ya es lo bastante difícil.
 
-## Airports of Interest
+## Aeropuertos de interés
 
 ### SAWO
-Base Aeronaval Ushuaia (Ushuaia Aeronautical Base)
-1nm North of SAWH  
+Base Aeronaval Ushuaia
+1 nm al norte de SAWH  
 
-Although its runway proved to be inadequate for civil aviation, due to its size and orientation, Ushuaia's old airport is still used for military and GA traffic.
+Aunque su pista resultó inadecuada para la aviación civil por su tamaño y orientación, el antiguo aeropuerto de Ushuaia sigue usándose para tráfico militar y de aviación general.
 
 ### SCGZ
-Guardiamarina Zañartu Airport 
-23nm East of SAWH  
+Aeropuerto Guardiamarina Zañartu 
+23 nm al este de SAWH  
 
-Guardiamarina Zañartu Airport is a Chilean military airfield serving the town of Puerto Williams, the southernmost city in the world. There is one commercial route serving the airport, a DAP flight to Punta Arenas (SCCI).
+El Aeropuerto Guardiamarina Zañartu es un aeródromo militar chileno que sirve a la localidad de Puerto Williams, la ciudad más austral del mundo. Hay una ruta comercial que sirve al aeropuerto, un vuelo de DAP a Punta Arenas (SCCI).
 
-## Additional Resources
-- <a href="http://ais.anac.gov.ar/aip" target="_blank">Argentina AIP</a>
-- <a href="http://argentina.vatsur.org/site/index.php?r=cartas/view&id=43" target="_blank">SAWH Charts (VATSIM Argentina)</a>
+## Recursos adicionales
+- <a href="http://ais.anac.gov.ar/aip" target="_blank">AIP de Argentina</a>
+- <a href="http://argentina.vatsur.org/site/index.php?r=cartas/view&id=43" target="_blank">Cartas de SAWH (VATSIM Argentina)</a>

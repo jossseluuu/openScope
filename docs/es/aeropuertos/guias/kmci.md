@@ -1,19 +1,19 @@
-### About this facility
-Kansas City Combined TRACON and ATCT (KC/MCI), Kansas City, Missouri, USA
-213,727 annual operations in 2017 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+### Acerca de esta instalación
+TRACON y ATCT combinados de Kansas City (KC/MCI), Kansas City, Misuri, EE. UU.
+213.727 operaciones anuales en 2017 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-This level 9 combined TRACON/ATCT facility controls 19 airfields around Kansas City, 5 of which have control towers. Since this is a combined facility, the TRACON and ATC Tower are co-located at Kansas City International Airport (KMCI).
+Esta instalación combinada TRACON/ATCT de nivel 9 controla 19 aeródromos alrededor de Kansas City, 5 de los cuales tienen torre de control. Al ser una instalación combinada, la TRACON y la torre ATC están ubicadas conjuntamente en el aeropuerto internacional de Kansas City (KMCI).
 
-### Airspace
-The KC TRACON airspace encompasses a large area around Kansas City extending from the surface up to 15,000 feet. It also contains two shelves; The South Shelf, from the surface up to 5,000ft, and the North Shelf, which sits on top of St. Joseph (KSTJ). When the airport is open, the North Shelf, up to 6,000ft, is delegated to St. John Approach, otherwise it is controlled by the KC TRACON up to 15,000ft.
+### Espacio aéreo
+El espacio aéreo de la TRACON de KC abarca un área grande alrededor de Kansas City, desde la superficie hasta 15.000 ft. También contiene dos plataformas: la South Shelf, desde la superficie hasta 5.000 ft, y la North Shelf, que se sitúa sobre St. Joseph (KSTJ). Cuando el aeropuerto está abierto, la North Shelf, hasta 6.000 ft, se delega en St. John Approach; en caso contrario, la controla la TRACON de KC hasta 15.000 ft.
 
-Class B airspace exists with tops of 8,000 feet over the Kansas City area.
+Existe espacio aéreo de clase B con techo de 8.000 ft sobre el área de Kansas City.
 
-### Instrument Procedures
-The procedures at MCI are somewhat automated, with the design of the SIDs and STARs taking some weight off the controllers. Departing aircraft must be vectored to specified routes depicted on charts and controllers must issue arriving aircraft descent clearances and vectors to their final approach course.
+### Procedimientos de vuelo por instrumentos
+Los procedimientos de MCI están algo automatizados, y el diseño de las SID y STAR quita algo de carga a los controladores. Las aeronaves en salida deben vectorizarse hacia las rutas especificadas que figuran en las cartas, y los controladores deben dar a las aeronaves en llegada autorizaciones de descenso y vectores hasta su rumbo de aproximación final.
 
-### Sectors Available in openScope
-_To be completed. There is very little information on the structure of the TRACON._
+### Sectores disponibles en openScope
+_Por completar. Hay muy poca información sobre la estructura de la TRACON._
 ```
 F - Final  (default)
 A - ?
@@ -26,42 +26,41 @@ S - ?
 J - ?
 ```
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KMCI (Primary Airport)
+#### KMCI (aeropuerto principal)
 Kansas City International  
-125,158 annual operations
+125.158 operaciones anuales
 
-Originally Mid-Continent Airport, Kansas City International is located 15 miles Northwest of Downtown Kansas City. The airport three runways consisting of two parallel north/south runways
-and a crossing east/west runway. Runway 19R/1L is the main parallel runway as it is the longest. Simultaneous approaches are permitted for the parallel runways.
+Originalmente Mid-Continent Airport, Kansas City International está situado a 15 millas al noroeste del centro de Kansas City. El aeropuerto tiene tres pistas: dos pistas paralelas norte/sur y una pista cruzada este/oeste. La pista 19R/1L es la pista paralela principal por ser la más larga. Se permiten aproximaciones simultáneas a las pistas paralelas.
 
 #### KMKC
 Charles B. Wheeler Downtown  
-82,174 annual operations  
-11.9nm Southeast of KMCI
+82.174 operaciones anuales  
+11,9 nm al sureste de KMCI
 
-Located extremely close to Downtown Kansas City, the FAA regarded it as "the most dangerous major airport in the country" in the 60's. The airport was later replaced by KMCI in 1972 but it continues to be used primarily for general and corporate aviation.
+Situado extremadamente cerca del centro de Kansas City, la FAA lo consideraba «el aeropuerto importante más peligroso del país» en los años 60. Más tarde fue sustituido por KMCI en 1972, pero sigue utilizándose principalmente para aviación general y corporativa.
 
 #### KIXD
 New Century Aircenter  
-59,223 annual operations  
-29.2nm South of KMCI
+59.223 operaciones anuales  
+29,2 nm al sur de KMCI
 
-New Century Aircenter, formerly known as Naval Air Station Olathe, Flatley Field and Johnson County Industrial Airport, is a joint civil-military general aviation airport located 4 miles southwest of Olathe.
+New Century Aircenter, antes conocido como Naval Air Station Olathe, Flatley Field y Johnson County Industrial Airport, es un aeropuerto de aviación general de uso mixto civil-militar situado a 4 millas al suroeste de Olathe.
 
 #### KOJC
 Johnson County Executive  
-39,039 annual operations  
-27nm South of KMCI
+39.039 operaciones anuales  
+27 nm al sur de KMCI
 
-Located 4 miles southeast of Olathe, Johnson County Executive Airport was built as a Naval Auxiliary field for use in World War II. It is now used mainly for general and corporate aviation.
+Situado a 4 millas al sureste de Olathe, el aeropuerto Johnson County Executive se construyó como campo auxiliar naval para su uso en la Segunda Guerra Mundial. Ahora se utiliza principalmente para aviación general y corporativa.
 
 #### KSTJ
 Rosecrans Memorial  
-21,859 annual operations  
-29.9nm Northwest of KMCI
+21.859 operaciones anuales  
+29,9 nm al noroeste de KMCI
 
-Surrounded by an oxbow lake, Rosecrans Memorial Airport is a joint civil-military airport located 3 miles northwest of St. Joseph. It is primarily used by the Missouri Air National Guard as well as some general aviation.
+Rodeado por un lago de meandro abandonado, el aeropuerto Rosecrans Memorial es un aeropuerto de uso mixto civil-militar situado a 3 millas al noroeste de St. Joseph. Lo utiliza principalmente la Guardia Nacional Aérea de Misuri, además de cierta aviación general.
 
-### Additional Resources
-<a href="http://kcartcc.com/open/7" target="_blank">VATSIM SOP</a>
+### Recursos adicionales
+<a href="http://kcartcc.com/open/7" target="_blank">SOP de VATSIM</a>

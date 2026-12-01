@@ -1,68 +1,68 @@
-### About Prague
+### Sobre Praga
 
-Mezinárodní letiště Václava Havla Praha (Václav Havel Airport Prague) (ICAO: LKPR, IATA: PRG) is the main and biggest airport in the Czech Republic, acting as the hub for:
-- Czech Airlines (ICAO: CSA, callsign: CSA)
-- Travel Service and their subsidiary SmartWings (ICAO: TVS, callsign: SKYTRAVEL)
-- Ryanair (ICAO: RYR, callsign: RYANAIR)
-- Wizz Air (ICAO: WZZ, callsign: WIZZAIR),
+Mezinárodní letiště Václava Havla Praha (Aeropuerto Václav Havel de Praga) (OACI: LKPR, IATA: PRG) es el principal y mayor aeropuerto de la República Checa, y actúa como centro de conexiones de:
+- Czech Airlines (OACI: CSA, indicativo: CSA)
+- Travel Service y su filial SmartWings (OACI: TVS, indicativo: SKYTRAVEL)
+- Ryanair (OACI: RYR, indicativo: RYANAIR)
+- Wizz Air (OACI: WZZ, indicativo: WIZZAIR),
 
-And a focus city for:
-- easyJet (ICAO: EZY, callsign: EASY)
-- Vueling (ICAO: VLG, callsign: VUELING)
+Y como ciudad de enfoque de:
+- easyJet (OACI: EZY, indicativo: EASY)
+- Vueling (OACI: VLG, indicativo: VUELING)
 
-It serves the capital city and most of the area west of Prague. In the east it is helped by Brno Tuřany (LKTB), Pardubice Airport (LKPD) and Ostrava Mošnov (LKMT). It is located 7NM (13 km) to the North-West of the city centre.
+Da servicio a la capital y a la mayor parte de la zona al oeste de Praga. En el este cuenta con la ayuda de Brno Tuřany (LKTB), el Aeropuerto de Pardubice (LKPD) y Ostrava Mošnov (LKMT). Está situado a 7 NM (13 km) al noroeste del centro de la ciudad.
 
-The Czech civil aviation history started at Prague Kbely Airport in 1918, but as its capacity was insufficient by the mid-1930s, the Czech government decided to build a new airport in Prague-Ruzyně. Throughout the years, the airport went through many developmental changes, mainly the construction of runways 04/22, 06/24 and 12/30.
+La historia de la aviación civil checa comenzó en el Aeropuerto de Praga Kbely en 1918, pero, como su capacidad resultaba insuficiente a mediados de la década de 1930, el gobierno checo decidió construir un nuevo aeropuerto en Praga-Ruzyně. A lo largo de los años el aeropuerto ha experimentado muchos cambios de desarrollo, sobre todo la construcción de las pistas 04/22, 06/24 y 12/30.
 
-### Statistics
+### Estadísticas
 
-15,415,001 passengers in 2017
-148,283 aircraft movement in 2017
+15.415.001 pasajeros en 2017
+148.283 movimientos de aeronaves en 2017
 
-<a href="https://en.wikipedia.org/wiki/V%C3%A1clav_Havel_Airport_Prague" target="_blank">Source</a>
+<a href="https://en.wikipedia.org/wiki/V%C3%A1clav_Havel_Airport_Prague" target="_blank">Fuente</a>
 
-### Airspace
+### Espacio aéreo
 
-The airspace is mainly a circle with a radius of 35nm situated around the Václav Havel Airport with two extended pieces of the airspace to the South-East and South-West. It stretches from ground level to FL145, although departures are permitted to climb past that altitude.
+El espacio aéreo es principalmente un círculo de 35 nm de radio situado alrededor del Aeropuerto Václav Havel, con dos prolongaciones del espacio aéreo hacia el sureste y el suroeste. Se extiende desde el nivel del suelo hasta FL145, aunque se permite a las salidas ascender por encima de esa altitud.
 
-### Standard Operations
+### Operaciones normalizadas
 
-###### Runway usage
+###### Uso de pistas
 
-The Václav Havel Airport is very specific with its runway usage. RWY04/22 is permanently out of operation and serves as a taxiway for oversized aircraft such as the Antonov AN-225. It is also for this reason not at all included in openScope. RWY24 is the only runway approved for ILS CAT II/III operations, runways 06, 12 and 30 are ILS CAT I certified.
+El Aeropuerto Václav Havel es muy particular en el uso de sus pistas. La RWY04/22 está permanentemente fuera de servicio y sirve como calle de rodaje para aeronaves de gran tamaño, como el Antonov AN-225. Por ese motivo tampoco está incluida en absoluto en openScope. La RWY24 es la única pista aprobada para operaciones ILS CAT II/III; las pistas 06, 12 y 30 están certificadas ILS CAT I.
 
-The monopoly in CAT III certification and winds coming mostly from the west mean RWY24 is the preferred RWY and is used for approximately 80% of all operations. RWY12 is the second most commonly used runway and RWYs 06 and 30 are used very seldom. RWYs 06/24 and 12/30 are **never** used simultaneously.
+El monopolio de la certificación CAT III y los vientos que soplan sobre todo del oeste hacen que la RWY24 sea la pista preferente y se use en aproximadamente el 80 % de todas las operaciones. La RWY12 es la segunda pista más utilizada, y las RWY 06 y 30 se usan muy rara vez. Las RWY 06/24 y 12/30 **nunca** se usan simultáneamente.
 
-According to the <a href="http://lis.rlp.cz/ais_data/www_main_control/frm_en_aip.htm" target="_blank">IAP</a>:
+Según el <a href="http://lis.rlp.cz/ais_data/www_main_control/frm_en_aip.htm" target="_blank">IAP</a>:
 
-> RWY in use will be determined in following order:
+> La RWY en uso se determinará en el siguiente orden:
 RWY 24
 RWY 06
 RWY 30
 RWY 12
 
-### Instrument Procedures
+### Procedimientos de instrumentos
 
-###### Departures
+###### Salidas
 
-A maximum speed of 250kts should be maintained below FL100, however it is common practice for Praha Radar to allow aircraft to fly past those restrictions.
+Debe mantenerse una velocidad máxima de 250 kt por debajo de FL100; sin embargo, es práctica habitual que Praha Radar permita a las aeronaves sobrepasar esas restricciones.
 
-###### Arrivals
+###### Llegadas
 
-There are established STAR procedures with speed restrictions, however aircraft are often vectored for the approach to the runway in use.
+Hay procedimientos STAR establecidos con restricciones de velocidad, pero a menudo las aeronaves se vectorizan para la aproximación a la pista en uso.
 
-### Other airports of interest
+### Otros aeropuertos de interés
 
 ##### LKVO
 Letiště Vodochody
 
-Vodochody Airport is a small GA airport located 9NM to the North-East of LKPR. It has one runway, 10/28, with a length of 8202ft and an emergency strip at a length of 4593ft. There are no designed SIDs for this airport, all traffic is vectored out of the airport.
+El Aeropuerto de Vodochody es un pequeño aeropuerto de aviación general situado a 9 NM al noreste de LKPR. Tiene una pista, la 10/28, de 8202 ft de longitud, y una franja de emergencia de 4593 ft. No hay SID diseñadas para este aeropuerto: todo el tráfico se vectoriza al salir del aeropuerto.
 
 ##### LKKB
 Letiště Praha-Kbely
 
-Prague Kbely Airport is a military airport located 11nm to the East of LKPR. It was built as the first international airport in the Czech Republic in 1918, however, it was soon understood that its capacity is much smaller then necessary and all commercial air traffic was moved to the Václav Havel Airport by the late 1930s. It has one runway, 06/24, with a length of 6824ft.
+El Aeropuerto de Praga Kbely es un aeropuerto militar situado a 11 nm al este de LKPR. Se construyó como el primer aeropuerto internacional de la República Checa en 1918, aunque pronto se comprendió que su capacidad era mucho menor de la necesaria y todo el tráfico aéreo comercial se trasladó al Aeropuerto Václav Havel a finales de la década de 1930. Tiene una pista, la 06/24, de 6824 ft de longitud.
 
-### Useful Additional Resources
-<a href="https://www.vacc-cz.org/en/airports/lkpr" target="_blank">VATSIM Charts</a>
-<a href="https://skyvector.com/airport/LKPR/Praha-Ruzyne-Airport" target="_blank">SkyVector Airport Info</a>
+### Recursos adicionales útiles
+<a href="https://www.vacc-cz.org/en/airports/lkpr" target="_blank">Cartas de VATSIM</a>
+<a href="https://skyvector.com/airport/LKPR/Praha-Ruzyne-Airport" target="_blank">Información del aeropuerto en SkyVector</a>

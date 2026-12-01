@@ -1,13 +1,13 @@
-# KDAB - Daytona Beach International Airport
+# KDAB - Aeropuerto internacional de Daytona Beach
 
-## About DAB
-Daytona Beach International Airport (IATA: DAB, ICAO: KDAB, FAA LID: DAB) is a county-owned airport located three miles (5 km) southwest of Daytona Beach, next to Daytona International Speedway, in Volusia County, Florida, United States. The airport has 3 runways, a six-gate domestic terminal, and an international terminal. Daytona Beach is the headquarters of Embry-Riddle Aeronautical University. (Wikipedia)
+## Acerca de DAB
+El aeropuerto internacional de Daytona Beach (IATA: DAB, ICAO: KDAB, FAA LID: DAB) es un aeropuerto de titularidad del condado situado a tres millas (5 km) al suroeste de Daytona Beach, junto al Daytona International Speedway, en el condado de Volusia, Florida, Estados Unidos. El aeropuerto tiene 3 pistas, una terminal nacional de seis puertas y una terminal internacional. Daytona Beach es la sede de la Embry-Riddle Aeronautical University. (Wikipedia)
 
-## Airspace
-The DAB airspace covers multiple smaller airports in the region from the surface to 11,000'. It is bordered to the north and west by Jacksonville Center and to the south by the Central Florida TRACON (F11) and Miami Center.
+## Espacio aéreo
+El espacio aéreo de DAB abarca varios aeropuertos menores de la región desde la superficie hasta 11.000'. Limita al norte y al oeste con Jacksonville Center y al sur con la TRACON de Florida Central (F11) y Miami Center.
 
-## Procedures
-DAB has one conventional SID and one RNAV STAR. Additionally, the airspace has a significant number of Victor airways and RNAV T-routes. This airport features a high number of overflight aircraft. These aircraft have a yellow flight strip and must be guided to their destination along their planned route of flight.
+## Procedimientos
+DAB tiene una SID convencional y una STAR RNAV. Además, el espacio aéreo cuenta con un número significativo de aerovías Victor y rutas T RNAV. Este aeropuerto presenta un gran número de aeronaves en sobrevuelo. Estas aeronaves tienen una tira de progresión amarilla y deben ser guiadas hasta su destino a lo largo de su ruta de vuelo planificada.
 
-## Additional Resources
-<a href="https://zjxartcc.org/media/doc/ZJX-5.D_Jacksonville_ARTCC_DAB_ATCT_TRACON_SOP.pdf" target="_blank">vZJX - Daytona Beach ATCT/TRACON SOPs</a>
+## Recursos adicionales
+<a href="https://zjxartcc.org/media/doc/ZJX-5.D_Jacksonville_ARTCC_DAB_ATCT_TRACON_SOP.pdf" target="_blank">vZJX - SOP de ATCT/TRACON de Daytona Beach</a>

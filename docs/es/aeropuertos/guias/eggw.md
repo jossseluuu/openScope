@@ -1,43 +1,43 @@
-### About the London Terminal Manoeuvring Area
-The London TMA is the airspace surrounding London's major airports of Heathrow, Gatwick, Stansted, Luton, City and Southend. It is operated by NATS, the main Air Navigation Service Provider in the UK. The area is controlled from Swanwick; a small town located near Nottingham in the North of England.
+### Sobre el área de maniobras terminal de Londres
+La TMA de Londres es el espacio aéreo que rodea los principales aeropuertos de Londres: Heathrow, Gatwick, Stansted, Luton, City y Southend. Está operada por NATS, el principal proveedor de servicios de navegación aérea del Reino Unido. El área se controla desde Swanwick, una pequeña localidad situada cerca de Nottingham, en el norte de Inglaterra.
 
-The LTMA is part of the London Terminal Control Centre, which handles traffic below FL245 flying to and from any of London's airports.
+La LTMA forma parte del London Terminal Control Centre, que gestiona el tráfico por debajo de FL245 con origen o destino en cualquiera de los aeropuertos de Londres.
 
-### Statistics
+### Estadísticas
 London Terminal Control Centre, 2015-2016
-1,311,978 aircraft movements
-3.4% increase from 2014-2015
+1.311.978 movimientos de aeronaves
+3,4% de aumento respecto a 2014-2015
 
-### Primary Airport :: London Luton Airport
-London Luton Airport is an international airport 29 miles north of Central London and 1.7 miles east of Luton. London Luton is where easyJet, a large no-frills budget airline, started its operations in the 90s with two domestic routes to Edinburgh and Glasgow. The airport has seen various expansions since, however it retains the original, single two-storey terminal building which has 62 check-in desks. In February 2017, Hungarian low-cost carrier Wizz Air opened a British base at Luton, initially flying to Tel Aviv, Pristina and Kutaisi and its other bases.
+### Aeropuerto principal :: Aeropuerto de Londres-Luton
+El aeropuerto de Londres-Luton es un aeropuerto internacional situado a 29 millas al norte del centro de Londres y a 1,7 millas al este de Luton. En Londres-Luton comenzó a operar en los años 90 easyJet, una gran aerolínea de bajo coste sin extras, con dos rutas nacionales a Edimburgo y Glasgow. Desde entonces el aeropuerto ha tenido varias ampliaciones, aunque conserva la terminal original, única, de dos plantas, con 62 mostradores de facturación. En febrero de 2017, la aerolínea húngara de bajo coste Wizz Air abrió una base británica en Luton, con vuelos iniciales a Tel Aviv, Pristina y Kutaisi y a sus otras bases.
 
-### Airspace
-All of the airspace controlled by "London Control" is listed in the eAIP for the United Kingdom.
-Chart ENR 6.2.1.11 <a href="http://www.nats-uk.ead-it.com/public/index.php%3Foption=com_content&task=blogcategory&id=4&Itemid=11.html" target="_blank">from the NATS page</a> from NATS may be useful to you so that you can understand the divisions within the London TMA.
+### Espacio aéreo
+Todo el espacio aéreo controlado por «London Control» figura en el eAIP del Reino Unido.
+La carta ENR 6.2.1.11 <a href="http://www.nats-uk.ead-it.com/public/index.php%3Foption=com_content&task=blogcategory&id=4&Itemid=11.html" target="_blank">de la página de NATS</a> puede resultarte útil para entender las divisiones dentro de la TMA de Londres.
 
-In openScope, only the North London Terminal Control Zone is available to control, considering the size of the London TMA.
-File 'TC North 2016_09.pdf' from within <a href="https://vatsim.uk/download/info/?downloadID=00200" target="_blank">this zip file from VATSIM UK</a> may be of use to visualise TC North.
+En openScope, dado el tamaño de la TMA de Londres, solo está disponible para controlar la zona de control terminal de Londres Norte.
+El archivo 'TC North 2016_09.pdf' de <a href="https://vatsim.uk/download/info/?downloadID=00200" target="_blank">este archivo zip de VATSIM UK</a> puede servir para visualizar TC North.
 
-### Standard Operating Procedures
-##### Continuous Descent Approaches
-Any aircraft which has a Maximum Takeoff Mass exceeding 5700kg should apply CDA procedures to all approaches. These approaches should commence from 5000ft.
+### Procedimientos operativos normalizados
+##### Aproximaciones de descenso continuo
+Toda aeronave con una masa máxima al despegue superior a 5700kg debe aplicar procedimientos CDA en todas las aproximaciones. Estas aproximaciones deben comenzar desde 5000ft.
 
-##### Speed Restrictions
-250kt IAS should be maintained under FL100.
+##### Restricciones de velocidad
+Debe mantenerse 250kt IAS por debajo de FL100.
 
-The following speed restrictions should be enforced:
-* 220kt during intermediate approach phase;
-* 180kt on base leg, or heading towards the ILS;
-* 180 - 160kt when established on the ILS;
-* 160 - 170kt until 5DME.
+Deben aplicarse las siguientes restricciones de velocidad:
+* 220kt durante la fase de aproximación intermedia;
+* 180kt en el tramo de base, o cuando se dirige hacia el ILS;
+* 180 - 160kt cuando está establecida en el ILS;
+* 160 - 170kt hasta 5DME.
 
-##### Arrivals
-When the Barkway (BKY) VOR is inoperable, CASEY STARs should be used instead of ABBOT STARs.
-Further to this, when the Brookmans Park VOR is inoperable, ASKEY STARs should be used instead of LOREL STARs.
+##### Llegadas
+Cuando el VOR de Barkway (BKY) esté fuera de servicio, deben usarse las STAR CASEY en lugar de las STAR ABBOT.
+Además, cuando el VOR de Brookmans Park esté fuera de servicio, deben usarse las STAR ASKEY en lugar de las STAR LOREL.
 
-Some arrivals are shared with Stansted and Cambridge; most notably the ABBOT STARs.
+Algunas llegadas se comparten con Stansted y Cambridge; en especial las STAR ABBOT.
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 London Control
 Essex Radar
@@ -45,67 +45,67 @@ Luton Radar
 Luton Director
 ```
 
-### Other aerodromes of interest
-##### London Heathrow, EGLL
-London Heathrow Airport is a major international airport serving London. It is the second busiest airport in the world by **international** passenger traffic. It is the busiest in Europe and only has two parallel west-east runways. The airport has 4 terminals which are all served by 3 London Underground Stations. In October 2016, the UK Government approved a third runway at Heathrow, which is likely to run west-east too, positioned towards the north-west of the airfield.
+### Otros aeródromos de interés
+##### Londres-Heathrow, EGLL
+El aeropuerto de Londres-Heathrow es un gran aeropuerto internacional que sirve a Londres. Es el segundo aeropuerto del mundo por tráfico **internacional** de pasajeros. Es el más concurrido de Europa y solo tiene dos pistas paralelas de oeste a este. El aeropuerto tiene 4 terminales, todas servidas por 3 estaciones del metro de Londres. En octubre de 2016, el Gobierno del Reino Unido aprobó una tercera pista en Heathrow, que probablemente también irá de oeste a este, situada hacia el noroeste del campo.
 
-75,711,130 passengers handled in 2015-16
-474,963 aircraft movements in 2015-16
+75.711.130 pasajeros en 2015-16
+474.963 movimientos de aeronaves en 2015-16
 
-09L/27R 3,902m, Grooved asphalt
-09R/27L 3,660m, Grooved asphalt
+09L/27R 3.902m, asfalto ranurado
+09R/27L 3.660m, asfalto ranurado
 
-##### London Gatwick, EGKK
-London Gatwick Airport is a major international airport 47.5km south of Central London. It is the second-busiest airport by passenger traffic in the United Kingdom. The airport uses single-runway operations despite having two runways; the proximity of the runways prohibits the usage of dual-runway operations. The airport is mainly used by low-cost and holiday airlines such as easyJet, Norwegian Air Shuttle, Thomas Cook and TUI. Gatwick has tried to lobby for a third runway,however a 40 year agreement not to build one was made in 1979 with the local council. Another runway would allow Gatwick to handle more passengers than Heathrow does today.
+##### Londres-Gatwick, EGKK
+El aeropuerto de Londres-Gatwick es un gran aeropuerto internacional situado a 47,5km al sur del centro de Londres. Es el segundo aeropuerto por tráfico de pasajeros del Reino Unido. El aeropuerto usa operaciones con una sola pista pese a tener dos; la proximidad de las pistas impide las operaciones con doble pista. El aeropuerto lo usan sobre todo aerolíneas de bajo coste y vacacionales como easyJet, Norwegian Air Shuttle, Thomas Cook y TUI. Gatwick ha intentado presionar para obtener una tercera pista, pero en 1979 se llegó con el ayuntamiento local a un acuerdo de 40 años para no construirla. Otra pista permitiría a Gatwick gestionar más pasajeros de los que gestiona hoy Heathrow.
 
-45,561,700 passengers handled in 2016-17
-285,969 aircraft movements in 2016-17
+45.561.700 pasajeros en 2016-17
+285.969 movimientos de aeronaves en 2016-17
 
-08L/26R 2,565m, Asphalt
-08R/26L 3,375m, Asphalt (primary operational runway)
+08L/26R 2.565m, asfalto
+08R/26L 3.375m, asfalto (pista operativa principal)
 
-##### London City Airport, EGLC
-London City Airport is an international airport located in the Royal Docks near Canary Wharf. It has an extremely short runway; Short Takeoff and Landing operations are in use. The airport was officially opened by Queen Elizabeth II in November 1987. The airport is mainly used by business travellers due to its proximity to the finanical district; various business airlines such as British Airways, Lufthansa and KLM operate flights to London City. British Airways operates a flagship route from London City, BA1, from London City to Shannon to New York with an A318.
+##### Aeropuerto de Londres-City, EGLC
+El aeropuerto de Londres-City es un aeropuerto internacional situado en los Royal Docks, cerca de Canary Wharf. Tiene una pista extremadamente corta; se usan operaciones de despegue y aterrizaje cortos. El aeropuerto fue inaugurado oficialmente por la reina Isabel II en noviembre de 1987. Lo usan sobre todo viajeros de negocios por su proximidad al distrito financiero; varias aerolíneas, como British Airways, Lufthansa y KLM, operan vuelos a Londres-City. British Airways opera desde Londres-City una ruta emblemática, el BA1, de Londres-City a Shannon y a Nueva York con un A318.
 
-4,538,813 passengers handled in 2015-16
-85,169 aircraft movements in 2015-16
+4.538.813 pasajeros en 2015-16
+85.169 movimientos de aeronaves en 2015-16
 
-09/27 1,508m, Asphalt
+09/27 1.508m, asfalto
 
-##### London Stansted Airport, EGSS
-London Stansted Airport is an international airport located at Stansted Mountfitchet, Essex. It is 48km northeast of Central London. Stansted serves over 170 destinations across Europe and is a base for many low-cost airlines, most notably Ryanair. The airport is owned by the Manchester Airports Group, which operates Manchester Airport and East Midlands Airport. London Stansted is a focus city for easyJet, Jet2.com, Ryanair, Thomas Cock and TUI. Due to its proximity with London Luton Airport, these airports have common STARs.
+##### Aeropuerto de Londres-Stansted, EGSS
+El aeropuerto de Londres-Stansted es un aeropuerto internacional situado en Stansted Mountfitchet, Essex. Está a 48km al noreste del centro de Londres. Stansted sirve a más de 170 destinos de toda Europa y es base de numerosas aerolíneas de bajo coste, sobre todo Ryanair. El aeropuerto es propiedad de Manchester Airports Group, que opera el aeropuerto de Manchester y el de East Midlands. Londres-Stansted es ciudad de interés para easyJet, Jet2.com, Ryanair, Thomas Cook y TUI. Por su proximidad al aeropuerto de Londres-Luton, ambos aeropuertos comparten STAR.
 
-24,320,071 passengers handled in 2015-16
-180,430 aircraft movements in 2015-16
+24.320.071 pasajeros en 2015-16
+180.430 movimientos de aeronaves en 2015-16
 
-04/22 3,049m, Grooved asphalt
+04/22 3.049m, asfalto ranurado
 
-##### London Southend Airport, EGMC
-London Southend Airport is an international airport 68km from Central London. The airport serves very few airlines, however it has been increasing passenger numbers over the years. British low-cost carriers Flybe and easyJet have been one of the reasons behind this increase in passenger numbers as they have been starting new routes from Southend recently.
+##### Aeropuerto de Londres-Southend, EGMC
+El aeropuerto de Londres-Southend es un aeropuerto internacional situado a 68km del centro de Londres. Atiende a muy pocas aerolíneas, aunque ha ido aumentando su número de pasajeros con los años. Las aerolíneas británicas de bajo coste Flybe y easyJet han sido una de las razones de este aumento, ya que recientemente han abierto nuevas rutas desde Southend.
 
-05/23 1,856m, Asphalt
+05/23 1.856m, asfalto
 
-##### London Farnborough Airport, EGLF
-Farnborough Airport is a business and general aviation airport in Hampshire. The airfield is the home of the Farnborough Airshow which is held every two years.
+##### Aeropuerto de Londres-Farnborough, EGLF
+El aeropuerto de Farnborough es un aeropuerto de aviación de negocios y general en Hampshire. El aeródromo es la sede del Farnborough Airshow, que se celebra cada dos años.
 
-06/2 2,440m, Asphalt
+06/2 2.440m, asfalto
 
-##### London Biggin Hill Airport, EGKB
-Biggin Hill Airport is a general aviation airport 22km south-east of Central London. It was formerly an RAF station. Radar air traffic control services are given by Thames Radar at the LTCC and VFR ATC are provided by the airport itself. There are no commercial air services to or from Biggin Hill; all requests for such commercial services have been rejected by the council and no scheduled nor fare-paying passenger services are permitted to operate here.
+##### Aeropuerto de Londres-Biggin Hill, EGKB
+El aeropuerto de Biggin Hill es un aeropuerto de aviación general situado a 22km al sureste del centro de Londres. Fue antes una estación de la RAF. Los servicios de control de tránsito aéreo radar los presta Thames Radar en el LTCC y el propio aeropuerto presta el ATC VFR. No hay servicios aéreos comerciales desde o hacia Biggin Hill; todas las solicitudes de esos servicios comerciales han sido rechazadas por el ayuntamiento y no se permite operar servicios regulares ni de pasajeros de pago.
 
-03/21 1,820m, Tarmac
+03/21 1.820m, asfalto
 
 
-### Videomap
-Provided with the videomap is a generic videomap for the London Terminal Manoeuvring Area. The extended centrelines and runways of all major airports (Heathrow, Gatwick, Stansted, Luton and City), Biggin Hill and Farnborough are displayed, along with the positions of important VORs. CTAs and ATZs of all the major airports are displayed too.
+### Mapa de vídeo
+El mapa de vídeo incluye un mapa genérico del área de maniobras terminal de Londres. Se muestran las prolongaciones del eje de pista y las pistas de todos los aeropuertos principales (Heathrow, Gatwick, Stansted, Luton y City), Biggin Hill y Farnborough, junto con las posiciones de los VOR importantes. También se muestran las CTA y ATZ de todos los aeropuertos principales.
 
-Every dash on an extended centreline represents one (1) nautical mile, with each small 'T' representing four (4) miles.
-All sector splits of the LTMA are drawn on too.
+Cada guion sobre la prolongación del eje de pista representa una (1) milla náutica, y cada pequeña «T» representa cuatro (4) millas.
+También se dibujan todas las divisiones de sectores de la LTMA.
 
-### Additional Resources
-<a href="http://www.nats-uk.ead-it.com/public/index.php%3Foption=com_content&task=blogcategory&id=4&Itemid=11.html) " target="_blank">NATS London TMA Diagram (chart ENR 6.2.1.11)</a>
-<a href="http://www.nats-uk.ead-it.com/public/index.php%3Foption=com_content&task=blogcategory&id=6&Itemid=13.html) " target="_blank">NATS Aerodrome Charts</a>
+### Recursos adicionales
+<a href="http://www.nats-uk.ead-it.com/public/index.php%3Foption=com_content&task=blogcategory&id=4&Itemid=11.html) " target="_blank">Diagrama de la TMA de Londres de NATS (carta ENR 6.2.1.11)</a>
+<a href="http://www.nats-uk.ead-it.com/public/index.php%3Foption=com_content&task=blogcategory&id=6&Itemid=13.html) " target="_blank">Cartas de aeródromo de NATS</a>
 <a href="https://vatsim.uk/eggw/) " target="_blank">VATSIM UK (Luton)</a>
-<a href="https://vatsim.uk/download/info/?downloadID=00116) " target="_blank">VATSIM UK Luton Cribsheet</a>
-<a href="https://vatsim.uk/download/info/?downloadID=00119) " target="_blank">VATSIM UK Luton Virtual Manual of Air Traffic Services</a>
-<a href="https://youtu.be/AbAal7jIWQ4" target="_blank">History of London's Airports (YouTube</a>)
+<a href="https://vatsim.uk/download/info/?downloadID=00116) " target="_blank">Hoja de ayuda (cribsheet) de Luton de VATSIM UK</a>
+<a href="https://vatsim.uk/download/info/?downloadID=00119) " target="_blank">Manual virtual de servicios de tránsito aéreo de Luton de VATSIM UK</a>
+<a href="https://youtu.be/AbAal7jIWQ4" target="_blank">Historia de los aeropuertos de Londres (YouTube</a>)

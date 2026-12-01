@@ -1,14 +1,14 @@
-# KRIC - Richmond International Airport
+# KRIC - Aeropuerto Internacional de Richmond
 
-## About RIC
-Richmond International Airport (IATA: RIC, ICAO: KRIC, FAA LID: RIC) is a joint civil-military airport in Sandston, Virginia, United States, an unincorporated community (in Henrico County). The airport is about 7 miles (11 km) southeast of downtown Richmond, the capital of the Commonwealth of Virginia. Richmond International Airport is the busiest airport in central Virginia and the third-busiest in the state behind Washington D.C.'s two major airports, Washington Dulles and Washington National. RIC covers 2,500 acres (1,012 ha) of land.(Wikipedia)
+## Sobre RIC
+El Aeropuerto Internacional de Richmond (IATA: RIC, OACI: KRIC, FAA LID: RIC) es un aeropuerto civil-militar conjunto en Sandston, Virginia, Estados Unidos, una comunidad no incorporada (en el condado de Henrico). El aeropuerto está a unas 7 millas (11 km) al sureste del centro de Richmond, capital de la Mancomunidad de Virginia. El Aeropuerto Internacional de Richmond es el más activo del centro de Virginia y el tercero del estado, por detrás de los dos grandes aeropuertos de Washington D. C., Washington Dulles y Washington National. RIC ocupa 2.500 acres (1.012 ha) de terreno. (Wikipedia)
 
-## Airspace - Potomac Tracon (James River / JRV Area)
-The PCT JRV sector extends from the surface to 12,000ft in most areas. For the purposes of Richmond, only the FLTRK ("Flat Rock") and TAPPA sectors are available. These sectors extend roughly 35 nautical miles in each direction from the airport. Within these sectors, there are a number of Restricted Areas and Military Operations Areas that aircraft must avoid. 
+## Espacio aéreo - TRACON de Potomac (área de James River / JRV)
+El sector JRV de PCT se extiende desde la superficie hasta 12.000 ft en la mayor parte. Para Richmond, solo están disponibles los sectores FLTRK ("Flat Rock") y TAPPA. Estos sectores se extienden aproximadamente 35 millas náuticas en cada dirección desde el aeropuerto. Dentro de ellos hay varias áreas restringidas y áreas de operaciones militares que las aeronaves deben evitar. 
 
-## Procedures
-RIC has two conventional SIDs, two RNAV SIDs, and three RNAV STARs. All four SIDs are "off-the-ground" and require little ATC input. The STARs are mostly automated, but require radar vectors to final after reaching the last fix. As in the real world, turbojet aircraft arriving from north and east of the field are routed from JAMIE directly to the airport. The airspace also has a significant number of Victor airways. 
+## Procedimientos
+RIC tiene dos SID convencionales, dos SID RNAV y tres STAR RNAV. Las cuatro SID son "desde el suelo" y requieren poca intervención del ATC. Las STAR están en su mayor parte automatizadas, pero requieren vectores radar hasta la final tras alcanzar el último fijo. Como en el mundo real, las aeronaves de turborreactor que llegan desde el norte y el este del campo se encaminan desde JAMIE directamente al aeropuerto. El espacio aéreo también tiene un número importante de aerovías Victor. 
 
-## Additional Resources
-<a href="https://www.vzdc.org/storage/files/PCT%20%7C%20Potomac%20Consolidated%20TRACON%20SOP_1579909027.pdf" target="_blank">vZDC - Potomac TRACON JRV Sector SOPs</a>
-<a href="https://www.vzdc.org/storage/files/KRIC%20%7C%20Richmond%20Tower%20&%20TRACON%20SOP_1547179912.pdf" target="_blank">vZDC - Richmond ATCT SOPs</a>
+## Recursos adicionales
+<a href="https://www.vzdc.org/storage/files/PCT%20%7C%20Potomac%20Consolidated%20TRACON%20SOP_1579909027.pdf" target="_blank">vZDC - SOP del sector JRV del TRACON de Potomac</a>
+<a href="https://www.vzdc.org/storage/files/KRIC%20%7C%20Richmond%20Tower%20&%20TRACON%20SOP_1547179912.pdf" target="_blank">vZDC - SOP de la ATCT de Richmond</a>

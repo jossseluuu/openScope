@@ -1,63 +1,61 @@
-# Aircraft Format
+# Formato de aeronave
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
-
-## Example Aircraft File
+## Ejemplo de archivo de aeronave
 
 ```javascript
 {
-    "name": "Boeing 747-400",   - Official name of the aircraft¹
-    "icao": "B744",             - ICAO identifier of the aircraft¹
+    "name": "Boeing 747-400",   - Nombre oficial de la aeronave¹
+    "icao": "B744",             - Identificador ICAO de la aeronave¹
     "engines": {
-        "number": 4,            - Number of Engines¹
-        "type": "J"             - Engines type¹ - [J = Jet / T = TurboProp / P = Piston]
+        "number": 4,            - Número de motores¹
+        "type": "J"             - Tipo de motores¹ - [J = reactor / T = turbohélice / P = pistón]
     },
-    "weightClass": "H",         - wake turbulence category¹
+    "weightClass": "H",         - categoría de estela turbulenta¹
     "category": {
-        "srs": 3,               - Same Runway Separation Category²
-        "lahso": 10,            - LAHSO (land-and-hold-short) Category²
-        "recat": "B",           - Wake Turb Recategorization Category²
-        "recatEu": "B",         - RECAT-EU wake category (A to F)⁵
-        "wakeFaa": "HEAVY"      - FAA JO 7110.65 wake class (SUPER, HEAVY, B757, LARGE, SMALL)⁶
+        "srs": 3,               - Categoría de separación en la misma pista (SRS)²
+        "lahso": 10,            - Categoría LAHSO (aterrizar y mantener antes de la intersección)²
+        "recat": "B",           - Categoría de la recategorización de estela turbulenta²
+        "recatEu": "B",         - Categoría de estela RECAT-EU (de A a F)⁵
+        "wakeFaa": "HEAVY"      - Clase de estela FAA JO 7110.65 (SUPER, HEAVY, B757, LARGE, SMALL)⁶
     },
-    "ceiling": 45000,           - Service Ceiling³
+    "ceiling": 45000,           - Techo de servicio³
     "rate": {
-        "climb":      1500,     - Climb Rate³
-        "descent":    3000,     - Descent Rate³
-        "accelerate": 4,        - Accelerate Rate (your best estimate, btwn ~1-5)
-        "decelerate": 2         - Decelerate Rate (your best estimate, btwn ~1-5)
+        "climb":      1500,     - Régimen de ascenso³
+        "descent":    3000,     - Régimen de descenso³
+        "accelerate": 4,        - Tasa de aceleración (tu mejor estimación, entre ~1 y 5)
+        "decelerate": 2         - Tasa de deceleración (tu mejor estimación, entre ~1 y 5)
     },
     "runway": {
-        "takeoff": 3.300,       - Takeoff Distance Required³ (km)
-        "landing": 2.130        - Landing Distance Required³ (km)
+        "takeoff": 3.300,       - Distancia de despegue necesaria³ (km)
+        "landing": 2.130        - Distancia de aterrizaje necesaria³ (km)
     },
     "speed":{
-        "min":     135,         - Stall speed³ (minimum speed)
-        "landing": 150,         - Landing speed³ (at threshold)
-        "cruise":  492          - Typical cruise speed³, knots (a/c will fly at slower of these speeds)
-        "cruiseM": 0.81,        - Typical cruise speed³, mach  (a/c will fly at slower of these speeds) if unavailable, put null
-        "max":     507,         - Maximum Operating Limit Speed⁴ (Vmo, knots)
-        "maxM":    0.83         - Maximum Operating Limit Mach⁴ (Mmo, knots)
+        "min":     135,         - Velocidad de pérdida³ (velocidad mínima)
+        "landing": 150,         - Velocidad de aterrizaje³ (en el umbral)
+        "cruise":  492          - Velocidad de crucero típica³, en nudos (la aeronave volará a la menor de estas velocidades)
+        "cruiseM": 0.81,        - Velocidad de crucero típica³, en mach (la aeronave volará a la menor de estas velocidades); si no está disponible, pon null
+        "max":     507,         - Velocidad máxima operativa⁴ (Vmo, en nudos)
+        "maxM":    0.83         - Mach máximo operativo⁴ (Mmo)
     },
     "capability": {
-        "ils": true,            - T/F: whether aircraft has ILS equipment
-        "fix": true             - T/F: whether aircraft has VOR or GPS equipment
+        "ils": true,            - V/F: si la aeronave tiene equipo ILS
+        "fix": true             - V/F: si la aeronave tiene equipo VOR o GPS
     }
 }
 ```
 
-## Notes
+## Notas
 
-Recommended sources:
+Fuentes recomendadas:
 
 1. [https://www.icao.int/publications/DOC8643/Pages/Search.aspx](https://www.icao.int/publications/DOC8643/Pages/Search.aspx)
 1. [https://www.faa.gov/documentLibrary/media/Order/2017-03-07_FAA_Order_JO_7360.1B_Aircraft_Type_Designators.pdf](https://www.faa.gov/documentLibrary/media/Order/2017-03-07_FAA_Order_JO_7360.1B_Aircraft_Type_Designators.pdf)
 1. [https://contentzone.eurocontrol.int/aircraftperformance/default.aspx](https://contentzone.eurocontrol.int/aircraftperformance/default.aspx)
-1. [https://www.easa.europa.eu/document-library/type-certificates](https://www.easa.europa.eu/document-library/type-certificates) or [http://www1.airweb.faa.gov/Regulatory_and_Guidance_Library/rgMakeModel.nsf/MainFrame?OpenFrameSet](http://www1.airweb.faa.gov/Regulatory_and_Guidance_Library/rgMakeModel.nsf/MainFrame?OpenFrameSet)
-(Try to find the correct .pdf file and search for "VMO" or "MMO")
+1. [https://www.easa.europa.eu/document-library/type-certificates](https://www.easa.europa.eu/document-library/type-certificates) o [http://www1.airweb.faa.gov/Regulatory_and_Guidance_Library/rgMakeModel.nsf/MainFrame?OpenFrameSet](http://www1.airweb.faa.gov/Regulatory_and_Guidance_Library/rgMakeModel.nsf/MainFrame?OpenFrameSet)
+(Intenta encontrar el PDF correcto y busca «VMO» o «MMO»)
 1. [EUROCONTROL RECAT-EU](https://www.eurocontrol.int/publication/european-wake-turbulence-categorisation-and-separation-minima-approach-and-departure):
-A super heavy, B upper heavy, C lower heavy, D upper medium (wingspan 32 m or more), E lower medium, F light
-1. FAA JO 7110.65 5-5-4: Super (A388, A225), Heavy, B757, Large, Small (maximum takeoff weight of 41,000 lb or less)
+A super pesada, B pesada superior, C pesada inferior, D media superior (envergadura de 32 m o más), E media inferior, F ligera
+1. FAA JO 7110.65 5-5-4: Super (A388, A225), Heavy, B757, Large, Small (masa máxima de despegue de 41 000 lb o menos)
 
-`recatEu` and `wakeFaa` are used by the realism layer for wake turbulence separation
-(see [realism.md](realismo.md)). When missing, they are derived from `weightClass`.
+`recatEu` y `wakeFaa` los usa la capa de realismo para la separación por estela turbulenta
+(véase [realismo](realismo.md)). Si faltan, se derivan de `weightClass`.

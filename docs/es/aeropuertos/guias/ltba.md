@@ -1,35 +1,35 @@
-### About Istanbul Atatürk Airport (IST | LTBA)
-*Istanbul Atatürk Airport* is the main airport of Turkey. It serves as a hub for *AtlasGlobal*, *Onur Air* and, most importantly, *Turkish Airlines*, which has the biggest share at the airport and serves numerous destinations worldwide. The airport is also used for cargo operations by cargo airlines such as *Turkish Airlines Cargo*, *MNG Airlines*, *MyCargo Airlines* and *Qatar Airways Cargo*.
-The airport was originally named *Yeşilköy Airport*. In the 1980s, it was renamed *Istanbul Atatürk International Airport* in honour of *Mustafa Kemal Atatürk*, the founder and first president of the Republic of Turkey. It served more than 60 million passengers in 2015, making it the 11th-busiest airport in the world in terms of total passenger traffic and the 10th-busiest in the world in terms of international passenger traffic. As of 2017, it is Europe's 5th-busiest airport after *London Heathrow*, *Paris Charles de Gaulle*, *Frankfurt Airport* and *Amsterdam Schiphol Airport*, having fallen from third place after a decline in passengers due to security fears.
+### Sobre el aeropuerto de Estambul-Atatürk (IST | LTBA)
+El *aeropuerto de Estambul-Atatürk* es el principal aeropuerto de Turquía. Es base de *AtlasGlobal*, *Onur Air* y, sobre todo, de *Turkish Airlines*, que tiene la mayor cuota del aeropuerto y opera numerosos destinos en todo el mundo. El aeropuerto también se usa para operaciones de carga por aerolíneas como *Turkish Airlines Cargo*, *MNG Airlines*, *MyCargo Airlines* y *Qatar Airways Cargo*.
+El aeropuerto se llamaba originalmente *aeropuerto de Yeşilköy*. En la década de 1980 pasó a llamarse *Aeropuerto Internacional de Estambul-Atatürk* en honor de *Mustafa Kemal Atatürk*, fundador y primer presidente de la República de Turquía. En 2015 atendió a más de 60 millones de pasajeros, lo que lo convirtió en el 11.º aeropuerto más concurrido del mundo por tráfico total de pasajeros y el 10.º por tráfico internacional. En 2017 es el 5.º aeropuerto más concurrido de Europa tras *Londres-Heathrow*, *París-Charles de Gaulle*, *Fráncfort* y *Ámsterdam-Schiphol*, después de haber caído desde el tercer puesto por el descenso de pasajeros debido a temores de seguridad.
 
-#### Statistics
-* **Total passengers**: *63,727,448* (2017)
-* **International passengers**: *44,277,101* (2017)
-* **Aircraft movements**: *460,777* (2017)
-* **Cargo**: *790,744 tonnes* (2017)
-
-
-### Airspace
-The airspace of the Yeşilköy Approach/Radar Sector encompasses a large area around Istanbul up to FL240. It extends up to 80nm from the airport.  
-The Yeşilköy Approach/Radar Sector also controls arrivals and departures of Istanbul's secondary airport *Sabiha Gökçen International Airport (SAW | LTFJ)*.
+#### Estadísticas
+* **Pasajeros totales**: *63.727.448* (2017)
+* **Pasajeros internacionales**: *44.277.101* (2017)
+* **Movimientos de aeronaves**: *460.777* (2017)
+* **Carga**: *790.744 toneladas* (2017)
 
 
-### Runways
-The airport has 3 runways. The southeastern runway (05/23) is 2580m (8465ft) long. The other two runways (17R/35L; 17L/35R) are parallel but too close for independent simultaneous approaches. *Atatürk Airport* applies a *"Preferential Runway System"* (PRS) indicating the runway or runways that are considered by ATC to be the most suitable for take-off or landing, taking aircraft performance, surface wind speed and other components into consideration. During *PRS* operations the following runway configuration is usually used:
-
-* Runway 05 for landing
-* Runway 35L for take-off
-
-**This is also the configuration in use in openScope**
+### Espacio aéreo
+El espacio aéreo del sector de Aproximación/Radar de Yeşilköy abarca una amplia zona alrededor de Estambul hasta FL240. Se extiende hasta 80 nm del aeropuerto.  
+El sector de Aproximación/Radar de Yeşilköy también controla las llegadas y salidas del aeropuerto secundario de Estambul, *Aeropuerto Internacional Sabiha Gökçen (SAW | LTFJ)*.
 
 
-### Instrument Procedures
-*Istanbul Atatürk Airport* has a large quantity of SIDs and STARs, RNAV and non-RNAV. However, only the RNAV procedures are normally used.
-The procedure's suffix indicates the runway, the procedure is for.
+### Pistas
+El aeropuerto tiene 3 pistas. La pista del sureste (05/23) mide 2580 m (8465 ft). Las otras dos pistas (17R/35L; 17L/35R) son paralelas, pero están demasiado cerca para aproximaciones simultáneas independientes. El *aeropuerto de Atatürk* aplica un *"Sistema de Pistas Preferentes"* (PRS), que indica la pista o pistas que ATC considera más adecuadas para el despegue o el aterrizaje, teniendo en cuenta las prestaciones de la aeronave, la velocidad del viento en superficie y otros factores. Durante las operaciones PRS se suele usar la siguiente configuración de pistas:
 
-SIDs:
+* Pista 05 para aterrizar
+* Pista 35L para despegar
 
-| Runway |  Suffix  |   
+**Esta es también la configuración en uso en openScope**
+
+
+### Procedimientos de instrumentos
+El *aeropuerto de Estambul-Atatürk* tiene una gran cantidad de SID y STAR, RNAV y no RNAV. Sin embargo, normalmente solo se usan los procedimientos RNAV.
+El sufijo del procedimiento indica la pista a la que corresponde.
+
+SID:
+
+| Pista  |  Sufijo  |   
 |:------:|:--------:|   
 |   05   | P        |   
 |   23   | V        |   
@@ -38,9 +38,9 @@ SIDs:
 |   35L  | Q, X, Y  |   
 |   35R  | E, N, Z  |   
 
-STARs:
+STAR:
 
-|  Runway  |  Suffix  |   
+|  Pista   |  Sufijo  |   
 |:--------:|:--------:|   
 |   05     | A        |   
 |   17L/R  | B        |   
@@ -48,76 +48,76 @@ STARs:
 |   35L/R  | D        |    
 
 
-### Sectors Available in OpenScope
-The sim features a combination of these sectors:
+### Sectores disponibles en openScope
+El simulador incluye una combinación de estos sectores:
 
-|     *Yeşilköy Approach/Radar* Sector    | Frequencies       |             |             |
+|   Sector de *Aproximación/Radar de Yeşilköy*   | Frecuencias       |             |             |
 |:---------------------------------------:|:-----------------:|:-----------:|:-----------:|
-| North                                   |    121.100 MHz    | 126.425 MHz | -           |
-| East                                    |    120.700 MHz    | 122.675 MHz | -           |
-| South                                   |    120.500 MHz    | -           | -           |
-| West                                    |    119.475 MHz    | 121.250 MHz | 127.100 MHz |
+| Norte                                   |    121.100 MHz    | 126.425 MHz | -           |
+| Este                                    |    120.700 MHz    | 122.675 MHz | -           |
+| Sur                                     |    120.500 MHz    | -           | -           |
+| Oeste                                   |    119.475 MHz    | 121.250 MHz | 127.100 MHz |
 | (Gökçen)                                |    127.825 MHz    | -           | -           |  
 
 
 
-### Other aerodromes of interest
+### Otros aeródromos de interés
 
-##### Istanbul New Airport, LTFM
-*Istanbul New Airport*  is an international airport under construction in the *Arnavutköy* district on the European side of Istanbul, with the aim of replacing the current *Istanbul Atatürk Airport*, which has reached its capacity limits.  
-The construction of the airport began in May 2015 and its inauguration is scheduled for the 29th of October 2018, although delays are expected. Once the new airport commences operations, *Istanbul Atatürk Airport* will be closed down for scheduled passenger flights. The construction of the airport is set to take place in several stages, expanding the airport and its facilities over time. For the first stage, *Istanbul New Airport* will have a main terminal with a total passenger capacity of 90 million and 2 independent runways.  
-Once fully completed however, the airport will have a total of 6 runways and a capacity of 150 million passengers annually, expandable to 200 million.
+##### Nuevo aeropuerto de Estambul, LTFM
+El *Nuevo aeropuerto de Estambul* es un aeropuerto internacional en construcción en el distrito de *Arnavutköy*, en la parte europea de Estambul, con el objetivo de sustituir al actual *aeropuerto de Estambul-Atatürk*, que ha alcanzado su límite de capacidad.  
+La construcción del aeropuerto comenzó en mayo de 2015 y su inauguración está prevista para el 29 de octubre de 2018, aunque se esperan retrasos. Cuando el nuevo aeropuerto entre en servicio, el *aeropuerto de Estambul-Atatürk* cerrará a los vuelos regulares de pasajeros. La construcción se realizará en varias fases, ampliando el aeropuerto y sus instalaciones con el tiempo. En la primera fase, el *Nuevo aeropuerto de Estambul* tendrá una terminal principal con una capacidad total de 90 millones de pasajeros y 2 pistas independientes.  
+Una vez completado, el aeropuerto tendrá un total de 6 pistas y una capacidad de 150 millones de pasajeros al año, ampliable a 200 millones.
 
-Planned runways:  
-Runway 17L/35R, 3,750m (12,303ft)  
-Runway 17R/35L, 3,750m (12,303ft)  
-Runway 18L/36R, 3,750m (12,303ft)  
-Runway 18C/36C, 4,100m (13,451ft)  
-Runway 18R/36L, 3,750m (12,303ft)  
-Runway 09/27 , 3,750m (12,303ft)  
-34 km (21.2 mi) north of LTBA  
+Pistas previstas:  
+Pista 17L/35R, 3750 m (12.303 ft)  
+Pista 17R/35L, 3750 m (12.303 ft)  
+Pista 18L/36R, 3750 m (12.303 ft)  
+Pista 18C/36C, 4100 m (13.451 ft)  
+Pista 18R/36L, 3750 m (12.303 ft)  
+Pista 09/27 , 3750 m (12.303 ft)  
+34 km (21,2 mi) al norte de LTBA  
 
-##### Sabiha Gökçen International Airport, LTFJ
-*Sabiha Gökçen International Airport* is the secondary international airport of Istanbul.  
-It serves as the hub for *Pegasus Airlines* but is also used by *Turkish Airlines* and other airlines since the airport isn't as busy as *Istanbul Atatürk Airport*.  
-The departures and arrivals of LTFJ are also handled by *Yeşilköy Approach/Radar*
+##### Aeropuerto Internacional Sabiha Gökçen, LTFJ
+El *Aeropuerto Internacional Sabiha Gökçen* es el aeropuerto internacional secundario de Estambul.  
+Es la base de *Pegasus Airlines*, pero también lo usan *Turkish Airlines* y otras aerolíneas, ya que no está tan saturado como el *aeropuerto de Estambul-Atatürk*.  
+Las salidas y llegadas de LTFJ también las gestiona *Aproximación/Radar de Yeşilköy*.
 
-Runway 06/24, concrete, 3,000m (9,843ft)  
-43 km (26.7 mi) east of LTBA  
+Pista 06/24, hormigón, 3000 m (9843 ft)  
+43 km (26,7 mi) al este de LTBA  
 
-##### Istanbul Hezarfen Airfield, LTBW
-*Istanbul Hezarfen Airfield* is a privately owned airport located in *Çatalca* district of Istanbul.  
-It is mainly used for general aviation.
+##### Aeródromo de Estambul-Hezarfen, LTBW
+El *aeródromo de Estambul-Hezarfen* es un aeropuerto de propiedad privada situado en el distrito de *Çatalca*, en Estambul.  
+Se usa principalmente para aviación general.
 
-Runway 05/23, asphalt, 681m (2,230ft)  
-26 km (16.3 mi) northwest of LTBA  
+Pista 05/23, asfalto, 681 m (2230 ft)  
+26 km (16,3 mi) al noroeste de LTBA  
 
-##### Istanbul Samandıra Army Air Base, LTBX
-*Istanbul Samandıra Army Air Base* is a military airport located in *Kartal* district of Istanbul.  
-The air base is used by the Turkish Army and is home to Army Regiment of the Turkish First Army.
+##### Base aérea del Ejército de Estambul-Samandıra, LTBX
+La *base aérea del Ejército de Estambul-Samandıra* es un aeropuerto militar situado en el distrito de *Kartal*, en Estambul.  
+La base la utiliza el Ejército turco y alberga el regimiento del Primer Ejército turco.
 
-Runway 04/22, concrete, 1,372m (4,500ft)  
-Runway 18/36, concrete, 764m (2,506ft)  
-34 km (21.2 mi) east of LTBA  
+Pista 04/22, hormigón, 1372 m (4500 ft)  
+Pista 18/36, hormigón, 764 m (2506 ft)  
+34 km (21,2 mi) al este de LTBA  
 
-##### Tekirdağ Çorlu Airport, LTBU
-*Tekirdağ Çorlu Airport* is a military as well as public airport in *Çorlu*. The airport is 10.5 km (6.5 mi) east of Çorlu.  
-Besides being used by the Turkish Army, there is only one passenger connection according to Wikipedia.  
-AnadoluJet serves a route between Çorlu and Ankara.  
+##### Aeropuerto de Tekirdağ-Çorlu, LTBU
+El *aeropuerto de Tekirdağ-Çorlu* es un aeropuerto militar y público en *Çorlu*. Está a 10,5 km (6,5 mi) al este de Çorlu.  
+Además de su uso por el Ejército turco, según Wikipedia solo tiene una conexión de pasajeros.  
+AnadoluJet opera una ruta entre Çorlu y Ankara.  
 
-Runway 05/23, paved, 3,000m (9,843ft)  
-77 km (48.2 mi) west of LTBA  
+Pista 05/23, pavimentada, 3000 m (9843 ft)  
+77 km (48,2 mi) al oeste de LTBA  
 
-##### Bursa Yenişehir Airport, LTBR
-*Yenişehir Airport* is an airport in the city of Yenişehir in the Bursa Province of Turkey.  
-There are a couple of domestic connections served by AnadoluJet.
+##### Aeropuerto de Bursa-Yenişehir, LTBR
+El *aeropuerto de Yenişehir* es un aeropuerto de la ciudad de Yenişehir, en la provincia de Bursa (Turquía).  
+Tiene un par de conexiones nacionales operadas por AnadoluJet.
 
-Runway 07R/25L, concrete, 2,993m (9,818ft)  
-Runway 07L/25R, concrete, 2,993m (9,818ft)  
-102 km (63.9 mi) southwest of LTBA  
+Pista 07R/25L, hormigón, 2993 m (9818 ft)  
+Pista 07L/25R, hormigón, 2993 m (9818 ft)  
+102 km (63,9 mi) al suroeste de LTBA  
 
 
-### Additional Resources
-<a href="https://trvacc.org/charts/" target="_blank">VATSIM Charts</a>
-Additional information can be found in the <a href="https://www.ead.eurocontrol.int/fwf-eadbasic/restricted/user/aip/aip_overview.faces" target="_blank">European AIS Database</a> (requires a free registration)  
-Or the <a href="http://ssd.dhmi.gov.tr/ANSLogin.aspx?mn=50" target="_blank">Turkish AIP</a> (requires a subscription)
+### Recursos adicionales
+<a href="https://trvacc.org/charts/" target="_blank">Cartas de VATSIM</a>
+Puede encontrarse información adicional en la <a href="https://www.ead.eurocontrol.int/fwf-eadbasic/restricted/user/aip/aip_overview.faces" target="_blank">Base de datos AIS europea</a> (requiere registro gratuito)  
+O en el <a href="http://ssd.dhmi.gov.tr/ANSLogin.aspx?mn=50" target="_blank">AIP de Turquía</a> (requiere suscripción)

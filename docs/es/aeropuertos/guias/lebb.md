@@ -1,47 +1,47 @@
-### About this facility
-Bilbao Approach (ENAIRE), Spain
+### Sobre esta instalación
+Aproximación de Bilbao (ENAIRE), España
 
-Bilbao Approach controls the arrivals and departures of Bilbao, the busiest airport in northern Spain. Most of its traffic is domestic, to Madrid, Barcelona, the Balearic and Canary Islands and Andalusia, together with flights to the main European hubs.
+Aproximación de Bilbao controla las llegadas y salidas de Bilbao, el aeropuerto más activo del norte de España. Gran parte de su tráfico es nacional, con destino a Madrid, Barcelona, las islas Baleares y Canarias y Andalucía, junto con vuelos a los principales centros de conexiones europeos.
 
-### Airspace
-The airspace is the TMA BILBAO, as published in ENR 2.1 and AD 2-LEBB (AIRAC 2610): Part 1, from 1000 ft above the ground to FL145, and Part 2, a triangle to the south from FL095 to FL145. **The ceiling is FL145**: arrivals appear below it, and departures leave the airspace when they climb through it. The CTR BILBAO (surface to 1000 ft above the ground) lies inside Part 1. **An aircraft that descends below the floor of Part 2 while inside it leaves the airspace**, and an arrival that does so is lost. The transition altitude is 6000 ft, and departures are initially cleared to 6000 ft.
+### Espacio aéreo
+El espacio aéreo es la TMA BILBAO, tal como se publica en ENR 2.1 y AD 2-LEBB (AIRAC 2610): la Parte 1, desde 1000 ft sobre el terreno hasta FL145, y la Parte 2, un triángulo al sur de FL095 a FL145. **El techo es FL145**: las llegadas aparecen por debajo de él y las salidas abandonan el espacio aéreo al ascender a través de él. La CTR BILBAO (de la superficie a 1000 ft sobre el terreno) está dentro de la Parte 1. **Una aeronave que descienda por debajo del límite inferior de la Parte 2 mientras está dentro de ella abandona el espacio aéreo**, y una llegada que lo haga se pierde. La altitud de transición es 6000 ft y las salidas se autorizan inicialmente a 6000 ft.
 
-The game starts with the arrivals of the first ten minutes already inside the airspace, each on a different STAR and at a different distance; new arrivals then appear on their STAR shortly before the airspace boundary, at least 180 seconds apart. Traffic is an estimate: about 8 arrivals and 8 departures an hour.
+La partida comienza con las llegadas de los primeros diez minutos ya dentro del espacio aéreo, cada una en una STAR distinta y a una distancia distinta; después, las nuevas llegadas aparecen en su STAR poco antes del límite del espacio aéreo, con al menos 180 segundos de separación entre ellas. El tráfico es una estimación: unas 8 llegadas y 8 salidas por hora.
 
-### Runway Configurations
-Bilbao has two crossing runways: 12/30 (2600 m, with the 30 threshold displaced 460 m) and 10/28 (1910 m), which is used preferentially for VFR operations. Arrivals and departures share the same runway:
+### Configuraciones de pista
+Bilbao tiene dos pistas que se cruzan: la 12/30 (2600 m, con el umbral 30 desplazado 460 m) y la 10/28 (1910 m), que se usa preferentemente para operaciones VFR. Las llegadas y las salidas comparten la misma pista:
 
-- **West configuration:** runway 30.
-- **East configuration:** runway 12.
+- **Configuración oeste:** pista 30.
+- **Configuración este:** pista 12.
 
-openScope chooses the configuration from the wind. ILS approaches are available on 12 and 30.
+openScope elige la configuración según el viento. Hay aproximaciones ILS disponibles en la 12 y la 30.
 
-### Instrument Procedures
-All SIDs and STARs are RNAV1.
+### Procedimientos de instrumentos
+Todas las SID y STAR son RNAV1.
 
-- **SIDs:** the `A` and `E` SIDs from 30, and the `B` and `H` SIDs from 12, to `AMTOS`, `CALCE`, `DOSUL`, `MAPAX`, `PPN`, `SSN` and `XIZCA`.
-- **STARs to 12** end at `ASPES`, `KUXUN`, `OLMET` or `SUNIR`, from which aircraft fly via `BB803` to the intermediate fix `BB13W`.
-- **STARs to 30** (`Q`) end at `DIRXA` or at `IFASA`, the intermediate fix.
+- **SID:** las SID `A` y `E` desde la 30, y las SID `B` y `H` desde la 12, hacia `AMTOS`, `CALCE`, `DOSUL`, `MAPAX`, `PPN`, `SSN` y `XIZCA`.
+- **Las STAR a la 12** terminan en `ASPES`, `KUXUN`, `OLMET` o `SUNIR`, desde donde las aeronaves vuelan vía `BB803` hasta el fijo intermedio `BB13W`.
+- **Las STAR a la 30** (`Q`) terminan en `DIRXA` o en `IFASA`, el fijo intermedio.
 
-### Ground Operations
-Taxi times from the terminal to the holding points are approximate: about 5 minutes to either runway.
+### Operaciones en tierra
+Los tiempos de rodaje desde la terminal hasta los puntos de espera son aproximados: unos 5 minutos a cualquiera de las pistas.
 
-### Terrain
-The airport lies in a valley 5 km north of Bilbao at an elevation of 136 ft, surrounded by hills. The Gorbeia massif, about 18 nm to the south, reaches 4900 ft, and the Cantabrian Mountains rise above 6000 ft to the south-west.
+### Terreno
+El aeropuerto está en un valle, 5 km al norte de Bilbao, a una elevación de 136 ft y rodeado de colinas. El macizo del Gorbeia, a unas 18 nm al sur, alcanza 4900 ft, y la cordillera Cantábrica supera los 6000 ft al suroeste.
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### LEBB (Primary Airport)
-Bilbao Airport
+#### LEBB (aeropuerto principal)
+Aeropuerto de Bilbao
 
-Located 9 km north of Bilbao at an elevation of 136 ft.
+Situado a 9 km al norte de Bilbao, a una elevación de 136 ft.
 
-### Deviations from Reality
-- The floor of Part 1 of the TMA (1000 ft above the ground) is modelled from the surface.
-- The AIP gives no preferential runway for IFR traffic; openScope chooses the runway from the wind.
-- The RNP and ILS approaches are not modelled as procedures; their initial segments are used as STAR transitions to the intermediate fix.
-- Terrain contours are generated from the AWS Terrain Tiles (derived from SRTM and other public-domain elevation data) and are approximate. Minimum vectoring altitudes are computed from them and do not reproduce the published MVA chart.
-- Taxi times and the split of the traffic between routes and airlines are estimates.
+### Diferencias con la realidad
+- El límite inferior de la Parte 1 de la TMA (1000 ft sobre el terreno) se modela desde la superficie.
+- El AIP no indica pista preferente para el tráfico IFR; openScope elige la pista según el viento.
+- Las aproximaciones RNP e ILS no se modelan como procedimientos; sus tramos iniciales se usan como transiciones de las STAR hasta el fijo intermedio.
+- Las curvas de nivel del terreno se generan a partir de los AWS Terrain Tiles (derivados de SRTM y otros datos de elevación de dominio público) y son aproximadas. Las altitudes mínimas de vectorización (MVA) se calculan a partir de ellas y no reproducen la carta MVA publicada.
+- Los tiempos de rodaje y el reparto del tráfico entre rutas y compañías son estimaciones.
 
-### Additional Resources
+### Recursos adicionales
 ENAIRE AIP España, AD 2-LEBB (https://aip.enaire.es/AIP/#LEBB)

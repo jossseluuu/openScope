@@ -1,5 +1,5 @@
-# No airport guide for this airport
+# No hay guía para este aeropuerto
 
-Unfortunately, openScope does not have an airport guide available for the requested airport.
+Lamentablemente, este simulador no dispone de una guía del aeropuerto solicitado.
 
-If you would like to write one, please visit us on [GitHub](https://github.com/openscope/openscope).
+Si quieres escribir una, abre una pull request en [GitHub](https://github.com/jossseluuu/openScope) (consulta [CONTRIBUTING.md](https://github.com/jossseluuu/openScope/blob/main/CONTRIBUTING.md)).

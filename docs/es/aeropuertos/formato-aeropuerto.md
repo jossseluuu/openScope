@@ -1,28 +1,26 @@
-# Airport Format
+# Formato de aeropuerto
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+* [Descripción de las propiedades](#descripción-de-las-propiedades)
+  * [Propiedades base del aeropuerto](#propiedades-base-del-aeropuerto)
+  * [Espacio aéreo](#espacio-aéreo)
+  * [Fijos](#fijos)
+  * [Espacio aéreo restringido](#espacio-aéreo-restringido)
+  * [Pistas](#pistas)
+  * [Aerovías](#aerovías)
+  * [SID](#sid)
+  * [STAR](#star)
+  * [SpawnPatterns](#spawn-patterns)
+  * [Mapas](#mapas)
+* [Referencia](#referencia)
+  * [Latitud, longitud, elevación](#latitud-longitud-elevación)
+  * [Identificadores](#identificadores-icao-e-iata)
+  * [Nivel de vuelo](#nivel-de-vuelo)
 
-* [Property Descriptions](#property-descriptions)
-  * [Base Airport Properties](#base-airport-properties)
-  * [Airspace](#airspace)
-  * [Fixes](#fixes)
-  * [Restricted Airspace](#restricted-airspace)
-  * [Runways](#runways)
-  * [Airways](#airways)
-  * [SIDs](#sids)
-  * [STARs](#stars)
-  * [SpawnPatterns](#spawnPatterns)
-  * [Maps](#maps)
-* [Reference](#reference)
-  * [Latitude, Longitude, Elevation](#latitude-longitude-elevation)
-  * [Identifiers](#icao-and-iata-identifiers)
-  * [Flight Level](#flight-level)
+El archivo JSON del aeropuerto debe estar en «[assets/airports](https://github.com/openscope/openscope/tree/develop/assets/airports)»; el nombre del archivo debe ser `icao.json`, donde `icao` es el identificador ICAO de cuatro letras del aeropuerto en minúsculas, como `ksfo` o `kmsp`. Si es un aeropuerto nuevo, también hay que añadir una entrada, en orden alfabético, en [airportLoadList.json](https://github.com/openscope/openscope/blob/develop/assets/airports/airportLoadList.json). Consulta la [documentación de la lista de carga de aeropuertos](lista-de-carga.md) para ver la estructura correcta.
 
-The airport JSON file must be in "[assets/airports](https://github.com/openscope/openscope/tree/develop/assets/airports)"; the filename should be `icao.json` where `icao` is the lowercase four-letter ICAO airport identifier, such as `ksfo` or `kmsp`.  If this is a new airport, an entry must also be added to [airportLoadList.json](https://github.com/openscope/openscope/blob/develop/assets/airports/airportLoadList.json) in alphabetical order. See the [airport load list documentation](lista-de-carga.md) for information on the correct structure to use.
+## Ejemplo
 
-## Example
-
-_Note: The code block shown below is an abbreviated version of [ksea.json](https://github.com/openscope/openscope/blob/develop/assets/airports/ksea.json)._
+_Nota: el bloque de código siguiente es una versión abreviada de [ksea.json](https://github.com/openscope/openscope/blob/develop/assets/airports/ksea.json)._
 
 ```json
 {
@@ -227,14 +225,14 @@ _Note: The code block shown below is an abbreviated version of [ksea.json](https
 }
 ```
 
-## Property Descriptions
+## Descripción de las propiedades
 
-### Base Airport Properties
+### Propiedades base del aeropuerto
 
-All properties in this section are required
+Todas las propiedades de esta sección son obligatorias
 
-* **airac** ― AIRAC cycle from which data for the airport was taken. The airport must be fully compliant as of the specified cycle in order for this value to be changed.
-* **radio** ― The radio callsigns for each controller:
+* **airac** ― Ciclo AIRAC del que se tomaron los datos del aeropuerto. El aeropuerto debe cumplir plenamente con el ciclo indicado para poder cambiar este valor.
+* **radio** ― Los indicativos de radio de cada controlador:
 
 ```json
 "radio": {
@@ -244,20 +242,20 @@ All properties in this section are required
 },
 ```
 
-* **icao** ― ICAO identifier of the airport. _see [ICAO identifiers](#icao-and-iata-identifiers) for more information_
-* **iata** ― IATA identifier of the airport. _see [IATA identifiers](#icao-and-iata-identifiers) for more information_
-* **magnetic_north** ― The magnetic declination (variation) of the airport.  Declination is the angular difference between true north and magnetic north (in degrees **EAST**!) _see this [NOAA calculator](https://www.ngdc.noaa.gov/geomag-web/#declination) if you can't find this value_
-* **ctr_radius** ― The radius (in kilometers) of the controlled airspace that aircraft are simulated within. Outside of this radius aircraft are removed, so ensure it is large enough for your airspace.
-* **ctr_ceiling** ― The ceiling/top of the airspace (in feet). When an `airspace` property is present, that value will take priority over this one.
-* **initial_alt** ― The altitude (in feet) at which all departing aircraft are expected to stop their climb after takeoff unless otherwise instructed.
-* **position** ― The geographical position of the airport. (in latitude, longitude, and elevation: _see [lat, lon, elev](#latitude-longitude-elevation) for formatting_)
-* **rr_radius_nm** ― (deprecated) Use **rr.radius_nm** instead.
-* **rr_center** ― (deprecated) Use **rr.center** instead.
-* **rr.enabled** ― Whether or not range rings will be shown for this airport
-* **rr.radius_nm** ― The distance between each range ring (in nautical miles) within the airspace.
-* **rr.center** ― The position at which the range rings are centered. (in latitude, longitude: _see [lat, lon, elev](#latitude-longitude-elevation) for formatting_)
-* **has_terrain** ― Flag used to determine if the airport has a corresponding `.geoJSON` file in [assets/airports/terrain](https://github.com/openscope/openscope/tree/develop/assets/airports/terrain).
-* **wind** ― The true heading (angle) in degrees and speed in knots of the current wind at the airport:
+* **icao** ― Identificador ICAO del aeropuerto. _ver [identificadores ICAO](#identificadores-icao-e-iata) para más información_
+* **iata** ― Identificador IATA del aeropuerto. _ver [identificadores IATA](#identificadores-icao-e-iata) para más información_
+* **magnetic_north** ― La declinación magnética (variación) del aeropuerto. La declinación es la diferencia angular entre el norte verdadero y el norte magnético (en grados **ESTE**). _consulta esta [calculadora de la NOAA](https://www.ngdc.noaa.gov/geomag-web/#declination) si no encuentras este valor_
+* **ctr_radius** ― El radio (en kilómetros) del espacio aéreo controlado dentro del cual se simulan las aeronaves. Fuera de este radio las aeronaves se eliminan, así que asegúrate de que sea lo bastante grande para tu espacio aéreo.
+* **ctr_ceiling** ― El techo/límite superior del espacio aéreo (en pies). Cuando existe la propiedad `airspace`, ese valor tiene prioridad sobre este.
+* **initial_alt** ― La altitud (en pies) a la que se espera que todas las aeronaves en salida detengan su ascenso tras el despegue, salvo otra instrucción.
+* **position** ― La posición geográfica del aeropuerto (en latitud, longitud y elevación: _ver [lat, lon, elev](#latitud-longitud-elevación) para el formato_)
+* **rr_radius_nm** ― (obsoleta) Usa **rr.radius_nm** en su lugar.
+* **rr_center** ― (obsoleta) Usa **rr.center** en su lugar.
+* **rr.enabled** ― Si se muestran o no los anillos de distancia de este aeropuerto
+* **rr.radius_nm** ― La distancia entre cada anillo de distancia (en millas náuticas) dentro del espacio aéreo.
+* **rr.center** ― La posición en la que se centran los anillos de distancia (en latitud y longitud: _ver [lat, lon, elev](#latitud-longitud-elevación) para el formato_)
+* **has_terrain** ― Indicador que determina si el aeropuerto tiene un archivo `.geoJSON` correspondiente en [assets/airports/terrain](https://github.com/openscope/openscope/tree/develop/assets/airports/terrain).
+* **wind** ― El rumbo verdadero (ángulo) en grados y la velocidad en nudos del viento actual en el aeropuerto:
 
 ```json
 "wind": {
@@ -266,14 +264,14 @@ All properties in this section are required
 },
 ```
 
-* **arrivalRunway** ― The default runway to use for arrivals.
-* **departureRunway** ― The default runway to use for departures.
-* **defaultMaps** ― The names of the maps that should be rendered by default.
+* **arrivalRunway** ― La pista por defecto para las llegadas.
+* **departureRunway** ― La pista por defecto para las salidas.
+* **defaultMaps** ― Los nombres de los mapas que deben dibujarse por defecto.
 
-The following properties are optional:
+Las propiedades siguientes son opcionales:
 
-* **regulatoryProfile** ― `"EASA"`, `"FAA"` or `"ICAO"`: the air traffic control rules (separation minima, wake turbulence scheme, wind limits) applied at the airport. When missing, it is chosen from the ICAO identifier: US airports use FAA, European airports EASA (RECAT-EU), all others ICAO. See [realism.md](../motor/realismo.md).
-* **runwayConfigurations** ― Runway configurations in order of preference. The first one whose runways are all within the tailwind and crosswind limits of the regulatory profile is used, and its runways replace `arrivalRunway` and `departureRunway`. Spawn patterns can be restricted to a configuration with `runwayConfiguration`.
+* **regulatoryProfile** ― `"EASA"`, `"FAA"` o `"ICAO"`: las reglas de control de tránsito aéreo (mínimos de separación, esquema de estela turbulenta, límites de viento) que se aplican en el aeropuerto. Si falta, se elige a partir del identificador ICAO: los aeropuertos de EE. UU. usan FAA, los europeos EASA (RECAT-EU) y todos los demás ICAO. Ver [realismo.md](../motor/realismo.md).
+* **runwayConfigurations** ― Configuraciones de pista por orden de preferencia. Se usa la primera cuyas pistas estén todas dentro de los límites de viento de cola y de viento cruzado del perfil regulatorio, y sus pistas sustituyen a `arrivalRunway` y `departureRunway`. Los spawn patterns pueden restringirse a una configuración con `runwayConfiguration`.
 
 ```json
 "runwayConfigurations": [
@@ -282,7 +280,7 @@ The following properties are optional:
 ],
 ```
 
-* **taxiTimes** ― Unimpeded taxi time from the apron to each departure runway, in seconds. The actual time varies between 85% and 125% of it. Runways not listed use 300 seconds.
+* **taxiTimes** ― Tiempo de rodaje sin obstáculos desde la plataforma hasta cada pista de salida, en segundos. El tiempo real varía entre el 85 % y el 125 % de este valor. Las pistas que no aparecen usan 300 segundos.
 
 ```json
 "taxiTimes": {
@@ -291,7 +289,7 @@ The following properties are optional:
 },
 ```
 
-* **arrivalSpawn** ― How arrivals enter the game. With `"preSpawn": false` the airport does not fill every arrival route when it loads: instead it starts with the arrivals of about ten minutes of traffic inside the airspace, one per route at increasing distances, and new arrivals appear on their route 10 nm before the airspace boundary. With `minimumIntervalSeconds`, consecutive arrivals of all patterns are spawned at least that far apart; an arrival that comes too early waits for its turn (and is dropped after 10 minutes of waiting). Only `random` spawn patterns are spaced. Defaults: `"preSpawn": true`, `"minimumIntervalSeconds": 0`.
+* **arrivalSpawn** ― Cómo entran las llegadas en el juego. Con `"preSpawn": false`, el aeropuerto no llena todas las rutas de llegada al cargarse: empieza con las llegadas de unos diez minutos de tráfico dentro del espacio aéreo, una por ruta a distancias crecientes, y las nuevas llegadas aparecen en su ruta 10 NM antes del límite del espacio aéreo. Con `minimumIntervalSeconds`, las llegadas consecutivas de todos los patrones aparecen separadas al menos ese tiempo; una llegada que se adelanta espera su turno (y se descarta tras 10 minutos de espera). Solo se espacian los spawn patterns `random`. Valores por defecto: `"preSpawn": true`, `"minimumIntervalSeconds": 0`.
 
 ```json
 "arrivalSpawn": {
@@ -300,10 +298,10 @@ The following properties are optional:
 },
 ```
 
-### Airspace
+### Espacio aéreo
 
-_All properties in this section are required for each airspace section_
-_At least one airspace definition is required for an airport_
+_Todas las propiedades de esta sección son obligatorias para cada sección de espacio aéreo_
+_Un aeropuerto necesita al menos una definición de espacio aéreo_
 
 ```json
 "airspace": [
@@ -322,13 +320,13 @@ _At least one airspace definition is required for an airport_
 ],
 ```
 
-Position definition of the airport airspace.  Multiple airspace areas may be defined and will all be included in the airspace. This allows for advanced airspace stratification.
+Definición de posición del espacio aéreo del aeropuerto. Se pueden definir varias áreas de espacio aéreo, y todas se incluirán en el espacio aéreo. Esto permite una estratificación avanzada del espacio aéreo.
 
-* **floor** ― The lowest altitude (in [flight levels](#flight-level)) included in the airspace.
-* **ceiling** ― The highest altitude (in [flight levels](#flight-level)) included in the airspace.
-* **airspace_class** ― The FAA class of the airspace. For non-US airports, please review [this FAA airspace classification document](https://www.faasafety.gov/gslac/ALC/course_content.aspx?cID=42&sID=505&preview=true) and find the closest match based on the way the local airspace is treated.
-* **poly** ― The coordinates of the corners of the airspace polygon in latitude, longitude: _see [lat, lon, elev](#latitude-longitude-elevation) for formatting_
-* **labelPositions (optional)** ― For each airspace an optional `labelPositions` array may be supplied. It specifies one or more positions at which text labels are to be placed, which is useful for oddly shaped airspaces where the standard placement doesn't look right. Here is an example of defining two positions:
+* **floor** ― La altitud más baja (en [niveles de vuelo](#nivel-de-vuelo)) incluida en el espacio aéreo.
+* **ceiling** ― La altitud más alta (en [niveles de vuelo](#nivel-de-vuelo)) incluida en el espacio aéreo.
+* **airspace_class** ― La clase de espacio aéreo de la FAA. Para aeropuertos fuera de EE. UU., revisa [este documento de clasificación del espacio aéreo de la FAA](https://www.faasafety.gov/gslac/ALC/course_content.aspx?cID=42&sID=505&preview=true) y busca la coincidencia más cercana según cómo se trate el espacio aéreo local.
+* **poly** ― Las coordenadas de los vértices del polígono del espacio aéreo en latitud y longitud: _ver [lat, lon, elev](#latitud-longitud-elevación) para el formato_
+* **labelPositions (opcional)** ― Para cada espacio aéreo se puede indicar un array opcional `labelPositions`. Especifica una o más posiciones donde colocar las etiquetas de texto, lo que resulta útil en espacios aéreos de forma irregular en los que la colocación estándar no queda bien. Este es un ejemplo con dos posiciones:
 
 ```json
 "labelPositions": [
@@ -337,9 +335,9 @@ Position definition of the airport airspace.  Multiple airspace areas may be def
 ],
 ```
 
-### Fixes
+### Fijos
 
-All fixes listed within the Standard Routes need to be defined within this section
+Todos los fijos citados en las rutas estándar deben definirse en esta sección
 
 ```json
 "fixes": {
@@ -364,13 +362,13 @@ All fixes listed within the Standard Routes need to be defined within this secti
 },
 ```
 
-Each navaid located within or around the airport airspace in latitude, longitude: _see [lat, lon, elev](#latitude-longitude-elevation) for formatting_.  Real life fixes are defined thusly:
+Cada radioayuda situada dentro o alrededor del espacio aéreo del aeropuerto, en latitud y longitud: _ver [lat, lon, elev](#latitud-longitud-elevación) para el formato_. Los fijos reales se definen así:
 
 ```json
 "AAYRR": ["N46d38.81m0", "W123d43.34m0"]
 ```
 
-Each fix can have an optional third parameter which defines how the name is pronounced by the speech engine. This parameter can either be a real place name (appearing on the charts) or a logical pronunciation of an arbitrary letter combination. Capitalization of this parameter _does not affect_ the way the fix is pronounced in-sim.
+Cada fijo puede llevar un tercer parámetro opcional que define cómo pronuncia el nombre el motor de voz. Este parámetro puede ser un nombre de lugar real (que aparezca en las cartas) o una pronunciación lógica de una combinación arbitraria de letras. Las mayúsculas y minúsculas de este parámetro _no afectan_ a cómo se pronuncia el fijo en el simulador.
 
 ```json
 "EUG"  : ["N44d07.25m0", "W123d13.37m0", "Eugene"],
@@ -378,66 +376,66 @@ Each fix can have an optional third parameter which defines how the name is pron
 "PAE"  : ["N47d55.19m0", "W122d16.67m0", "Paine"],
 ```
 
-You will notice in the list above there is a fix definition preprended with an `_`.  This is called an _invisible_ fix.  A few examples of uses for these fixes include:
+Verás que en la lista anterior hay una definición de fijo precedida de `_`. Se llama fijo _invisible_. Algunos ejemplos de uso de estos fijos son:
 
-1. To simulate DME arcs (can be seen in SAEZ)
-2. To simulate initial climbs (e.g. Climb runway heading until LON 2DME)
-3. To simulate radial intercepts (e.g. Intercept radial 180 to OLM)
+1. Simular arcos DME (se puede ver en SAEZ)
+2. Simular ascensos iniciales (por ejemplo, ascender con rumbo de pista hasta LON 2DME)
+3. Simular interceptaciones de radial (por ejemplo, interceptar el radial 180 hacia OLM)
 
-They're used when we need aircraft to fly over a location that doesn't have an actual fix or waypoint. A fix should be created and should be named using the following conventions:
+Se usan cuando necesitamos que las aeronaves sobrevuelen un lugar que no tiene un fijo o punto de recorrido real. Hay que crear un fijo y nombrarlo siguiendo estas convenciones:
 
-* Any fixes located at runway thresholds should be named after the runway at which they are located.
+* Los fijos situados en los umbrales de pista se nombran con la pista en la que están.
 
 ```json
 "_RWY33L": [42.354662, -70.991598]
 ```
 
-* Any fixes desired a given distance out from a given runway will be described via the distance from the threshold. This would be the runway whose approach path crosses the fix at the specified distance from the threshold (denoted in the fix name as a two digit distance in nautical miles, then "DME"). So a fix named `_RWY1805DME` would be 5.0nm north of the landing threshold of Runway 18. All of these should be marked as invisible fixes (via the underscore prefix).
+* Los fijos que se quieran a una distancia dada de una pista se describen mediante la distancia al umbral. Será la pista cuya trayectoria de aproximación cruza el fijo a la distancia indicada del umbral (se indica en el nombre del fijo con una distancia de dos dígitos en millas náuticas, seguida de «DME»). Así, un fijo llamado `_RWY1805DME` estaría 5,0 NM al norte del umbral de aterrizaje de la pista 18. Todos deben marcarse como fijos invisibles (con el prefijo de guion bajo).
 
 ```json
 "_RWY33L01DME": [42.342838, -70.975751]
 ```
 
-* Any fixes that represent the intersection of a runway's inbound course and another course to a fix will be descried using the format below. Note that the runway whose _approach course_ intersects is the one to be used, not the runway whose _departure course_ intersects.
+* Los fijos que representan la intersección del rumbo de entrada de una pista con otro rumbo hacia un fijo se describen con el formato siguiente. Ten en cuenta que se usa la pista cuyo _rumbo de aproximación_ se intersecta, no la pista cuyo _rumbo de salida_ se intersecta.
 
 ```json
 "_RWY12BSTER081": [25.810667, -80.322667]
 ```
 
-* Fixes may be defined based on the intersection of a runway's inbound course and an outbound radial of any fix. For a point aligned with Runway 33's approach path and the XYZ VOR's outbound radial 180, we get `_RWY33XYZ180`. Note that if the intersection were to be on the departure side of a given runway, the opposite runway should be used to keep with the convention of using the approach course.
+* Los fijos pueden definirse a partir de la intersección del rumbo de entrada de una pista con un radial de salida de cualquier fijo. Para un punto alineado con la trayectoria de aproximación de la pista 33 y el radial de salida 180 del VOR XYZ, obtenemos `_RWY33XYZ180`. Ten en cuenta que, si la intersección estuviera en el lado de salida de una pista, debe usarse la pista opuesta para respetar la convención de usar el rumbo de aproximación.
 
 ```json
 "_RWY1LPIE116": [27.848198, -82.546200]
 ```
 
-* Any fixes desired a given distance away from another fix will be described in fix-radial-distance form. This would be the fix name, three digit bearing, and three digit distance in nautical miles. All of these should be marked as invisible fixes (via the underscore prefix).
+* Los fijos que se quieran a una distancia dada de otro fijo se describen con la forma fijo-radial-distancia. Esto es el nombre del fijo, el rumbo de tres dígitos y la distancia de tres dígitos en millas náuticas. Todos deben marcarse como fijos invisibles (con el prefijo de guion bajo).
 
 ```json
 "_AUTUM220015": [42.324333, -71.736833]
 ```
 
-* Any fixes that represent the intersection of radials off of two fixes will be described by including each fix's _outbound_ radial.
+* Los fijos que representan la intersección de radiales de dos fijos se describen incluyendo el radial de _salida_ de cada fijo.
 
 ```json
 "_FIXXA030FIXXB180"
 ```
 
-* Fixes may be defined based on the intersection between outbound radials from two defined fixes. For a point northeast of `FIXXA`, and northwest of `FIXXB`, we could create `_FIXXA050FIXXB320`, where the three digit numbers after the fix names are the direction from that fix to the described location.
+* Los fijos pueden definirse a partir de la intersección entre radiales de salida de dos fijos definidos. Para un punto al nordeste de `FIXXA` y al noroeste de `FIXXB`, podríamos crear `_FIXXA050FIXXB320`, donde los números de tres dígitos tras los nombres de los fijos son la dirección desde ese fijo hasta el lugar descrito.
 
 ```json
 "_SIPLY233STINS324": [37.47860, -122.60090]
 ```
 
-* Fixes may be defined based on the intersection of a fix's outbound radial and the DME arc of the specified distance from a separate fix. This is formatted like `_FIXXA050FIXXB05DME`, where the first fix has a three digit outbound radial, and the second fix has a two-digit distance in nm, followed by DME. Similarly, this can be done with runways using the same patterns as before, yielding `_RWY22LFIXXB05DME`; just use the name of the runway whose _approach course_ intersects the DME arc, and _not the departure path_.
+* Los fijos pueden definirse a partir de la intersección del radial de salida de un fijo con el arco DME de la distancia indicada desde otro fijo distinto. Se escribe como `_FIXXA050FIXXB05DME`, donde el primer fijo lleva un radial de salida de tres dígitos y el segundo una distancia de dos dígitos en NM, seguida de DME. De forma parecida, se puede hacer con pistas siguiendo los mismos patrones que antes, lo que da `_RWY22LFIXXB05DME`; usa el nombre de la pista cuyo _rumbo de aproximación_ se intersecta con el arco DME, y _no la trayectoria de salida_.
 
 ```json
 "_SEA104TCM40DME": [47.074500, -121.516167],
 "_RWY16LPAE10DME": [47.754500, -122.308000]
 ```
 
-### Restricted Airspace
+### Espacio aéreo restringido
 
-Areas of restricted airspace may be added to the `restricted` property of the airport file. This is an array containing restricted areas such as the example below:
+Se pueden añadir áreas de espacio aéreo restringido a la propiedad `restricted` del archivo del aeropuerto. Es un array que contiene áreas restringidas como el ejemplo siguiente:
 
 ```json
 "restricted": [
@@ -455,10 +453,10 @@ Areas of restricted airspace may be added to the `restricted` property of the ai
 ],
 ```
 
-* **name (optional)** ― The name of the restricted airspace.
-* **height** ― The _top_ of the restricted airspace. Currently all restricted airspaces are assumed to begin at sea level.
-* **poly** ― The coordinates of the corners of the restricted airspace polygon in latitude, longitude: _see [lat, lon, elev](#latitude-longitude-elevation) for formatting_
-* **labelPositions (optional)** ― For each restricted airspace an optional `labelPositions` array may be supplied. It specifies one or more positions at which text labels are to be placed, which is useful for oddly shaped airspaces where the standard placement doesn't look right. Here is an example of defining two positions:
+* **name (opcional)** ― El nombre del espacio aéreo restringido.
+* **height** ― El _límite superior_ del espacio aéreo restringido. Actualmente se supone que todos los espacios aéreos restringidos empiezan al nivel del mar.
+* **poly** ― Las coordenadas de los vértices del polígono del espacio aéreo restringido en latitud y longitud: _ver [lat, lon, elev](#latitud-longitud-elevación) para el formato_
+* **labelPositions (opcional)** ― Para cada espacio aéreo restringido se puede indicar un array opcional `labelPositions`. Especifica una o más posiciones donde colocar las etiquetas de texto, lo que resulta útil en espacios aéreos de forma irregular en los que la colocación estándar no queda bien. Este es un ejemplo con dos posiciones:
 
 ```json
 "labelPositions": [
@@ -467,7 +465,7 @@ Areas of restricted airspace may be added to the `restricted` property of the ai
 ],
 ```
 
-### Runways
+### Pistas
 
 ```json
 "runways": [
@@ -485,16 +483,16 @@ Areas of restricted airspace may be added to the `restricted` property of the ai
 ],
 ```
 
-* **name** - Name of each runway in the pair.  Names should reflect a 180 degree difference. so if one end if `"Runway 9"` (or `"Runway 09"`, depending on the country) the other runway should be `"Runway 27"`.
-* **end** - Latitude, Longitude, and Elevation of the runway threshold (the spot where the numbers would be painted). _see [lat, lon, elev](#latitude-longitude-elevation) for formatting_
-* **ils** - Boolean property used to indicate if a runway has an ILS approach
-* **ils_distance** - Distance the ILS extends away from the runway
-* **glideslope** - Descent angle of the ILS glideslope
-* **loc_maxDist** - Maximum distance from the runway threshold where the localizer is still usable by aircraft, in nm
-* **ils_gs_maxHeight** - Maximum height where the glideslope is still usable by aircraft, in ft MSL
-* **sepFromAdjacent** - A way to manually specify the separation required between this runway and an adjacent runway, in nm
+* **name** - Nombre de cada pista del par. Los nombres deben reflejar una diferencia de 180 grados; así, si una cabecera es la `"Runway 9"` (o la `"Runway 09"`, según el país), la otra debe ser la `"Runway 27"`.
+* **end** - Latitud, longitud y elevación del umbral de la pista (el punto donde irían pintados los números). _ver [lat, lon, elev](#latitud-longitud-elevación) para el formato_
+* **ils** - Propiedad booleana que indica si una pista tiene aproximación ILS
+* **ils_distance** - Distancia a la que se extiende el ILS desde la pista
+* **glideslope** - Ángulo de descenso de la trayectoria de planeo del ILS
+* **loc_maxDist** - Distancia máxima desde el umbral de la pista a la que las aeronaves aún pueden usar el localizador, en NM
+* **ils_gs_maxHeight** - Altura máxima a la que las aeronaves aún pueden usar la trayectoria de planeo, en ft MSL
+* **sepFromAdjacent** - Una forma de especificar manualmente la separación necesaria entre esta pista y una pista adyacente, en NM
 
-Runways are defined in pairs because a runway can be used from either direction.  This makes defining runways a little tricky, so special attention should be paid to how the data is set up.  For each property, the first value will be considered part of the first runway and the second property for the second runway.  If you were to take the above example and extract each runway's properties, you would end up with the following two objects:
+Las pistas se definen por pares porque una pista puede usarse en cualquiera de los dos sentidos. Esto hace que definirlas sea algo delicado, así que conviene prestar especial atención a cómo se organizan los datos. En cada propiedad, el primer valor se considera parte de la primera pista y el segundo, de la segunda. Si tomaras el ejemplo anterior y extrajeras las propiedades de cada pista, obtendrías los dos objetos siguientes:
 
 ```json
 // Runway 16L
@@ -516,7 +514,7 @@ Runways are defined in pairs because a runway can be used from either direction.
 }
 ```
 
-### Airways
+### Aerovías
 
 ```json
 "airways": {
@@ -529,50 +527,50 @@ Runways are defined in pairs because a runway can be used from either direction.
 },
 ```
 
-Each fix along each airway in successive order (direction does not matter). And of course, all fixes entered here must be defined in the `fixes` section.
+Cada fijo de cada aerovía, en orden sucesivo (el sentido no importa). Y, por supuesto, todos los fijos introducidos aquí deben estar definidos en la sección `fixes`.
 
-## Instrument Procedures
+## Procedimientos instrumentales
 
-Supported Instrument Procedures currently include only SIDs and STARs, and each contain three components:
+Los procedimientos instrumentales admitidos actualmente son solo SID y STAR, y cada uno consta de tres componentes:
 
-1. Entry - the starting point of the procedure (can include many different entry points)
-2. Body - shared segment that all aircraft on the route will follow
-3. Exit - the ending point of the procedure (can include many different exit points)
+1. Entrada: el punto de inicio del procedimiento (puede incluir muchos puntos de entrada distintos)
+2. Cuerpo: tramo compartido que seguirán todas las aeronaves de la ruta
+3. Salida: el punto final del procedimiento (puede incluir muchos puntos de salida distintos)
 
-This structure is used to work with both SIDs and STARs within the app.  Though it's not important to know for an airport file, it is a good thing to keep in mind.
+Esta estructura se usa para trabajar tanto con SID como con STAR dentro de la aplicación. Aunque no es importante conocerla para un archivo de aeropuerto, conviene tenerla presente.
 
-### Fix Instruction Symbols
+### Símbolos de instrucción de los fijos
 
-Fixes within a segment might include an instruction and/or restrictions.  Fixes can be defined in several different ways:
+Los fijos de un tramo pueden incluir una instrucción y/o restricciones. Los fijos pueden definirse de varias formas:
 
 ```json
-// fix name only
+// solo el nombre del fijo
 "16L": ["IMB", "SUNED", "YKM"]
 
-// fix name with fly-over instruction
+// nombre del fijo con instrucción de sobrevuelo
 "16L": ["IMB", "^SUNED", "YKM"]
 
-// fix name with holding instruction
+// nombre del fijo con instrucción de espera
 "16L": ["IMB", "@SUNED", "YKM"]
 
-// fix name with altitude restriction
+// nombre del fijo con restricción de altitud
 "16L": ["IMB", ["SUNED", "A70"], "YKM"]
 
-// fix name with speed restriction
+// nombre del fijo con restricción de velocidad
 "16L": ["IMB", ["SUNED", "S200"], "YKM"]
 
-// fix name with at/below and at/above altitude and speed restrictions
+// nombre del fijo con restricciones de altitud y velocidad «a o por debajo» y «a o por encima»
 "16L": ["IMB", ["SUNED", "A70+|S250-"], "YKM"]
 
-// fix name with ranged altitude and speed restrictions
+// nombre del fijo con restricciones de altitud y velocidad en rango
 "16L": ["IMB", ["SUNED", "A70+|A100-|S210+|S250-"], "YKM"]
 ```
 
-These definitions can be used within any `entryPoints`, `body` or `exitPoints` segment of a procedure.
+Estas definiciones pueden usarse en cualquier tramo `entryPoints`, `body` o `exitPoints` de un procedimiento.
 
-### SIDs
+### SID
 
-All properties in this section are required for each route definition
+Todas las propiedades de esta sección son obligatorias para cada definición de ruta
 
 ```json
 "sids": {
@@ -602,9 +600,9 @@ All properties in this section are required for each route definition
 },
 ```
 
-SID is an acronym for _Standard Instrument Departure_.
+SID es la sigla de _Standard Instrument Departure_ (salida instrumental normalizada).
 
-* **icao** - icao identifier of the route, should match the object key in spelling and casing
+* **icao** - identificador icao de la ruta; debe coincidir con la clave del objeto en ortografía y mayúsculas/minúsculas
 
 ```json
 "SUMMA1": {
@@ -612,19 +610,19 @@ SID is an acronym for _Standard Instrument Departure_.
 }
 ```
 
-* **name** - spoken name of the route used for read backs.
-* **altitude** - (number) initial climb clearance (optional).
-* **rwy** - (2d array of strings) considered the `Entry`. Each key corresponds to a runway that can be used to enter the route.
-* **body** - (2d array of strings) fix names for the `Body` segment. May be empty, but must be present.
-* **exitPoints** - (2d array of strings) considered the `Exit`. Each key corresponds to and exit transition for a route.
-* **draw** - (2d array of strings) array of lines (arrays) to draw in blue between the listed fixes. The name of the SID will be displayed on top of the fix with a `*` after it (e.g. `["SUMMA", "LKV*"]`). _Please note that the 'draw' array must contain at least one array, even if it is empty: `"draw": [[]]`_
+* **name** - nombre hablado de la ruta, usado en las colaciones.
+* **altitude** - (número) autorización de ascenso inicial (opcional).
+* **rwy** - (array 2D de cadenas) se considera la `Entrada`. Cada clave corresponde a una pista que puede usarse para entrar en la ruta.
+* **body** - (array 2D de cadenas) nombres de fijos del tramo `Cuerpo`. Puede estar vacío, pero debe estar presente.
+* **exitPoints** - (array 2D de cadenas) se considera la `Salida`. Cada clave corresponde a una transición de salida de una ruta.
+* **draw** - (array 2D de cadenas) array de líneas (arrays) que se dibujan en azul entre los fijos indicados. El nombre de la SID se mostrará sobre el fijo que lleva un `*` detrás (por ejemplo, `["SUMMA", "LKV*"]`). _Ten en cuenta que el array 'draw' debe contener al menos un array, aunque esté vacío: `"draw": [[]]`_
 
-**Every possible rwy/body/exitPoint combination must result at least one fix.**
-**There must be at least one exitPoint, and it cannot be empty.**
+**Toda combinación posible de rwy/body/exitPoint debe dar como resultado al menos un fijo.**
+**Debe haber al menos un exitPoint, y no puede estar vacío.**
 
-### STARs
+### STAR
 
-All properties in this section are required for each route definition
+Todas las propiedades de esta sección son obligatorias para cada definición de ruta
 
 ```json
 "stars": {
@@ -653,9 +651,9 @@ All properties in this section are required for each route definition
 },
 ```
 
-STAR is an acronym for _Standard Terminal Arrival Route_.
+STAR es la sigla de _Standard Terminal Arrival Route_ (llegada normalizada de área terminal).
 
-* **icao** - icao identifier of the route, should match the object key in spelling and casing
+* **icao** - identificador icao de la ruta; debe coincidir con la clave del objeto en ortografía y mayúsculas/minúsculas
 
 ```json
 "CHINS2": {
@@ -663,15 +661,15 @@ STAR is an acronym for _Standard Terminal Arrival Route_.
 }
 ```
 
-* **name** - spoken name of the route used for read backs.
-* **entryPoints** - (2d array of strings) considered the `Entry`. Each key corresponds to a route transition that can be used to enter the route.
-* **body** - (2d array of strings) fix names for the `Body` segment. May be empty, but must be present.
-* **rwy** - (2d array of strings) considered the `Exit`. Each key corresponds to a runway that is usable from this route
-* **draw** - (2d array of strings) array of lines (arrays) to draw in red between the listed fixes. The name of the STAR will be displayed on top of the fix with a `*` after it (e.g. `["PDT*", "BRUKK"]`)
+* **name** - nombre hablado de la ruta, usado en las colaciones.
+* **entryPoints** - (array 2D de cadenas) se considera la `Entrada`. Cada clave corresponde a una transición de la ruta que puede usarse para entrar en ella.
+* **body** - (array 2D de cadenas) nombres de fijos del tramo `Cuerpo`. Puede estar vacío, pero debe estar presente.
+* **rwy** - (array 2D de cadenas) se considera la `Salida`. Cada clave corresponde a una pista que puede usarse desde esta ruta
+* **draw** - (array 2D de cadenas) array de líneas (arrays) que se dibujan en rojo entre los fijos indicados. El nombre de la STAR se mostrará sobre el fijo que lleva un `*` detrás (por ejemplo, `["PDT*", "BRUKK"]`)
 
 ### Spawn Patterns
 
-_At least one `spawnPattern` is required to get aircraft populating into the app_
+_Se necesita al menos un `spawnPattern` para que aparezcan aeronaves en la aplicación_
 
 ```json
 "spawnPatterns": [
@@ -723,15 +721,15 @@ _At least one `spawnPattern` is required to get aircraft populating into the app
 ],
 ```
 
-Contains the parameters used to determine how and where aircraft are spawned into the simulation.  At least one `spawnPattern` is required so that aircraft can be added to the simulation.
+Contiene los parámetros que determinan cómo y dónde aparecen las aeronaves en la simulación. Se necesita al menos un `spawnPattern` para poder añadir aeronaves a la simulación.
 
-_see [spawnPatternReadme.md](spawn-patterns.md) for more detailed descriptions on data shape and format of a spawnPattern_
+_ver [spawnPatternReadme.md](spawn-patterns.md) para descripciones más detalladas de la forma y el formato de los datos de un spawnPattern_
 
-A spawn pattern with `"runwayConfiguration": "<name>"` is only used while that runway configuration (see `runwayConfigurations`) is active.
+Un spawn pattern con `"runwayConfiguration": "<name>"` solo se usa mientras esa configuración de pista (ver `runwayConfigurations`) está activa.
 
-### Maps
+### Mapas
 
-_At least one `map` is required for the airport to be loaded into the simulation._ In addition to the maps, a `defaultMaps` property is required to have at least one `name` referenced. An maps not listed in `defaultMaps` will not be rendered by default.
+_Se necesita al menos un `map` para que el aeropuerto se cargue en la simulación._ Además de los mapas, la propiedad `defaultMaps` debe referenciar al menos un `name`. Los mapas que no figuren en `defaultMaps` no se dibujarán por defecto.
 
 ```json
 "maps": [
@@ -748,31 +746,31 @@ _At least one `map` is required for the airport to be loaded into the simulation
 ]
 ```
 
-Markings on the scope that depict various characteristics of the airspace. When available, this will be an actual Radar Video Map used by the real-world facility.
+Marcas en la pantalla de radar que representan distintas características del espacio aéreo. Cuando está disponible, será un mapa de vídeo de radar real usado por la instalación real.
 
 ---
 
-## Reference
+## Referencia
 
-### Latitude, Longitude, Elevation
+### Latitud, longitud, elevación
 
-For `lat, lon, elev` values, these formats are acceptable:
+Para los valores `lat, lon, elev`, se aceptan estos formatos:
 
 * [40.94684722, -76.61727778, "866ft"]
 * ["N40.94684722", "W76.61727778", "866ft"]
 * ["N40d56.811", "W076d37.037", "866ft"]
 * ["N40d56m48.65", "W076d37m02.20", "866ft"]
 
-*Note: For `lat, lon` values, just omit the elevation.*
+*Nota: para los valores `lat, lon`, simplemente omite la elevación.*
 
-### ICAO and IATA identifiers
+### Identificadores ICAO e IATA
 
-Identifiers are unique codes used to differentiate airports, fixes, aircraft, etc. (ex: "KSFO" for the San Francisco Airport).  ICAO (the International Civil Aviation Organization) is an international aviation authority that sets safety and consistency standards that make worldwide travel more standardized. ICAO maintains many lists of things they assign their own identifiers (such as aircraft type designators, airport identifiers, etc). Wherever we have those identifiers stored, they will have the label "icao".
+Los identificadores son códigos únicos que sirven para distinguir aeropuertos, fijos, aeronaves, etc. (por ejemplo, «KSFO» para el aeropuerto de San Francisco). La OACI (ICAO, Organización de Aviación Civil Internacional) es una autoridad aeronáutica internacional que fija normas de seguridad y coherencia que hacen más uniforme el transporte aéreo mundial. La OACI mantiene muchas listas de elementos a los que asigna sus propios identificadores (como los designadores de tipo de aeronave, los identificadores de aeropuerto, etc.). Siempre que guardamos esos identificadores, llevan la etiqueta «icao».
 
-IATA is another international aviation organization (like ICAO) which maintains their own set of identifiers. We include the IATA identifiers for airports in all airport `.json` files, though they are not currently used for anything.
+IATA es otra organización aeronáutica internacional (como la OACI) que mantiene su propio conjunto de identificadores. Incluimos los identificadores IATA de los aeropuertos en todos los archivos `.json` de aeropuerto, aunque por ahora no se usan para nada.
 
-### Flight Level
+### Nivel de vuelo
 
-Flight levels are described by a number, which is this nominal altitude (or, pressure altitude) in hecto-feet, while being a multiple of 500 ft, therefore always ending on 0 or 5. Therefore, a pressure altitude of, for example, 32,000 feet is referred to as "flight level 320".
+Los niveles de vuelo se describen con un número, que es la altitud nominal (o altitud de presión) en cientos de pies, siendo un múltiplo de 500 ft y, por tanto, acabando siempre en 0 o en 5. Así, una altitud de presión de, por ejemplo, 32 000 pies se denomina «nivel de vuelo 320».
 
-Flight levels are usually designated in writing as FLxxx, where xxx is a two or three-digit number indicating the pressure altitude in units of 100 feet. In radio communications, FL290 would be pronounced as "flight level two nine(r) zero." The phrase "flight level" makes it clear that this refers to the standardized pressure altitude.
+Los niveles de vuelo suelen designarse por escrito como FLxxx, donde xxx es un número de dos o tres dígitos que indica la altitud de presión en unidades de 100 pies. En las comunicaciones por radio, FL290 se pronunciaría «nivel de vuelo dos nueve cero». La expresión «nivel de vuelo» deja claro que se refiere a la altitud de presión normalizada.

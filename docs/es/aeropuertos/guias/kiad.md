@@ -1,58 +1,58 @@
-# Potomac Consolidated TRACON
+# TRACON consolidada del Potomac
 
-### About this facility
-The Potomac Consolidated Terminal Radar Approach Control is a FAA air traffic control facility which provides radar services to the Washington D.C. and Special Fight Rules Area. The PCT is a combination of four TRACON facilities for the region’s four major airports: Washington Dulles (IAD), Washington National (DCA), Baltimore-Washington (BWI) and Richmond (RIC).
+### Acerca de esta instalación
+El Control de Aproximación Radar de Terminal Consolidado del Potomac (Potomac Consolidated TRACON, PCT) es una instalación de control de tránsito aéreo de la FAA que proporciona servicios radar al área de Washington D.C. y a la Special Flight Rules Area. El PCT es la combinación de cuatro instalaciones TRACON de los cuatro aeropuertos principales de la región: Washington Dulles (IAD), Washington National (DCA), Baltimore-Washington (BWI) y Richmond (RIC).
 
-Washington Dulles International Airport is an international airport 26 miles west of downtown Washington. Dulles handles 90% of all international traffic within the Baltimore-Washington region, with 67,000+ passengers passing through its airport daily with routes to/from 116 destinations (<a href="https://www.mwaa.com/sites/default/files/12-19_ats_2.10.20.pdf" target="_blank">December 2019</a>)
+El aeropuerto internacional de Washington Dulles es un aeropuerto internacional situado a 26 millas al oeste del centro de Washington. Dulles gestiona el 90 % de todo el tráfico internacional de la región Baltimore-Washington, con más de 67.000 pasajeros diarios y rutas desde/hacia 116 destinos (<a href="https://www.mwaa.com/sites/default/files/12-19_ats_2.10.20.pdf" target="_blank">diciembre de 2019</a>)
 
-Dulles is a hub for United Airlines.
+Dulles es un hub de United Airlines.
 
-### Airspace: Shenandoah Area (SHD)
-The Shenandoah Area is the part of the Potomac PCT which mainly covers IAD in addition to KFDK and KHEF. The airspace is relatively large, so <a href="https://i.ibb.co/bQSXRmW/image.png" target="_blank">here is a diagram</a> of the airspace that MTV owns.
+### Espacio aéreo: Área de Shenandoah (SHD)
+El Área de Shenandoah es la parte del PCT del Potomac que cubre principalmente IAD, además de KFDK y KHEF. El espacio aéreo es relativamente grande, por lo que <a href="https://i.ibb.co/bQSXRmW/image.png" target="_blank">aquí tienes un diagrama</a> del espacio aéreo que controla MTV.
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KIAD/IAD - Washington Dulles International Airport (Primary Airport)
-2019: 24.8m+ passengers
-2019: 308,159 aircraft movements
+#### KIAD/IAD - Aeropuerto internacional de Washington Dulles (aeropuerto principal)
+2019: más de 24,8 M de pasajeros
+2019: 308.159 movimientos de aeronaves
 
-More information above under *About this facility*.
+Más información arriba, en *Acerca de esta instalación*.
 
-#### KDCA/DCA - Ronald Reagan Washington National Airport
-DCA is an airport just 3 miles south of downtown Washington. It covers 861 hectares, acting as a fortress hub for American Airlines. The airport is known by many pilots for its River Visual procedure for runway 19 which requires at least 3 statute miles of visibility. It uses the Potomac River and various bridges including the Roosevelt Bridge, Memorial Bridge, Rochambeau Bridge and more.
+#### KDCA/DCA - Aeropuerto nacional Ronald Reagan de Washington
+DCA es un aeropuerto situado a solo 3 millas al sur del centro de Washington. Ocupa 861 hectáreas y actúa como hub fortaleza de American Airlines. El aeropuerto es conocido por muchos pilotos por su procedimiento River Visual para la pista 19, que requiere al menos 3 millas terrestres de visibilidad. Utiliza el río Potomac y varios puentes, entre ellos el Roosevelt Bridge, el Memorial Bridge, el Rochambeau Bridge y otros.
 
-Mount Vernon (MTV) mainly covers DCA and central portions of the PCT.
+Mount Vernon (MTV) cubre principalmente DCA y las partes centrales del PCT.
 
-#### KBWI/BWI - Baltimore-Washington International Airport
-Baltimore/Washington International Thurgood Marshall Airport is 9 miles south of downtown Baltimore and 32 miles northeast of Washington. BWI handles the most passengers out of all the three major airports within the Baltimore-Washington area. The airport handled 248,585 aircraft movements in 2015-2016; the majority of those flights being operated by Southwest Airlines, which has a fortress hub here.
+#### KBWI/BWI - Aeropuerto internacional de Baltimore-Washington
+El aeropuerto internacional Baltimore/Washington Thurgood Marshall está a 9 millas al sur del centro de Baltimore y a 32 millas al noreste de Washington. BWI es el que más pasajeros gestiona de los tres aeropuertos principales del área Baltimore-Washington. El aeropuerto gestionó 248.585 movimientos de aeronaves en 2015-2016; la mayoría de esos vuelos fueron operados por Southwest Airlines, que tiene aquí un hub fortaleza.
 
-Chesapeake (CHP) covers Baltimore and the northern area of the PCT.
+Chesapeake (CHP) cubre Baltimore y la zona norte del PCT.
 
-#### KRIC/RIC - Richmond International Airport
-Richmond International Airport is the smallest of the four major airports within the Potomac Consolidated TRACON, 7 miles southeast of downtown Richmond. During 2015-2016 it handled 3,818,759 passengers across 10,073 aircraft movements.
+#### KRIC/RIC - Aeropuerto internacional de Richmond
+El aeropuerto internacional de Richmond es el más pequeño de los cuatro aeropuertos principales de la TRACON consolidada del Potomac, a 7 millas al sureste del centro de Richmond. Durante 2015-2016 gestionó 3.818.759 pasajeros en 10.073 movimientos de aeronaves.
 
-James River (JRV) covers Richmond and the southern area of the PCT.
+James River (JRV) cubre Richmond y la zona sur del PCT.
 
-### Instrument Procedures
-The instrument procedures are as of AIRAC 2006.
+### Procedimientos de vuelo por instrumentos
+Los procedimientos instrumentales corresponden al AIRAC 2006.
 
-##### Departures
-Dulles has 10 Standard Instrument Departures (SIDs) which are all available in openScope. The only departure which is not assigned automatically is the Capital One (CPTAL1) departure as it is used much less frequently than the others.
+##### Salidas
+Dulles tiene 10 salidas instrumentales normalizadas (SID), todas disponibles en openScope. La única salida que no se asigna automáticamente es la Capital One (CPTAL1), ya que se utiliza mucho menos que las demás.
 
 
-|SID|Departure Gate(s)|Altitude (ft)|Notes|Handoff To|
+|SID|Puerta(s) de salida|Altitud (ft)|Notas|Transferencia a|
 |---|---|---|---|---|
-|JCOBY#|All|10,000|Direct RIGNZ to join SID|MTV - KRANT|
-|CPTAL#|SWANN/AGARD/PALEO/COLIN|10,000|Vector through C-Gate (heading 100-120)|MTV - KRANT|
-|WOOLY#|All|11,000|Direct RAZZA to join SID or vector towards RAZZA if vectors WOOLY|CHP|
-|JERES#, MCRAY#|All|11,000|On course|CHP - BUFFR|
-|BUNZZ#, CPTAL#, RNLDI#|LDN/OTTTO/RAMAY|10,000 or lower filed cruise|On course|MTV - LURAY|
-|JDUBB#, CLTCH#, CPTAL#|JDUBB#/CLTCH#: All; CPTAL#: GVE|10,000 or lower filed cruise|On course|MTV - FLUKY|
+|JCOBY#|Todas|10.000|Directo a RIGNZ para incorporarse a la SID|MTV - KRANT|
+|CPTAL#|SWANN/AGARD/PALEO/COLIN|10.000|Vectorizar a través de la puerta C (rumbo 100-120)|MTV - KRANT|
+|WOOLY#|Todas|11.000|Directo a RAZZA para incorporarse a la SID o vectorizar hacia RAZZA si se vectoriza WOOLY|CHP|
+|JERES#, MCRAY#|Todas|11.000|En ruta|CHP - BUFFR|
+|BUNZZ#, CPTAL#, RNLDI#|LDN/OTTTO/RAMAY|10.000 o crucero declarado en el plan si es inferior|En ruta|MTV - LURAY|
+|JDUBB#, CLTCH#, CPTAL#|JDUBB#/CLTCH#: Todas; CPTAL#: GVE|10.000 o crucero declarado en el plan si es inferior|En ruta|MTV - FLUKY|
 
-##### Arrivals
-There are 11 Standard Terminal Arrival Routes (STARs) into Dulles.
+##### Llegadas
+Hay 11 rutas estándar de llegada en área terminal (STAR) a Dulles.
 
-Pilots are expected to descend to meet certain altitude and speed restrictions when they are cleared to "descend via the STAR".
+Se espera que los pilotos desciendan para cumplir ciertas restricciones de altitud y velocidad cuando se les autoriza a «descend via the STAR».
 
 ```
 CAVLR#
@@ -68,20 +68,20 @@ SEG#
 WIGOL#
 ```
 
-<a href="https://www.vzdc.org/storage/files/SHD%20Arrival%20Flow%20Chart_1585847150.png" target="_blank">Arrivals flow diagram</a>
+<a href="https://www.vzdc.org/storage/files/SHD%20Arrival%20Flow%20Chart_1585847150.png" target="_blank">Diagrama de flujos de llegada</a>
 
-### Dulles Runways
-Dulles is home to four runways:
+### Pistas de Dulles
+Dulles cuenta con cuatro pistas:
 
-|Runway|Length (ft)|Width (ft)|Surface|
+|Pista|Longitud (ft)|Anchura (ft)|Superficie|
 |---|---|---|---|
-|1L/19R|9,400|150|Concrete/grooved|
-|1C/19C|11,500|150|Concrete/grooved|
-|1R/19L|11,500|150|Concrete/grooved|
-|12/30|10,501|150|Concrete/grooved|
+|1L/19R|9.400|150|Hormigón/ranurado|
+|1C/19C|11.500|150|Hormigón/ranurado|
+|1R/19L|11.500|150|Hormigón/ranurado|
+|12/30|10.501|150|Hormigón/ranurado|
 
-### Sectors Available in openScope
-The following sectors are part of the Shenandoah Area of the PCT and available in openScope.
+### Sectores disponibles en openScope
+Los siguientes sectores forman parte del Área de Shenandoah del PCT y están disponibles en openScope.
 
 ```
 Potomac Departure (ASPER Sector)
@@ -98,67 +98,67 @@ Potomac Approach (MULRR Sector)
 Potomac Approach (RCOLA Sector)
 ```
 
-### Restricted Airspace
-With Dulles' close proximity to downtown Washington, D.C., it is important to be cognizant of the various restricted airspace in the region. The areas around the National Mall and US Naval Observatory are both prohibited airspace with a ceiling of 18,000ft.
+### Espacio aéreo restringido
+Dada la gran proximidad de Dulles al centro de Washington, D.C., es importante ser consciente de los distintos espacios aéreos restringidos de la región. Las áreas alrededor del National Mall y del Observatorio Naval de EE. UU. son espacio aéreo prohibido con un techo de 18.000 ft.
 
-For details of other restricted airspaces, see <a href="https://www.faa.gov/documentLibrary/media/Order/FAA_Order_JO_7400.8Z_Special_Use_Airspace.pdf" target="_blank">FAA Order JO 7400.8Z</a>
+Para más detalles sobre otros espacios aéreos restringidos, consulta la <a href="https://www.faa.gov/documentLibrary/media/Order/FAA_Order_JO_7400.8Z_Special_Use_Airspace.pdf" target="_blank">Orden JO 7400.8Z de la FAA</a>
 
 ##### P-56A, P-56B
-P-56A is the airspace which seeks to protect the National Mall and various other monuments in Washington D.C.
+P-56A es el espacio aéreo que busca proteger el National Mall y otros monumentos de Washington D.C.
 
-P-56B is a circle of 0.5nm radius around the U.S. Naval Observatory.
+P-56B es un círculo de 0,5 nm de radio alrededor del Observatorio Naval de EE. UU.
 
-Designated altitudes. Surface to 18,000 feet MSL.
-Time of designation. Continuous.
-Using agency. United States Secret Service, Washington, DC.
+Altitudes designadas. Superficie a 18.000 ft MSL.
+Horario de designación. Continuo.
+Agencia usuaria. Servicio Secreto de los Estados Unidos, Washington, DC.
 
-##### Hill Military Operations Area
-Hill MOA is in the south of the Mount Vernon Area.
+##### Área de operaciones militares Hill
+El MOA de Hill está al sur del Área de Mount Vernon.
 
-Altitudes. Surface to and including 3,000 feet MSL.
-Times of use. Sunrise to sunset.
-Controlling agency. FAA, Potomac Approach.
-Using Agency. U.S. Army, Fort A. P. Hill, Bowling Green, VA.
+Altitudes. Superficie hasta 3.000 ft MSL inclusive.
+Horario de uso. De la salida a la puesta del sol.
+Agencia controladora. FAA, Potomac Approach.
+Agencia usuaria. Ejército de EE. UU., Fort A. P. Hill, Bowling Green, VA.
 
-##### Demo 1 Military Operations Area
-The Demo 1 MOA is in the southwest of the Mount Vernon Area.
+##### Área de operaciones militares Demo 1
+El MOA de Demo 1 está al suroeste del Área de Mount Vernon.
 
-Altitudes. 500 feet to 5,000 feet MSL.
-Times of use. Intermittent by NOTAM.
-Controlling agency. FAA, Potomac TRACON.
-Using agency. U.S. Marine Corps, Commanding General, Marine Corps Base, Quantico, VA.
+Altitudes. 500 ft a 5.000 ft MSL.
+Horario de uso. Intermitente según NOTAM.
+Agencia controladora. FAA, TRACON del Potomac.
+Agencia usuaria. Cuerpo de Marines de EE. UU., General Comandante, Base del Cuerpo de Marines, Quantico, VA.
 
-### Other airports within the Shenandoah Area
-##### KFDK/FDK - Frederick Municipal Airport
-Frederick Municipal Airport is classified as a general aviation airport. According to analysis, FDK experienced approximately 129,000 operations in 2004 with an expected increase to about 165,000 by 2025.
+### Otros aeropuertos dentro del Área de Shenandoah
+##### KFDK/FDK - Aeropuerto municipal de Frederick
+El aeropuerto municipal de Frederick está clasificado como aeropuerto de aviación general. Según los análisis, FDK registró aproximadamente 129.000 operaciones en 2004, con un aumento previsto hasta unas 165.000 en 2025.
 
-|Runway|Length (ft)|Surface|
+|Pista|Longitud (ft)|Superficie|
 |---|---|---|
-|5/23|5,219|Asphalt concrete|
-|12/30|3,600|Asphalt|
+|5/23|5.219|Hormigón asfáltico|
+|12/30|3.600|Asfalto|
 
-##### KHEF/HEF - Manassas Regional Airport
-Manassas Regional Airport is five miles southwest of the center of Manassas, VA. It is also the largest regional airport in Virginia, and it is located 30 miles (48 km) from Washington, D.C..
+##### KHEF/HEF - Aeropuerto regional de Manassas
+El aeropuerto regional de Manassas está a cinco millas al suroeste del centro de Manassas, VA. Es también el mayor aeropuerto regional de Virginia y se encuentra a 30 millas (48 km) de Washington, D.C.
 
-|Runway|Length (ft)|Surface|
+|Pista|Longitud (ft)|Superficie|
 |---|---|---|
-|16L/34R|6,200|Asphalt|
-|16R/34L|3,704|Asphalt|
+|16L/34R|6.200|Asfalto|
+|16R/34L|3.704|Asfalto|
  
-### Videomap
-The videomap contains the following:
+### Mapa de vídeo
+El mapa de vídeo contiene lo siguiente:
 
-* Restricted Airspaces;
-* Extended centerlines for all runways (1L, 1C, 1R, 12, 19L, 19C, 19R, 30);
-* Various airports within in and around the Shenandoah Area;
-* Locations of important fixes;
-* The Potomac River
+* Espacios aéreos restringidos;
+* Prolongaciones del eje de pista para todas las pistas (1L, 1C, 1R, 12, 19L, 19C, 19R, 30);
+* Varios aeropuertos dentro y alrededor del Área de Shenandoah;
+* Ubicación de fijos importantes;
+* El río Potomac
 
-The map is courtesy of VATSIM's vZDC vSTARS file.
+El mapa es cortesía del archivo vSTARS de vZDC de VATSIM.
 
-### Additional Resources
-<a href="https://i.ibb.co/bQSXRmW/image.png" target="_blank">SHD Airspace Diagram</a>  
-<a href="https://www.vzdc.org/storage/files/SHD%20Arrival%20Flow%20Chart_1585847150.png" target="_blank">IAD Arrival Flows Diagram</a>  
-<a href="https://vzdc.org/storage/files/PCT%20%7C%20Potomac%20Consolidated%20TRACON%20SOP_1579909027.pdf" target="_blank">vZDC PCT SOP</a>  
-<a href="https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=iad" target="_blank">FAA Airport Information</a>  
-<a href="https://flightaware.com/resources/airport/KIAD/procedures" target="_blank">FAA Charts (via FlightAware)</a>
+### Recursos adicionales
+<a href="https://i.ibb.co/bQSXRmW/image.png" target="_blank">Diagrama del espacio aéreo de SHD</a>  
+<a href="https://www.vzdc.org/storage/files/SHD%20Arrival%20Flow%20Chart_1585847150.png" target="_blank">Diagrama de flujos de llegada de IAD</a>  
+<a href="https://vzdc.org/storage/files/PCT%20%7C%20Potomac%20Consolidated%20TRACON%20SOP_1579909027.pdf" target="_blank">SOP del PCT de vZDC</a>  
+<a href="https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=iad" target="_blank">Información del aeropuerto de la FAA</a>  
+<a href="https://flightaware.com/resources/airport/KIAD/procedures" target="_blank">Cartas de la FAA (vía FlightAware)</a>

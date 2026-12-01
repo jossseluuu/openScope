@@ -1,17 +1,17 @@
-# Openscope Event Tracking
+# Seguimiento de eventos de Openscope
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+> **Configuración en este fork.** Los identificadores de Google Analytics de openScope se han quitado. La analítica es opcional: la plantilla `src/templates/layout.hbs` solo carga Google Analytics 4 si el build recibe la variable de entorno `GA_MEASUREMENT_ID` con un ID de medición GA4 (`G-XXXXXXXXXX`; `tools/tasks/buildMarkup.js` descarta cualquier otro valor). En GitHub Pages se toma de la variable del repositorio del mismo nombre (*Settings → Secrets and variables → Actions → Variables*), que lee `pages.yml`. La analítica también requiere el consentimiento del visitante mediante el banner de cookies; sin consentimiento no se carga ningún script de Google. Sin la variable no se carga ningún script de Google y `EventTracker` no hace nada. Los eventos de la lista de abajo siguen siendo los que se envían cuando está activa.
 
-* Openscope uses [Google Analytics](https://analytics.google.com/analytics/web/) for basic site analytics
-* Openscope tracks app usage using custom events
+* Openscope usa [Google Analytics](https://analytics.google.com/analytics/web/) para la analítica básica del sitio
+* Openscope registra el uso de la aplicación mediante eventos personalizados
 
-We do this so we can gain a better understanding of how the app is _actually_ being used.  We are a team of volunteers and, as such, our time is limited.  We want to be sure the things we work on are things that are used by our users.
+Lo hacemos para entender mejor cómo se usa _realmente_ la aplicación. Somos un equipo de voluntarios y, por tanto, nuestro tiempo es limitado. Queremos asegurarnos de que trabajamos en cosas que usan nuestros usuarios.
 
-## Events
+## Eventos
 
-_For reference, the `EventTracker` class is responsible for interfacing with Google Analytics_
+_Como referencia, la clase `EventTracker` es la responsable de comunicarse con Google Analytics_
 
-GA expects custom events in the following format:
+GA espera los eventos personalizados con el siguiente formato:
 
 ```text
 Category: "Videos"
@@ -20,19 +20,19 @@ Label: "Baby's First Birthday"
 Value: (optional)
 ```
 
-_see: [GA Events Developer Guide](https://developers.google.com/analytics/devguides/collection/analyticsjs/events)_
+_véase: [GA Events Developer Guide](https://developers.google.com/analytics/devguides/collection/analyticsjs/events)_
 
-## Event Tracking
+## Seguimiento de eventos
 
-The following is a list of Events we are tracking written in a pseudo-code shorthand that works out to:
+La siguiente es la lista de eventos que registramos, escrita en una notación abreviada de pseudocódigo que equivale a:
 
 ```text
 category -> action -> label? -> value?
 ```
 
-### Airports
+### Aeropuertos
 
-This whole app is built on airports.  We want to know which airports are popular and which ones are not.
+Toda esta aplicación se construye sobre aeropuertos. Queremos saber cuáles son populares y cuáles no.
 
 ```text
 airports -> initial-load
@@ -41,9 +41,9 @@ airports -> airport-switcher -> `${airport}`
 airports -> airport-switcher -> close
 ```
 
-### Options
+### Opciones
 
-These map to the options toggles at the foot of the scope.  The `v` here indicates a boolean value for the current state of the option (on/off).
+Se corresponden con los interruptores de opciones al pie del radar. La `v` indica un valor booleano con el estado actual de la opción (activada/desactivada).
 
 ```text
 options -> fix-runway-labels -> toggle -> v
@@ -61,9 +61,9 @@ options -> traffic -> v
 options -> tutorial -> v
 ```
 
-### Traffic
+### Tráfico
 
-We support changing spawn pattern rates by category (arrival, departure, overflight) or by individual pattern.
+Permitimos cambiar la frecuencia de los spawn patterns por categoría (llegada, salida, sobrevuelo) o por patrón individual.
 
 ```text
 change-spawn-pattern -> flight-category -> ${AIRPORT_ICAO}:{CATEGORY}:{NEXT_VALUE}
@@ -72,25 +72,25 @@ change-spawn-pattern -> spawn-pattern -> ${AIRPORT_ICAO}:{ROUTE_STRING}:{PREVIOU
 
 ### Tutorial
 
-This is how new users start out, we want to make sure this is getting used and it's valuable.  The `v` here indicates the tutorial step (index) a user has moved to with each event action explaining the direction.
+Así empiezan los usuarios nuevos; queremos asegurarnos de que se usa y de que es útil. La `v` indica el paso (índice) del tutorial al que ha pasado el usuario, y cada acción del evento indica la dirección.
 
 ```text
 tutorial -> next -> v
 tutorial -> prev -> v
 ```
 
-### Settings
+### Ajustes
 
-We have some legacy settings options here.  Do any of them every get used?
+Tenemos aquí algunas opciones de ajustes heredadas. ¿Se usa alguna alguna vez?
 
 ```text
 settings -> toggle
 settings -> `${option}` -> v
 ```
 
-### Ui-Log
+### Registro de la interfaz (Ui-Log)
 
-Sometimes a user sends the wrong command(s) to aircraft.  Sometimes many users send the same wrong command.
+A veces un usuario envía órdenes erróneas a las aeronaves. A veces muchos usuarios envían la misma orden errónea.
 
 ```text
 ui-log -> error -> ${error}

@@ -1,41 +1,41 @@
-# SAEZ - Ministro Pistarini International Airport
+# SAEZ - Aeropuerto Internacional Ministro Pistarini
 
-## About SAEZ
-Ministro Pistarini International Airport is named after the public works minister who proposed the construction of the airport. After receiving approval from the government to build the airport, 9 years were spent searching for the right location since the airport would have been the largest in the world at the time. It was eventually decided to build the airport in its current location due to lower construction costs than in other locations. They chose to overlook the fact that the area was prone to extreme flooding and dense fog, now a regular cause for delays at the airport. The airport was finally inaugurated in 1949 with 3 runways crossing at 60-degree angles, one of which was closed in 1997 and is now used for long-term aircraft parking.
+## Sobre SAEZ
+El Aeropuerto Internacional Ministro Pistarini lleva el nombre del ministro de Obras Públicas que propuso su construcción. Tras recibir la aprobación del gobierno para construirlo, se emplearon 9 años en buscar el emplazamiento adecuado, ya que habría sido el mayor aeropuerto del mundo en su época. Finalmente se decidió construirlo donde está hoy por sus menores costes de construcción frente a otras ubicaciones. Se optó por pasar por alto que la zona era propensa a inundaciones extremas y niebla densa, hoy causa habitual de retrasos en el aeropuerto. Por fin se inauguró en 1949 con 3 pistas que se cruzaban en ángulos de 60 grados, una de las cuales se cerró en 1997 y hoy se usa para el estacionamiento de aeronaves de larga duración.
 
-Today, Ministro Pistarini International Airport (IATA: EZE, ICAO: SAEZ), known as Ezeiza International Airport, is Argentina's largest international airport, located 22 kilometers southwest of the Autonomous City of Buenos Aires. It is a hub for Aerolíneas Argentinas and LATAM Argentina. It is one of three airports serving Buenos Aires metropolitan area, along with Aeroparque Jorge Newbery (IATA: AEP, ICAO: SABE) and El Palomar Airport (IATA: EPA, ICAO: SADP). The airport is is the country's primary hub for long-haul international flights with flights to every continent, although some domestic flights also operate out of Ezeiza.
+Hoy, el Aeropuerto Internacional Ministro Pistarini (IATA: EZE, OACI: SAEZ), conocido como Aeropuerto Internacional de Ezeiza, es el mayor aeropuerto internacional de Argentina, situado a 22 kilómetros al suroeste de la Ciudad Autónoma de Buenos Aires. Es base de Aerolíneas Argentinas y LATAM Argentina. Es uno de los tres aeropuertos que sirven al área metropolitana de Buenos Aires, junto con el Aeroparque Jorge Newbery (IATA: AEP, OACI: SABE) y el Aeropuerto de El Palomar (IATA: EPA, OACI: SADP). Es el principal centro del país para vuelos internacionales de larga distancia, con vuelos a todos los continentes, aunque también operan algunos vuelos nacionales desde Ezeiza.
 
-## About Baires TMA
-The Baires Terminal Maneuvering Area controls a large, mostly circular area with a radius of 55nm centered at the EZE VOR and a large portion of the Río de la Plata (River Plate / La Plata River) which creates the border between Argentina and Uruguay. The TMA controls flights in and out of Buenos Aires as well as other smaller airports in nearby towns.
+## Sobre la TMA de Baires
+El Área de Maniobras Terminal de Baires controla una amplia zona, mayormente circular, con un radio de 55 nm centrada en el VOR EZE, y una gran parte del Río de la Plata, que forma la frontera entre Argentina y Uruguay. La TMA controla los vuelos de entrada y salida de Buenos Aires, así como de otros aeropuertos menores de localidades cercanas.
 
-## Instrument Procedures
-The procedures in and out of Ezeiza have remained almost identical for the last 30 years, meaning they are a little 'old-fashioned'. Most SIDs follow a 10nm arc around EZE VOR, allowing aircraft to gain some altitude before heading to their departure fixes. The only exception to this rule is the PTA6B departure for aircraft departing from Runway 11 to the East. All the STARs guide aircraft either to the EZE VOR or the Initial Approach Fix of the corresponding runway, to then be vectored onto the ILS by ATC. Procedures contain no climb or descent instructions or altitude restrictions. ATC is therefore entirely responsible for descending and climbing aircraft in and out of the airport. Special attention must be paid to arrivals from the Northeast who follow routes which take them through restricted airspace overhead Buenos Aires.
+## Procedimientos de instrumentos
+Los procedimientos de entrada y salida de Ezeiza se han mantenido casi idénticos durante los últimos 30 años, por lo que son algo "anticuados". La mayoría de las SID siguen un arco de 10 nm alrededor del VOR EZE, lo que permite a las aeronaves ganar algo de altitud antes de dirigirse a sus fijos de salida. La única excepción es la salida PTA6B, para las aeronaves que salen de la pista 11 hacia el este. Todas las STAR guían a las aeronaves al VOR EZE o al fijo de aproximación inicial de la pista correspondiente, para que ATC las vectorice después al ILS. Los procedimientos no contienen instrucciones de ascenso o descenso ni restricciones de altitud. Por tanto, ATC es plenamente responsable de hacer descender y ascender a las aeronaves que entran y salen del aeropuerto. Debe prestarse especial atención a las llegadas del nordeste, que siguen rutas que las hacen pasar por el espacio aéreo restringido sobre Buenos Aires.
 
-## Sectors Available in openScope
+## Sectores disponibles en openScope
 
 `Baires Center`
 
-## Restricted Airspace
-The Baires TMA is home to many restricted areas. SAR02 and SAR09, which sit on top of a significant portion of the Buenos Aires metropolitan area between the surface and 2,500 feet. SAR01 covers all of the Autonomous City of Buenos Aires goes from the ground up to 9,500ft. There are also two small restricted areas, SAR03 and SAR10, which cover the helipad at the executive mansion and President's office in Downtown Buenos Aires as well as the President's official residence in the suburb of Olivos.
+## Espacio aéreo restringido
+La TMA de Baires alberga muchas áreas restringidas. SAR02 y SAR09 se sitúan sobre una parte importante del área metropolitana de Buenos Aires entre la superficie y 2500 ft. SAR01 cubre toda la Ciudad Autónoma de Buenos Aires y va desde el suelo hasta 9500 ft. También hay dos pequeñas áreas restringidas, SAR03 y SAR10, que cubren el helipuerto de la casa de gobierno y el despacho del Presidente en el centro de Buenos Aires, así como la residencia oficial del Presidente en el barrio de Olivos.
 
-There are also several small prohibited areas all around the Terminal Maneuvering Area, most of which surround large power plants.
+También hay varias pequeñas áreas prohibidas por toda el Área de Maniobras Terminal, la mayoría alrededor de grandes centrales eléctricas.
 
-## Airports of Interest
+## Aeropuertos de interés
 
 ### SABE
-Aeroparque Jorge Newbery Airport 
-13,363,000 passengers in 2018  
-16nm Northeast of SAEZ  
+Aeropuerto Jorge Newbery (Aeroparque) 
+13.363.000 pasajeros en 2018  
+16 nm al nordeste de SAEZ  
 
-Aeroparque Jorge Newbery, located just 2km Northeast of Downtown Buenos Aires on the bank of the Río de la Plata, is a small international airport serving the Buenos Aires metropolitan airport. Despite being significantly smaller, the airport has always handled much more traffic than than Ministro Pistarini International Airport, partly due its proximity to the city and ease of access. Due to increasing demand and lack of space, the government moved all international flights to Ministro Pistarini International Airport in March 2019, with the exception of flights to Uruguay. The airport now serves as the main hub for domestic flights in Argentina.
+El Aeroparque Jorge Newbery, situado a solo 2 km al nordeste del centro de Buenos Aires, a orillas del Río de la Plata, es un pequeño aeropuerto internacional que sirve al área metropolitana de Buenos Aires. A pesar de ser mucho más pequeño, siempre ha movido mucho más tráfico que el Aeropuerto Internacional Ministro Pistarini, en parte por su proximidad a la ciudad y su facilidad de acceso. Debido a la creciente demanda y la falta de espacio, el gobierno trasladó todos los vuelos internacionales al Aeropuerto Internacional Ministro Pistarini en marzo de 2019, con la excepción de los vuelos a Uruguay. El aeropuerto es ahora el principal centro de vuelos nacionales de Argentina.
 
 ### SADP
-El Palomar Airport  
-658,505 passengers in 2018  
-13nm North of SAEZ  
+Aeropuerto de El Palomar  
+658.505 pasajeros en 2018  
+13 nm al norte de SAEZ  
 
-El Palomar Airport was a military airfield located 18km West of Buenos Aires. The airport was temporarily used for commercial flights in 2010 while Aeroparque Jorge Newbery underwent runway maintenance and was converted for permanent commercial use in 2018, although military operations still take place daily. It serves as a hub for low-cost airlines FlyBondi, JetSmart, SKY Airline and Norwegian Air Shuttle, making it the first and only low-cost airport in Latin America.
+El Aeropuerto de El Palomar era un aeródromo militar situado a 18 km al oeste de Buenos Aires. Se usó temporalmente para vuelos comerciales en 2010, mientras el Aeroparque Jorge Newbery sufría obras de mantenimiento de pista, y se convirtió en 2018 en aeropuerto de uso comercial permanente, aunque siguen realizándose operaciones militares a diario. Es base de las aerolíneas de bajo coste FlyBondi, JetSmart, SKY Airline y Norwegian Air Shuttle, lo que lo convierte en el primer y único aeropuerto de bajo coste de Latinoamérica.
 
-## Additional Resources
-- <a href="http://ais.anac.gov.ar/aip" target="_blank">Argentina AIP</a>
-- <a href="http://argentina.vatsur.org/site/index.php?r=cartas/view&id=11" target="_blank">SAEZ Charts (VATSIM Argentina)</a>
+## Recursos adicionales
+- <a href="http://ais.anac.gov.ar/aip" target="_blank">AIP de Argentina</a>
+- <a href="http://argentina.vatsur.org/site/index.php?r=cartas/view&id=11" target="_blank">Cartas de SAEZ (VATSIM Argentina)</a>

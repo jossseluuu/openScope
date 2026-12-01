@@ -1,16 +1,16 @@
-### About this facility
-Raleigh-Durham Combined TRACON and ATCT (RDU), Morrisville, North Carolina, USA
-257,412 annual operations in 2017 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+### Sobre esta instalación
+TRACON y ATCT combinados de Raleigh-Durham (RDU), Morrisville, Carolina del Norte, EE. UU.
+257.412 operaciones anuales en 2017 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-This level 9 combined TRACON/ATCT facility controls a number of airfields in Greater Raleigh. Since this is a combined facility, the TRACON and ATC Tower are co-located at Raleigh-Durham International Airport (KRDU).
+Esta instalación combinada TRACON/ATCT de nivel 9 controla varios aeródromos del área de Greater Raleigh. Al ser una instalación combinada, el TRACON y la torre de control están ubicados en el Aeropuerto Internacional de Raleigh-Durham (KRDU).
 
-### Airspace
-The RDU TRACON airspace encompasses a large area around Great Raleigh extending from the surface up to 12,000 feet. Class C airspace exists with tops of 4,400 feet over the Raleigh and Durham areas.
+### Espacio aéreo
+El espacio aéreo del TRACON de RDU abarca una gran área alrededor de Greater Raleigh y se extiende desde la superficie hasta 12.000 ft. Existe espacio aéreo de clase C con techo de 4.400 ft sobre las áreas de Raleigh y Durham.
 
-### Instrument Procedures
-Although departing aircraft must be vectored to their initial fixes, the STARs are very automated, taking a lot of weight off the controllers. Arrivals must still be vectored to their final approach course.
+### Procedimientos de instrumentos
+Aunque las aeronaves en salida deben vectorizarse hasta sus fijos iniciales, las STAR están muy automatizadas y quitan mucha carga a los controladores. Las llegadas deben seguir vectorizándose hasta su rumbo de aproximación final.
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 F - Final  (default)
 N - North Departure  (unavailable)
@@ -21,28 +21,28 @@ U - East Feeder      (unavailable)
 Y - West Feeder      (unavailable)
 ```
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KRDU (Primary Airport)
+#### KRDU (aeropuerto principal)
 Raleigh-Durham International  
-203,174 annual operations
+203.174 operaciones anuales
 
-Located between the cities of Raleigh and Durham, RDU is the main airport in the area. Originally built as an Air Force base, its old runways are still visible on the southeast side of the airport. It now has three runways, two of which are parallel (5L/R - 23L/R). Simultaneous approaches are permitted into these runways although it is rarely necessary due to the low amounts of traffic.
+Situado entre las ciudades de Raleigh y Durham, RDU es el aeropuerto principal de la zona. Construido originalmente como base de la Fuerza Aérea, sus antiguas pistas todavía son visibles en el lado sureste del aeropuerto. Ahora tiene tres pistas, dos de ellas paralelas (5L/R - 23L/R). Se permiten aproximaciones simultáneas a estas pistas, aunque rara vez es necesario por el poco tráfico.
 
 #### KTTA
 Raleigh Executive Jetport  
-63,000 annual operations  
-23.4nm Southwest of KMCI
+63.000 operaciones anuales  
+23,4 nm al suroeste de KMCI
 
-Officially called "Raleigh Exec: The Raleigh Executive Jetport @ Sanford-Lee County", the airfield specializes in corporate and recreational flights into the Research Triangle Region.
+Llamado oficialmente "Raleigh Exec: The Raleigh Executive Jetport @ Sanford-Lee County", el aeródromo se especializa en vuelos corporativos y recreativos hacia la región del Research Triangle.
 
 #### KLHZ
 Triangle North Executive  
-62,800 annual operations  
-23.9nm Northeast of KMCI
+62.800 operaciones anuales  
+23,9 nm al noreste de KMCI
 
-Also known as Franklin County Airport, Triangle North Executive is used primarily for private and general aviation.
+También conocido como Aeropuerto del Condado de Franklin, Triangle North Executive se usa principalmente para aviación privada y general.
 
-### Additional Resources
-<a href="https://skyvector.com/airport/RDU/Raleigh-Durham-International-Airport" target="_blank">KRDU Charts</a>
-<a href="https://vzdc.org/downloads/sops/RDU.pdf" target="_blank">VATSIM SOP</a>
+### Recursos adicionales
+<a href="https://skyvector.com/airport/RDU/Raleigh-Durham-International-Airport" target="_blank">Cartas de KRDU</a>
+<a href="https://vzdc.org/downloads/sops/RDU.pdf" target="_blank">SOP de VATSIM</a>

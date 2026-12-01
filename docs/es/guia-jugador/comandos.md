@@ -1,17 +1,15 @@
-# Command Reference
+# Referencia de comandos
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+Aquí encontrarás la lista de todos los comandos disponibles en el simulador, qué hacen y cómo usarlos. Hay dos conjuntos de comandos: los _comandos de aeronave_ y los _comandos de radar_. Para alternar entre introducir comandos de aeronave y comandos de radar, usa la tecla de acento grave (`` ` ``).
 
-Here you can find a list of all commands available in the simulator, what they do, and how to use them. There are two different sets of commands: _aircraft commands_ and _scope commands_. To toggle between entering aircraft commands and scope commands, use the backquote (`` ` ``) key.
+## Resumen de comandos de aeronave
 
-## Aircraft Commands Overview
+Como puedes imaginar, los comandos de aeronave sirven para dar instrucciones y comunicarte con las aeronaves. Muchos comandos tienen «alias» que son abreviaturas de la palabra completa, con lo que ahorras tiempo y esfuerzo. Por ejemplo, `AAL123 to` funciona exactamente igual que `AAL123 takeoff`. Puedes encadenar tantos comandos de aeronave como quieras en una sola transmisión.
 
-As you might have guessed, aircraft commands are the commands used to issue instructions and communicate with aircraft. Many commands have "aliases" which act as abbreviations of the full command word, thus saving you time and effort. For example, `AAL123 to` will work exactly the same as `AAL123 takeoff`. You may chain as many aircraft commands in a single transmission as you like.
+[Referencia de comandos de aeronave](comandos-aeronave.md)
 
-[Aircraft Command Reference](comandos-aeronave.md)
+## Resumen de comandos de radar
 
-## Scope Commands Overview
+Los comandos de radar son los que los controladores escriben en su pantalla para cosas como transferencias, mover bloques de datos, cambiar el brillo y tareas similares.
 
-Scope commands are what controllers type into their scopes for things like handoffs, moving data blocks, changing brightness settings, and similar tasks.
-
-[Scope Command Reference](comandos-radar.md)
+[Referencia de comandos de radar](comandos-radar.md)

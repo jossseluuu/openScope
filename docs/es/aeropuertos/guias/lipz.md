@@ -1,49 +1,49 @@
-### Venice Marco Polo Airport (VCE  | LIPZ)
-*Venice Marco Polo Airport* is the international airport of Venice, Italy.
-It is located on the mainland 4.3 nautical miles (8.0 kilometres; 4.9 miles) north of the city in Tessera, a Frazione of the Comune of Venice nearest to Mestre.
-Due to the importance of Venice as a leisure destination, it features flights to many European metropolitan areas as well as some partly seasonal long-haul routes to the United States, Canada, South Korea and the Middle East.
+### Aeropuerto de Venecia Marco Polo (VCE  | LIPZ)
+*El Aeropuerto de Venecia Marco Polo* es el aeropuerto internacional de Venecia, Italia.
+Está situado en tierra firme, a 4,3 millas náuticas (8,0 kilómetros; 4,9 millas) al norte de la ciudad, en Tessera, una frazione del municipio de Venecia próxima a Mestre.
+Debido a la importancia de Venecia como destino de ocio, ofrece vuelos a muchas áreas metropolitanas europeas, así como algunas rutas de largo radio, en parte estacionales, a Estados Unidos, Canadá, Corea del Sur y Oriente Medio.
 
-*(Source: Wikipedia Venice Marco Polo Airport)*
+*(Fuente: Wikipedia, Aeropuerto de Venecia Marco Polo)*
 
-#### Statistics
-* **Total passengers**: *11,184,608* (2018)
-* **Aircraft movements**: *95,414* (2018)
-* **Cargo**: *68,029 tonnes* (2018)
+#### Estadísticas
+* **Pasajeros totales**: *11.184.608* (2018)
+* **Movimientos de aeronaves**: *95.414* (2018)
+* **Carga**: *68.029 toneladas* (2018)
 
-*(Source: Italian AIP at EUROCONTROL, Statistics from Assaeroporti)*
+*(Fuente: AIP italiano en EUROCONTROL, estadísticas de Assaeroporti)*
 
-### Airspace
-The airspace of the Venice Radar provides air traffic services over a medium area, mostly to the south of Venice, up to FL85.
-It extends up to about 43 nm from the airport. Venice Radar also provides ATS to VFR arrivals and departures of Venice's smaller airport Venezia LIDO (LIPV).
+### Espacio aéreo
+El espacio aéreo de Venice Radar presta servicios de tránsito aéreo sobre un área de tamaño medio, sobre todo al sur de Venecia, hasta FL85.
+Se extiende hasta unas 43 nm del aeropuerto. Venice Radar también presta servicios ATS a las llegadas y salidas VFR del aeropuerto más pequeño de Venecia, Venezia LIDO (LIPV).
 
-### Runways
-The airport consists of two runways, headed 040° (magnetic): 04R/22L (3300x45m) and 04L/22R (2738x45m).
-Runway 04R is the preferential runway for both ARR and DEP. Runway 04L is used as a taxiway, identified by T code.
-This is the configuration used in openscope. 04L/22R and 22L are not active in the current version.
+### Pistas
+El aeropuerto consta de dos pistas con rumbo 040° (magnético): la 04R/22L (3300x45 m) y la 04L/22R (2738x45 m).
+La pista 04R es la pista preferente tanto para llegadas (ARR) como para salidas (DEP). La pista 04L se usa como calle de rodaje, identificada con el código T.
+Esta es la configuración que se usa en openscope. La 04L/22R y la 22L no están activas en la versión actual.
 
-### Instrument Procedures
-Venice Marco Polo Airport has an appreciable quantity of SIDs and STARs, both RNAV and non-RNAV.
-RNAV Procedures are normally used.
+### Procedimientos de instrumentos
+El Aeropuerto de Venecia Marco Polo tiene una cantidad apreciable de SID y STAR, tanto RNAV como no RNAV.
+Normalmente se usan los procedimientos RNAV.
 
-SIDs:
+SID:
 
-|  Runway  |  RNAV    |  non-RNAV | Cleared Altitude |
-|:--------:|:--------:|:---------:|:----------------:|
-|   04R/L  | AKADO 5L |           | FL110            |
-|   04R/L  |          | BELOV 7V  | FL110            |
-|   04R/L  | CHI 5L   | CHI 7V    | FL90             |
-|   04R/L  | ROKIB 7X | ROKIB 5W  | FL120            |
-|   04R/L  | ROSKA 5L | ROSKA 7V  | FL90             |
-|   04R/L  |          | ROTAR 8V  | FL90             |
-|   04R/L  | VIC 7X   | VIC 9Y    | FL120            |
+|  Pista   |  RNAV    |  no RNAV  | Altitud autorizada |
+|:--------:|:--------:|:---------:|:------------------:|
+|   04R/L  | AKADO 5L |           | FL110              |
+|   04R/L  |          | BELOV 7V  | FL110              |
+|   04R/L  | CHI 5L   | CHI 7V    | FL90               |
+|   04R/L  | ROKIB 7X | ROKIB 5W  | FL120              |
+|   04R/L  | ROSKA 5L | ROSKA 7V  | FL90               |
+|   04R/L  |          | ROTAR 8V  | FL90               |
+|   04R/L  | VIC 7X   | VIC 9Y    | FL120              |
 
-STARs:
+STAR:
 
-|  Runway  |  RNAV    | Entering Altitude |  
-|:--------:|:--------:|:-----------------:|
-|   04R/L  | ALBET 1E | FL100             |
-|   04R/L  | BASOG 1E | FL110             |
-|   04R/L  | OTGIG 1E | FL120             |
+|  Pista   |  RNAV    | Altitud de entrada |  
+|:--------:|:--------:|:------------------:|
+|   04R/L  | ALBET 1E | FL100              |
+|   04R/L  | BASOG 1E | FL110              |
+|   04R/L  | OTGIG 1E | FL120              |
 
-### Additional Resources
-Venice Marco Polo Airport AIP informations and charts are available at <a href="https://www.enav.it" target="_blank">enav.it</a> in “Online Services” section (requires free registration).
+### Recursos adicionales
+La información AIP y las cartas del Aeropuerto de Venecia Marco Polo están disponibles en <a href="https://www.enav.it" target="_blank">enav.it</a>, en la sección "Online Services" (requiere registro gratuito).

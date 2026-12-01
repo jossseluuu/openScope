@@ -1,21 +1,19 @@
-# Environments
+# Entornos
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+Usamos varios entornos alojados en Heroku.
 
-We use several environments hosted on Heroku.
+## Producción
 
-## Production
+La aplicación [`production`](https://openscope-prod.herokuapp.com/) es lo que ves al visitar [www.openscope.io](http://www.openscope.io). Esta aplicación está sincronizada con nuestra rama `master` y debe considerarse código de _producción_. Queremos mantenerla lo más fiable e impecable posible. El código de esta rama se ha probado y verificado. Cualquier error que se descubra aquí se tratará durante un sprint y se fusionará de nuevo en esta rama siguiendo los procedimientos habituales.
 
-The [`production`](https://openscope-prod.herokuapp.com/) app is what you see when you visit [www.openscope.io](http://www.openscope.io). This app is synced with our `master` branch and should be considered _production_ code. We want to keep this app as reliable and pristine as possible. The code in this branch has been tested and verified to be working. Any bugs discovered here will be addressed during a sprint and merged back into this branch following the standard procedures.
+## Preproducción (staging)
 
-## Staging
+La aplicación [`staging`](https://staging.openscope.io/) se usa solo brevemente al final de cada sprint. Esta aplicación está sincronizada con la rama `release/#.#.#` en curso. Representa el código que _se va a_ fusionar en `master` y debe considerarse _listo para producción_. Es vital que probemos esta aplicación con diligencia antes de enviar cambios a `master`. Queremos evitar que nuestros usuarios se encuentren con errores o con código incompleto.
 
-The [`staging`](https://staging.openscope.io/) app is used only briefly at the end of each sprint. This app is synced with the current `release/#.#.#` branch. It represents code that _will be_ merged into `master` and should be considered _production-ready_. It is vital that we diligently test this app before pushing any changes to `master`. We want to prevent exposing our users to any bugs or incomplete code.
+## Desarrollo (develop)
 
-## Develop
+La aplicación [`develop`](https://dev.openscope.io) es donde se corrigen errores y se desarrollan funcionalidades durante la fase de desarrollo del sprint. De vez en cuando algo puede romperse aquí, pero se debe hacer todo lo posible para que no ocurra. Al final de un sprint revisamos y arreglamos todo lo que se haya podido romper durante el desarrollo.
 
-The [`develop`](https://dev.openscope.io) app is where bugfixes and feature development happens during the development phase of the sprint. Occasionally, things might break here, but every effort should be made to make sure that doesn't happen. At the end of a sprint we review, and fix, anything that may have broken through the course of development.
+## Aplicaciones de revisión (Review Apps)
 
-## Review Apps
-
-The [`Review Apps`](https://devcenter.heroku.com/articles/github-integration-review-apps) can be created (by admins only) at the click of a button for any open pull request. This can be very useful for those times a specific branch needs to be shared with the wider development group to facilitate heavier testing. Or, if you are unable to build and host the app locally because you can continue to see the results of your changes.
+Las [`Review Apps`](https://devcenter.heroku.com/articles/github-integration-review-apps) pueden crearlas (solo los administradores) con un clic para cualquier pull request abierta. Esto resulta muy útil cuando hay que compartir una rama concreta con el grupo de desarrollo en general para facilitar pruebas más exhaustivas, o cuando no puedes compilar y alojar la aplicación en local pero quieres seguir viendo el resultado de tus cambios.

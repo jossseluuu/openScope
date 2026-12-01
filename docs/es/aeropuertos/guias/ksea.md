@@ -1,23 +1,23 @@
-# S46 - Seattle TRACON
+# S46 - TRACON de Seattle
 
-### About this facility
-Seattle, Washington, USA
-582,394 annual operations in 2016 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+### Sobre esta instalación
+Seattle, Washington, EE. UU.
+582.394 operaciones anuales en 2016 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-Located less than a quarter mile west of SeaTac's Runway 16R-34L, this consolidated approach control facility works all traffic in the Seattle metropolitan area. The facility is fairly new, with a large, open control floor sporting about 15-20 STARS scopes, and an in-house Traffic Management Unit.
+Situada a menos de un cuarto de milla al oeste de la pista 16R-34L de SeaTac, esta instalación consolidada de control de aproximación atiende todo el tráfico del área metropolitana de Seattle. La instalación es bastante nueva, con una sala de control grande y diáfana que cuenta con unas 15-20 pantallas STARS y una unidad de gestión de tráfico propia.
 
-### Airspace
-For the most part, S46 airspace extends up to 15,000 feet over a fairly large area surrounding northwestern Washington state. There are various shelves that extend S46's ability to prepare an arrival sequence, including the Olympia and Arlington shelves (SFC-9,000), and the Paine shelf which extends the northern reach of the airspace.
+### Espacio aéreo
+En su mayor parte, el espacio aéreo de S46 llega hasta 15.000 ft sobre una zona bastante grande que rodea el noroeste del estado de Washington. Hay varios escalones que amplían la capacidad de S46 para preparar una secuencia de llegadas, entre ellos los de Olympia y Arlington (SFC-9.000) y el de Paine, que amplía el alcance norte del espacio aéreo.
 
-Class B airspace exists with tops of 10,000 over the Seattle-Tacoma metropolitan area, with a fairly complex structure designed to deconflict noncommunicative VFR traffic from IFR arrivals on arrival and departure procedures in and out of Seattle.
+Existe espacio aéreo de clase B con techo de 10.000 ft sobre el área metropolitana de Seattle-Tacoma, con una estructura bastante compleja diseñada para separar el tráfico VFR sin comunicación de las llegadas IFR en los procedimientos de llegada y salida de Seattle.
 
-Of unique note here is the location of Boeing Field (KBFI), which is less than 5nm north of SeaTac (KSEA), right along the approach course to the 16s. For this reason, extra restrictions on localizer intercept altitudes or crossing restrictions are needed to ensure appropriate separation. Particularly when in good visual conditions on a south/east flow, due to the numerous conveniently placed landmarks, controllers heavily utilize visual reference points with their traffic advisories.
+Merece mención especial la ubicación de Boeing Field (KBFI), a menos de 5 nm al norte de SeaTac (KSEA), justo sobre el rumbo de aproximación a las 16. Por ello se necesitan restricciones adicionales en las altitudes de interceptación del localizador o en las restricciones de cruce para garantizar una separación adecuada. En especial con buenas condiciones visuales y flujo sur/este, gracias a los numerosos puntos de referencia convenientemente situados, los controladores utilizan intensamente referencias visuales en sus avisos de tráfico.
 
-### Instrument Procedures
-For an American airport, the procedures are fairly automated, with the design of the SIDs and STARs taking a lot of weight off the controllers. Aircraft climb and descend via the procedures, and by design the traffic flow requires minimal intervention other than running the final. Aircraft are still manually vectored to the final approach course.
+### Procedimientos de instrumentos
+Para tratarse de un aeropuerto estadounidense, los procedimientos están bastante automatizados: el diseño de las SID y las STAR quita mucha carga a los controladores. Las aeronaves ascienden y descienden mediante los procedimientos y, por diseño, el flujo de tráfico requiere una intervención mínima aparte de gestionar la final. Las aeronaves siguen vectorizándose manualmente hasta el rumbo de aproximación final.
 
-### Sectors Available in openScope
-_To be completed. Currently still in search of information on S46 sectorization._
+### Sectores disponibles en openScope
+_Pendiente de completar. Aún se busca información sobre la sectorización de S46._
 ```
 F - final  (default)
 E - east feeder  (unavailable)
@@ -28,49 +28,49 @@ A - east departure (unavailable)
 Y - west departure (unavailable)
 ```
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KSEA (Primary Airport)
-Seattle-Tacoma International (422,503 annual operations)
+#### KSEA (aeropuerto principal)
+Seattle-Tacoma International (422.503 operaciones anuales)
 
-As it's commonly known by the locals, "SeaTac" is the powerhouse airport of Seattle TRACON. SeaTac has three parallel runways, the outer two having centerlines 2,500 feet apart, making them independent in terms of wake turbulence. Typically the majority of departing traffic will utilize 16L-34R (and often 16C-34C during times of peak volume), and the majority of landing traffic will utilize 16R-34L (possibly alongisde 16C-34C when in VMC), and 16L-34R intermittently for heavier aircraft.
+Como se le conoce comúnmente entre los lugareños, "SeaTac" es el aeropuerto más potente del TRACON de Seattle. SeaTac tiene tres pistas paralelas, y las dos exteriores tienen ejes separados 2.500 ft, lo que las hace independientes en cuanto a estela turbulenta. Normalmente la mayoría de las salidas usará la 16L-34R (y a menudo la 16C-34C en periodos de máximo volumen), y la mayoría de las aeronaves que aterrizan usará la 16R-34L (posiblemente junto con la 16C-34C en VMC), y la 16L-34R de forma intermitente para las aeronaves más pesadas.
 
-S46 has two final monitor positions for KSEA, and thus can support simultaneous independent ILS approaches to Runways 16L-34R and 16R-34L.
+S46 tiene dos posiciones de monitor de final para KSEA y, por tanto, puede admitir aproximaciones ILS independientes simultáneas a las pistas 16L-34R y 16R-34L.
 
 #### KBFI
 Boeing Field / King County International  
-249,075 annual operations  
-4.8nm north of KSEA
+249.075 operaciones anuales  
+4,8 nm al norte de KSEA
 
-Known for being the home of Boeing and its assembly hangars, as well as being a busy general aviation airport, KBFI's activity presents a unique challenge due to its proximity with SeaTac. Boeing Field's two parallel runways can accommodate heavy pattern work with light GA on the smaller 3,709' x 100' runway, as well as large and heavy aircraft on its 10,000' x 200' runway.
+Conocido por ser la casa de Boeing y de sus hangares de montaje, además de un aeropuerto de aviación general muy activo, la actividad de KBFI plantea un reto singular por su proximidad a SeaTac. Las dos pistas paralelas de Boeing Field admiten mucho trabajo de circuitos, con aviación general ligera en la pista más pequeña, de 3.709' x 100', y aeronaves grandes y pesadas en la de 10.000' x 200'.
 
 #### KRNT
 Renton Municipal  
-127,998 annual operations  
-4.7nm northeast of KSEA
+127.998 operaciones anuales  
+4,7 nm al noreste de KSEA
 
-General aviation airport with multiple FBOs and flight schools serving the Renton/Kent area.
+Aeropuerto de aviación general con varios FBO y escuelas de vuelo que da servicio al área de Renton/Kent.
 
 #### KPAE
 Snohomish County / Paine Field  
-114,247 annual operations  
-27.5nm north of KSEA
+114.247 operaciones anuales  
+27,5 nm al norte de KSEA
 
-Home of the Boeing Everett Delivery Center, this airport is almost exclusively Boeing traffic, serving as a place to store new aircraft before airlines take delivery of the aircraft.
+Sede del Centro de Entregas de Boeing en Everett, este aeropuerto recibe casi exclusivamente tráfico de Boeing y sirve como lugar de almacenamiento de aeronaves nuevas antes de que las compañías las reciban.
 
 #### KTIW
 Tacoma Narrows  
-75,621 annual operations  
-15.4nm southwest of KSEA
+75.621 operaciones anuales  
+15,4 nm al suroeste de KSEA
 
-Remote general aviation across the sound, west of downtown Tacoma, right by the infamous Tacoma Narrows Bridge.
+Aviación general remota al otro lado del estrecho, al oeste del centro de Tacoma, junto al célebre puente de Tacoma Narrows.
 
 #### KOLM
 Olympia Regional  
-45,838 annual operations  
-37.6nm southwest of KSEA
+45.838 operaciones anuales  
+37,6 nm al suroeste de KSEA
 
-World War II era airport now open for public use. Has relatively little traffic, much of which are helicopters.
+Aeropuerto de la época de la Segunda Guerra Mundial, ahora abierto al uso público. Tiene relativamente poco tráfico, gran parte del cual son helicópteros.
 
-### Additional Resources
-_Add links to relevant videos, files, etc here_
+### Recursos adicionales
+_Añade aquí enlaces a vídeos, archivos, etc. relevantes_

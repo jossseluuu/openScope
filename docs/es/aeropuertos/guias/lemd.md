@@ -1,72 +1,72 @@
-### About this facility
-Madrid ACC / Madrid Approach (ENAIRE), Torrejón, Spain
-68.2 million passengers in 2025
+### Sobre esta instalación
+ACC de Madrid / Aproximación de Madrid (ENAIRE), Torrejón, España
+68,2 millones de pasajeros en 2025
 
-Madrid Approach controls the TMA MADRID, a large terminal area that reaches from the Sierra de Guadarrama in the north to La Mancha in the south and up to FL245. Barajas is the main hub of Iberia, Iberia Express, Air Nostrum (Iberia Regional), LEVEL and Air Europa, and the busiest gateway between Europe and Latin America.
+Aproximación de Madrid controla la TMA MADRID, una gran área terminal que va desde la sierra de Guadarrama, al norte, hasta La Mancha, al sur, y hasta FL245. Barajas es el principal centro de conexiones de Iberia, Iberia Express, Air Nostrum (Iberia Regional), LEVEL y Air Europa, y la puerta de entrada más activa entre Europa y Latinoamérica.
 
-### Airspace
-The airspace is the TMA MADRID as published in ENR 2.1 (AIRAC 2610), up to FL245, made of its 26 sectors (TMAD-1 to TMAD-25, TMAD-CV and TMAD-MDR). Each sector has its own floor, from 3000 ft over La Mancha to 9500 ft over the Sierra de Guadarrama; only the CTR MADRID with TMAD-MDR above it reaches down to the surface around Barajas, Getafe and Cuatro Vientos. **An aircraft that descends below the floor of the sector it is in leaves the airspace**, and an arrival that does so is lost. The sector floors are shown on the scope. Below FL195 the TMA is class A and above FL195 it is class C. The transition altitude is 13000 ft, and departures are initially cleared to 13000 ft on all SIDs.
+### Espacio aéreo
+El espacio aéreo es la TMA MADRID tal como se publica en ENR 2.1 (AIRAC 2610), hasta FL245, formada por sus 26 sectores (TMAD-1 a TMAD-25, TMAD-CV y TMAD-MDR). Cada sector tiene su propio límite inferior, desde 3000 ft sobre La Mancha hasta 9500 ft sobre la sierra de Guadarrama; solo la CTR MADRID con TMAD-MDR por encima llega hasta la superficie alrededor de Barajas, Getafe y Cuatro Vientos. **Una aeronave que descienda por debajo del límite inferior del sector en el que se encuentra abandona el espacio aéreo**, y una llegada que lo haga se pierde. Los límites inferiores de los sectores se muestran en la pantalla. Por debajo de FL195 la TMA es de clase A y por encima de FL195 es de clase C. La altitud de transición es 13000 ft y las salidas se autorizan inicialmente a 13000 ft en todas las SID.
 
-The game starts with the arrivals of the first ten minutes already inside the airspace, each on a different STAR and at a different distance; new arrivals then appear on their STAR shortly before the airspace boundary, at least 60 seconds apart. Traffic follows the 2025 average (430,616 movements, about 33 arrivals and 33 departures an hour over an 18-hour day).
+La partida comienza con las llegadas de los primeros diez minutos ya dentro del espacio aéreo, cada una en una STAR distinta y a una distancia distinta; después, las nuevas llegadas aparecen en su STAR poco antes del límite del espacio aéreo, con al menos 60 segundos de separación entre ellas. El tráfico sigue la media de 2025 (430.616 movimientos, unas 33 llegadas y 33 salidas por hora en un día de 18 horas).
 
-### Runway Configurations
-Barajas has four runways arranged as two parallel pairs: 18L/36R and 18R/36L run north-south, and 14L/32R and 14R/32L run north-west to south-east.
+### Configuraciones de pista
+Barajas tiene cuatro pistas dispuestas en dos pares paralelos: la 18L/36R y la 18R/36L van de norte a sur, y la 14L/32R y la 14R/32L van de noroeste a sureste.
 
-- **North configuration (preferential):** arrivals land on 32L and 32R, and departures use 36L and 36R.
-- **South configuration:** arrivals land on 18L and 18R, and departures use 14L and 14R.
+- **Configuración norte (preferente):** las llegadas aterrizan en la 32L y la 32R, y las salidas usan la 36L y la 36R.
+- **Configuración sur:** las llegadas aterrizan en la 18L y la 18R, y las salidas usan la 14L y la 14R.
 
-openScope uses the north configuration unless the wind gives more than 5 kt of tailwind or 20 kt of crosswind on its runways, in which case it uses the south configuration. Traffic is generated for the configuration in use.
+openScope usa la configuración norte salvo que el viento dé más de 5 kt de viento de cola o 20 kt de viento cruzado en sus pistas, en cuyo caso usa la configuración sur. El tráfico se genera para la configuración en uso.
 
-Arrivals are assigned runways by their entry sector: traffic from the **east** lands on 32R (south: 18L), and traffic from the **west** lands on 32L (south: 18R). ILS approaches are available on 32L, 32R, 18L and 18R only.
+A las llegadas se les asigna pista según su sector de entrada: el tráfico del **este** aterriza en la 32R (sur: 18L) y el del **oeste** aterriza en la 32L (sur: 18R). Solo hay aproximaciones ILS disponibles en la 32L, 32R, 18L y 18R.
 
-### Instrument Procedures
-All SIDs are RNAV1 and end at one of the eight TMA exit points: `BARDI`, `CCS`, `ZMR`, `SIE`, `PINAR`, `RBO`, `NANDO` and `VTB`. Each runway has its own set of procedures, identified by the last letter (for example `SIE6L` from 36L or `SIE3W` from 36R). Aircraft on the heavy-aircraft list published in the AIP must use the `X` SIDs from 36L.
+### Procedimientos de instrumentos
+Todas las SID son RNAV1 y terminan en uno de los ocho puntos de salida de la TMA: `BARDI`, `CCS`, `ZMR`, `SIE`, `PINAR`, `RBO`, `NANDO` y `VTB`. Cada pista tiene su propio conjunto de procedimientos, identificados por la última letra (por ejemplo `SIE6L` desde la 36L o `SIE3W` desde la 36R). Las aeronaves de la lista de aeronaves pesadas publicada en el AIP deben usar las SID `X` desde la 36L.
 
-STARs are grouped by configuration:
+Las STAR se agrupan por configuración:
 
-- **South configuration:** `A` STARs (`MORAL7A`, `NONTU3A`, `RIDAV3A`, `SOTUK7A`, `TLD7A`, `ZMR5A`) end at `RILKO`, while `B`/`E` STARs (`ADUXO7B`, `BANEV3B`, `PRADO8E`, `TERSA7E`, `VILLA7E`) end at `LULER`.
-- **North configuration:** `C` STARs (`MORAL6C`, `NONTU5C`, `RIDAV5C`, `SOTUK5C`, `TLD4C`, `ZMR6C`) end at `FAFEQ`, while `D`/`Z` STARs (`ADUXO3D`, `BANEV5D`, `PRADO4D`, `TERSA4Z`, `VILLA4D`) end at `RUDBI`.
+- **Configuración sur:** las STAR `A` (`MORAL7A`, `NONTU3A`, `RIDAV3A`, `SOTUK7A`, `TLD7A`, `ZMR5A`) terminan en `RILKO`, mientras que las STAR `B`/`E` (`ADUXO7B`, `BANEV3B`, `PRADO8E`, `TERSA7E`, `VILLA7E`) terminan en `LULER`.
+- **Configuración norte:** las STAR `C` (`MORAL6C`, `NONTU5C`, `RIDAV5C`, `SOTUK5C`, `TLD4C`, `ZMR6C`) terminan en `FAFEQ`, mientras que las STAR `D`/`Z` (`ADUXO3D`, `BANEV5D`, `PRADO4D`, `TERSA4Z`, `VILLA4D`) terminan en `RUDBI`.
 
-From the last fix of the STAR, aircraft must be vectored to the ILS.
+Desde el último fijo de la STAR, las aeronaves deben vectorizarse al ILS.
 
-### Ground Operations
-Taxi times from the terminals to the holding points are long: about 10 minutes to 36L, 8 minutes to 36R, 7 minutes to 14L and 9 minutes to 14R (approximate unimpeded times, which vary from flight to flight).
+### Operaciones en tierra
+Los tiempos de rodaje desde las terminales hasta los puntos de espera son largos: unos 10 minutos a la 36L, 8 minutos a la 36R, 7 minutos a la 14L y 9 minutos a la 14R (tiempos aproximados sin demoras, que varían de un vuelo a otro).
 
-### Terrain
-The Sierra de Guadarrama rises to 7970 ft about 25 nm north-west of the airport, and the terrain north of Madrid is above 3000 ft. Minimum vectoring altitudes in openScope are 4000 ft around the airport and up to 9000 ft over the mountains.
+### Terreno
+La sierra de Guadarrama se alza hasta 7970 ft a unas 25 nm al noroeste del aeropuerto, y el terreno al norte de Madrid supera los 3000 ft. Las altitudes mínimas de vectorización en openScope son 4000 ft alrededor del aeropuerto y hasta 9000 ft sobre las montañas.
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### LEMD (Primary Airport)
-Adolfo Suárez Madrid-Barajas Airport
-68.2 million passengers (2025)
+#### LEMD (aeropuerto principal)
+Aeropuerto Adolfo Suárez Madrid-Barajas
+68,2 millones de pasajeros (2025)
 
-Madrid-Barajas is Spain's largest airport, located 13 km north-east of the city centre at an elevation of 1998 ft. Its four runways are among the longest in Europe; 18R/36L is 4179 m long.
+Madrid-Barajas es el mayor aeropuerto de España, situado a 13 km al noreste del centro de la ciudad, a una elevación de 1998 ft. Sus cuatro pistas están entre las más largas de Europa; la 18R/36L mide 4179 m.
 
 #### LETO
-Torrejón Air Base
-5nm to the east of LEMD
+Base Aérea de Torrejón
+5 nm al este de LEMD
 
-A military air base of the Spanish Air and Space Force, also used by government and state flights.
+Una base aérea militar del Ejército del Aire y del Espacio, utilizada también por vuelos gubernamentales y de Estado.
 
 #### LEGT
-Getafe Air Base
-14nm to the south-west of LEMD
+Base Aérea de Getafe
+14 nm al suroeste de LEMD
 
-A military air base and Airbus Defence and Space plant, where A400M and A330 MRTT aircraft can often be seen.
+Una base aérea militar y planta de Airbus Defence and Space, donde con frecuencia pueden verse aviones A400M y A330 MRTT.
 
 #### LECU
-Madrid-Cuatro Vientos Airport
-12nm to the south-west of LEMD
+Aeropuerto de Madrid-Cuatro Vientos
+12 nm al suroeste de LEMD
 
-The main general aviation and flight training airfield of Madrid.
+El principal aeródromo de aviación general e instrucción de vuelo de Madrid.
 
-### Deviations from Reality
-- Course-to-altitude (CA) and heading-to-intercept (VI) legs at the start of the SIDs are not modelled. Aircraft fly directly to the first fix once airborne.
-- The RNP APCH and RNP AR approaches are not modelled, so arriving aircraft must be vectored to the ILS.
-- Arcs in the TMA sector limits are drawn as straight segments every 2 degrees, and terrain is only modelled inside the TMA.
-- Terrain contours are generated from the AWS Terrain Tiles (derived from SRTM and other public-domain elevation data) and are approximate. Minimum vectoring altitudes are computed from them and do not reproduce the published MVA chart.
-- In the south configuration, departures to `BARDI`, `CCS`, `ZMR` and `SIE` use 14R and the others use 14L.
+### Diferencias con la realidad
+- Los tramos de rumbo hasta altitud (CA) y de rumbo para interceptar (VI) al inicio de las SID no se modelan. Las aeronaves vuelan directamente al primer fijo una vez en el aire.
+- Las aproximaciones RNP APCH y RNP AR no se modelan, por lo que las aeronaves en llegada deben vectorizarse al ILS.
+- Los arcos de los límites de los sectores de la TMA se dibujan como segmentos rectos cada 2 grados, y el terreno solo se modela dentro de la TMA.
+- Las curvas de nivel del terreno se generan a partir de los AWS Terrain Tiles (derivados de SRTM y otros datos de elevación de dominio público) y son aproximadas. Las altitudes mínimas de vectorización (MVA) se calculan a partir de ellas y no reproducen la carta MVA publicada.
+- En la configuración sur, las salidas a `BARDI`, `CCS`, `ZMR` y `SIE` usan la 14R y las demás usan la 14L.
 
-### Additional Resources
+### Recursos adicionales
 ENAIRE AIP España, AD 2-LEMD (https://aip.enaire.es/AIP/#LEMD)

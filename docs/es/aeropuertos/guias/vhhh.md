@@ -1,48 +1,48 @@
-### About this facility
-Hong Kong Approach (Civil Aviation Department), Hong Kong
+### Sobre esta instalación
+Hong Kong Approach (Departamento de Aviación Civil), Hong Kong
 
-Hong Kong Approach controls the arrivals and departures of Hong Kong International Airport (Chek Lap Kok), the hub of Cathay Pacific and one of the busiest cargo airports in the world. Arrivals come from the east (ABBEY), the south-east (BETTY) and the south-west (CANTO and SIERA): the airspace of mainland China lies a few miles to the north and west.
+Hong Kong Approach controla las llegadas y salidas del Aeropuerto Internacional de Hong Kong (Chek Lap Kok), base de Cathay Pacific y uno de los aeropuertos de carga más concurridos del mundo. Las llegadas proceden del este (ABBEY), del sudeste (BETTY) y del suroeste (CANTO y SIERA): el espacio aéreo de la China continental queda a pocas millas al norte y al oeste.
 
-### Airspace
-The airspace is the HONG KONG TMA as published in ENR 2.1 (amendment effective 24 DEC 2026): from 2000 ft within 50 NM of BIGEX and from 8000 ft beyond, up to FL250 in the game. The HONG KONG CTR of AD 2.17 goes from the surface to 9000 ft. **An aircraft that descends below 2000 ft outside the CTR leaves the airspace.** The transition altitude is 9000 ft; departures are initially cleared to 5000 ft.
+### Espacio aéreo
+El espacio aéreo es la TMA DE HONG KONG tal como se publica en ENR 2.1 (enmienda con efecto el 24 DIC 2026): desde 2000 ft dentro de 50 NM de BIGEX y desde 8000 ft más allá, hasta FL250 en el juego. La CTR DE HONG KONG de AD 2.17 va desde la superficie hasta 9000 ft. **Una aeronave que descienda por debajo de 2000 ft fuera de la CTR abandona el espacio aéreo.** La altitud de transición es 9000 ft; las salidas se autorizan inicialmente a 5000 ft.
 
-The northern edge of the TMA is the Hong Kong/Guangzhou FIR boundary, very close to the airport: departures to the north (BEKOL) climb to FL157 before they cross it.
+El borde norte de la TMA es el límite de las FIR de Hong Kong/Guangzhou, muy cerca del aeropuerto: las salidas hacia el norte (BEKOL) ascienden a FL157 antes de cruzarlo.
 
-### Runway Configurations
-Hong Kong has three parallel runways of 3800 m: the north runway 07L/25R, the centre runway 07C/25C and the south runway 07R/25L.
+### Configuraciones de pista
+Hong Kong tiene tres pistas paralelas de 3800 m: la pista norte 07L/25R, la pista central 07C/25C y la pista sur 07R/25L.
 
-- **East configuration (preferred):** arrivals land on 07L and departures use 07C. RWY 07 is used whenever the tailwind is 5 kt or less.
-- **West configuration:** arrivals land on 25R and departures use 25C.
+- **Configuración este (preferente):** las llegadas aterrizan en la 07L y las salidas usan la 07C. La RWY 07 se usa siempre que el viento en cola sea de 5 kt o menos.
+- **Configuración oeste:** las llegadas aterrizan en la 25R y las salidas usan la 25C.
 
-openScope chooses the configuration from the wind. ILS approaches are available on all six runway ends (CAT I on 25R, CAT II on 07C, 07R and 25L, CAT III on 07L and 25C).
+openScope elige la configuración según el viento. Hay aproximaciones ILS en los seis extremos de pista (CAT I en la 25R, CAT II en la 07C, 07R y 25L, CAT III en la 07L y 25C).
 
-### Instrument Procedures
-All SIDs and STARs are RNAV 1 / RNP 1.
+### Procedimientos de instrumentos
+Todas las SID y STAR son RNAV 1 / RNP 1.
 
-- **SIDs:** `C` from 07C (they turn south over the West Lamma Channel via RAMEN) and `D` from 25C (they turn south-west over the sea via VANPU). Exits: BEKOL (north), DALOL and LEKEN (east), PECAN (south).
-- **STARs:** `A` (runways 07) end at LIMES, south-west of the airport, at 3000-6000 ft; `B` (runways 25) end at RIVMI, east of the airport, at 4500-6000 ft. From there aircraft are vectored to the ILS, as in reality. `SIERA7C`/`7D` are the variants via BORDA and ROCCA.
-- **RNAV (GNSS) STARs:** `E` to RIDGO (runway 07R) and `G` to LUDLA (runways 25, start of the RNP approaches).
+- **SID:** `C` desde la 07C (giran al sur sobre el canal de West Lamma vía RAMEN) y `D` desde la 25C (giran al suroeste sobre el mar vía VANPU). Salidas: BEKOL (norte), DALOL y LEKEN (este), PECAN (sur).
+- **STAR:** `A` (pistas 07) terminan en LIMES, al suroeste del aeropuerto, a 3000-6000 ft; `B` (pistas 25) terminan en RIVMI, al este del aeropuerto, a 4500-6000 ft. Desde allí se vectoriza a las aeronaves al ILS, como en la realidad. `SIERA7C`/`7D` son las variantes vía BORDA y ROCCA.
+- **STAR RNAV (GNSS):** `E` a RIDGO (pista 07R) y `G` a LUDLA (pistas 25, inicio de las aproximaciones RNP).
 
-### Ground Operations
-Taxi times are approximate: about 7 to 8 minutes to the north and centre runways, 9 minutes to the south runway.
+### Operaciones en tierra
+Los tiempos de rodaje son aproximados: unos 7 a 8 minutos hasta las pistas norte y central, 9 minutos hasta la pista sur.
 
-### Terrain
-The airport lies on reclaimed land north of Lantau Island, at an elevation of 28 ft. The terrain around it is high and close: Lantau Peak (3064 ft) is 4 NM south of the runways and Tai Mo Shan (3140 ft) 12 NM to the east. Watch the minimum altitudes when vectoring to the ILS.
+### Terreno
+El aeropuerto está sobre terreno ganado al mar al norte de la isla de Lantau, a una elevación de 28 ft. El terreno que lo rodea es alto y cercano: el pico Lantau (3064 ft) está a 4 NM al sur de las pistas y el Tai Mo Shan (3140 ft) a 12 NM al este. Vigila las altitudes mínimas al vectorizar al ILS.
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### VHHH (Primary Airport)
-Hong Kong International Airport
+#### VHHH (aeropuerto principal)
+Aeropuerto Internacional de Hong Kong
 
-Located 25 km west of the Central District of Hong Kong Island, at an elevation of 28 ft.
+Situado a 25 km al oeste del distrito Central de la isla de Hong Kong, a una elevación de 28 ft.
 
-### Deviations from Reality
-- The TMA covers the whole north of the Hong Kong FIR; it is cut at 80 NM from BIGEX and at FL250. Its northern edge, the FIR boundary, is not published as coordinates: it is approximated with the vertices of the CTR and the uncontrolled reporting areas and, further away, 3 NM off the coast.
-- AD 2.19 gives the ILS of 07L and 25C as "CAT III" without a subcategory; they are modelled as CAT IIIA.
-- Only the SIDs of the centre runway are modelled. The `T` SIDs of 07C (three-runway operations), the radius-to-fix SIDs `X`/`Y`/`Z` and the SIDs of the north and south runways are not.
-- The south runway is not used by the spawn patterns (it is on standby for much of the night in reality).
-- Macao, Shenzhen and Zhuhai, and their traffic, are not modelled.
-- Taxi times and the split of the traffic between routes and airlines are estimates.
+### Diferencias con la realidad
+- La TMA cubre todo el norte de la FIR de Hong Kong; se corta a 80 NM de BIGEX y en FL250. Su borde norte, el límite de la FIR, no se publica como coordenadas: se aproxima con los vértices de la CTR y de las áreas de notificación no controladas y, más lejos, a 3 NM de la costa.
+- AD 2.19 da el ILS de la 07L y de la 25C como "CAT III" sin subcategoría; se modelan como CAT IIIA.
+- Solo se modelan las SID de la pista central. No se modelan las SID `T` de la 07C (operaciones con tres pistas), las SID de radio a fijo `X`/`Y`/`Z` ni las SID de las pistas norte y sur.
+- Los patrones de aparición no usan la pista sur (en la realidad está en reserva durante buena parte de la noche).
+- No se modelan Macao, Shenzhen ni Zhuhai, ni su tráfico.
+- Los tiempos de rodaje y el reparto del tráfico entre rutas y aerolíneas son estimaciones.
 
-### Additional Resources
-Civil Aviation Department, eAIP Hong Kong, AD 2 VHHH and the SID/STAR charts (https://www.ais.gov.hk/). The charts are images: the procedures were transcribed from the coding tables on their back page.
+### Recursos adicionales
+Departamento de Aviación Civil, eAIP de Hong Kong, AD 2 VHHH y las cartas SID/STAR (https://www.ais.gov.hk/). Las cartas son imágenes: los procedimientos se transcribieron de las tablas de codificación de su página trasera.

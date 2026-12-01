@@ -1,49 +1,45 @@
-# Airport File Standards
+# Estándares de los archivos de aeropuerto
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+## Visión general
 
-## Overview
+Este documento es una lista de comprobación para quienes contribuyen con aeropuertos, para asegurar que su archivo está «a la altura». Hay dos niveles de aeropuerto: `Standard` y `Premium`; este último se reserva para nuestros aeropuertos más impecables, completos, realistas y bien documentados. Para que un aeropuerto nuevo se fusione, debe cumplir como mínimo todas las especificaciones `Standard` de la sección siguiente. Si no cumple estos requisitos, necesitará trabajo adicional antes de fusionarse. A menudo hace falta un equipo de personas para completar un aeropuerto, por la gran variedad de tareas que implica.
 
-This document serves as a checklist for airport contributors to review to ensure their airport file is "up to snuff". There are two levels of airports: `Standard` and `Premium`, the latter designator being used only for our most pristine, complete, realistic, and well-documented airports. In order for a new airport to be merged, it must at least meet all the `Standard` specifications listed in the section below. If it does not meet these requirements, it will require extra work before being merged. It will often require a team of people to complete work on an airport, because of the wide variety of tasks to complete.
-
-If you ever need help working on an airport, the best place to go is the [openScope Slack](https://openscopeatc.slack.com) ([click here if you need an invite](https://join.slack.com/t/openscopeatc/shared_invite/zt-g9wq2mch-B7Z9IltlgxgCBC2dBYPjiw)). There is always somebody available, and many who will be glad to walk you through anything you may need help with.
-
-If you have not contributed before, please note that we will need to add you to the organization so you can keep your branch _directly_ on the openScope repository. We do all branching and pull requests internally like this, instead of using forks. Join slack and request to be invited to the openScope team by `@erikquinn`.
+> **Nota del fork:** si necesitas ayuda con un aeropuerto, [abre una issue](https://github.com/jossseluuu/openScope/issues/new/choose) con la plantilla de aeropuerto. Las contribuciones se hacen con un fork y una pull request contra `main`, sin pedir acceso a ninguna organización: ver [CONTRIBUTING.md](https://github.com/jossseluuu/openScope/blob/main/CONTRIBUTING.md). Las referencias de este documento al Slack y a la organización de openScope son del proyecto original y no se aplican aquí.
 
 ---
 
-## Standard Requirements
+## Requisitos estándar
 
-### Terrain GeoJSON File
+### Archivo GeoJSON de terreno
 
-Even if it is empty, a terrain file must be included as part of the pull request. We ask that the qGIS files used in the generation of the terrain GeoJSON file also be uploaded to the [openscope/airport-modeling](https://github.com/openscope/airport-modeling) repository. This way, if an airspace boundary is changed, we can regenerate the terrain file in far less time. This takes a long time to generate, and is quite a pain, but there are people on slack who would be happy to do it for you. See the Reference Materials for a step-by-step guide on how to generate terrain using qGIS.
+Aunque esté vacío, hay que incluir un archivo de terreno en la pull request. Pedimos que los archivos de qGIS usados para generar el GeoJSON de terreno se suban también al repositorio [openscope/airport-modeling](https://github.com/openscope/airport-modeling). Así, si cambia un límite del espacio aéreo, podemos regenerar el terreno en mucho menos tiempo. Generarlo lleva mucho tiempo y es bastante engorroso, pero puedes pedir ayuda en una issue. En los materiales de referencia hay una guía paso a paso para generar el terreno con qGIS.
 
-### Polygonal Airspace Boundary
+### Límite poligonal del espacio aéreo
 
-An airspace boundary must be defined with GPS coordinates. Previously, we allowed just a "airspace center" and "airspace radius", but now there must be a defined edge to the airspace.
+El límite del espacio aéreo debe definirse con coordenadas GPS. Antes se admitía solo un «centro del espacio aéreo» y un «radio del espacio aéreo», pero ahora el espacio aéreo debe tener un borde definido.
 
-### All SIDs & STARs
+### Todas las SID y STAR
 
-All procedures for a given airport must be included in the pull request. Not all have to be _used_ for anything, but (to the extent possible) all SIDs and STARs must be present in the file.
+Todos los procedimientos de un aeropuerto deben incluirse en la pull request. No todos tienen que _usarse_ para algo, pero (en la medida de lo posible) todas las SID y STAR deben estar presentes en el archivo.
 
-### Accurate traffic level (and info to back it up)
+### Nivel de tráfico realista (y datos que lo respalden)
 
-The traffic level must be commensurate with real-world levels, with the arrival and departure rates. Airports can be very quiet during some hours, and very busy during others-- therefore, the traffic included in the airport file shall be:
+El nivel de tráfico debe ser acorde con los niveles reales, con sus tasas de llegadas y salidas. Un aeropuerto puede estar muy tranquilo a algunas horas y muy ocupado a otras; por eso, el tráfico incluido en el archivo del aeropuerto será:
 
-- not less than `yearly operations / 8760` (hourly rate averaged over one year)
-- not more than `3x yearly operations / 8760` (hourly rate averaged over one year)
+- no menor que `operaciones anuales / 8760` (tasa horaria media de un año)
+- no mayor que `3x operaciones anuales / 8760` (tasa horaria media de un año)
 
-A reference link shall be provided, validating the yearly traffic count, so the reviewer may confirm that the traffic level is appropriate.
+Debe aportarse un enlace de referencia que confirme el número anual de operaciones, para que quien revise pueda comprobar que el nivel de tráfico es adecuado.
 
-### Base video map
+### Mapa de vídeo base
 
-A "video map" must be provided with all airports. For most US airports, these are easily found by checking with the appropriate ARTCC within VATUSA on VATSIM. In many other countries, however, these are not available to the public. If the originals cannot be obtained, an appropriate and well-thought-out video map must be created. Using qGIS (see reference materials) is the best way to do this. If you need any help with the creation of a video map, feel free to reach out to us on Slack, where someone will be happy to help you out.
+Todos los aeropuertos deben llevar un «mapa de vídeo». Para la mayoría de los aeropuertos de EE. UU. se encuentran fácilmente consultando al ARTCC correspondiente dentro de VATUSA en VATSIM. En muchos otros países, sin embargo, no están a disposición del público. Si no se pueden obtener los originales, hay que crear un mapa de vídeo adecuado y bien pensado. Lo mejor es usar qGIS (ver los materiales de referencia). Si necesitas ayuda para crear un mapa de vídeo, no dudes en preguntar en una issue.
 
-### Spacing
+### Espaciado
 
-To maintain uniformity in all airport files, only single spaces should be used.
+Para mantener la uniformidad en todos los archivos de aeropuerto, solo deben usarse espacios simples.
 
-The _single_ exception to this rule is in the `fixes` section, where all five-and-fewer-character fixes should have their colons aligned, as in the accepted example below:
+La _única_ excepción a esta regla está en la sección `fixes`, donde todos los fijos de cinco caracteres o menos deben tener los dos puntos alineados, como en el ejemplo aceptado siguiente:
 
 ```json
 "CUSBU": ["N47d29.91m0", "W122d19.05m0"],
@@ -60,71 +56,71 @@ The _single_ exception to this rule is in the `fixes` section, where all five-an
 "MARNR": ["N48d02.33m0", "W122d50.99m0"]
 ```
 
-For custom RNAV fixes, such as `_RWY22L05DME`, these shall use single spaces.
+Los fijos RNAV personalizados, como `_RWY22L05DME`, usarán espacios simples.
 
-### Bracket Newlines
+### Saltos de línea en los corchetes
 
-To maintain uniformity in all airport files, please follow the same newline conventions as the example file shown in the Airport Format Document (see Reference Materials.
+Para mantener la uniformidad en todos los archivos de aeropuerto, sigue las mismas convenciones de saltos de línea que el archivo de ejemplo del documento de formato de aeropuerto (ver los materiales de referencia).
 
-### Key order
+### Orden de las claves
 
-To maintain uniformity in all airport files, all keys used in the file must be included in the same order as they appear in the Airport Format Document (see Reference Materials).
+Para mantener la uniformidad en todos los archivos de aeropuerto, todas las claves usadas en el archivo deben aparecer en el mismo orden que en el documento de formato de aeropuerto (ver los materiales de referencia).
 
-- All fixes must be sorted alphabetically.
-- The first object within the `airspace` array must represent the airspace's _outer perimeter_, which encompasses all other airspace sections.
-- All runways should be sorted numerically (then L-C-R) by the primary end
-- All SIDs/STARs must be sorted alphabetically by ID
-- Spawn patterns should be in the exact form described in the Spawn Pattern Format Document (see Reference Materials).
-  - Please note that spawnPatterns must include all keys, even those that are not used.
+- Todos los fijos deben ordenarse alfabéticamente.
+- El primer objeto del array `airspace` debe representar el _perímetro exterior_ del espacio aéreo, que engloba todas las demás secciones.
+- Todas las pistas deben ordenarse numéricamente (y luego L-C-R) por su cabecera principal.
+- Todas las SID/STAR deben ordenarse alfabéticamente por ID.
+- Los spawn patterns deben tener exactamente la forma descrita en el documento de formato de spawn patterns (ver los materiales de referencia).
+  - Ten en cuenta que `spawnPatterns` debe incluir todas las claves, incluso las que no se usen.
 
-### Airport Guide
+### Guía del aeropuerto
 
-An airport guide must also be included as a way of providing some knowledge to users about the position they are controlling. The guide should contain the following pieces of information:
+También hay que incluir una guía del aeropuerto, para dar a los usuarios algo de conocimiento sobre la posición que controlan. La guía debe contener la información siguiente:
 
-- General details of the position (location and annual operations)
-- Extent and structure of the airspace (lateral and vertical limits)
-- Details on the instrument procedures of the primary airport
-- List of positions/sectors of the airspace
-- Some information on the different airports controlled by the position (location, annual operations, type of traffic)
-- Additional resources (relevant documents, videos, files, etc.)
+- Datos generales de la posición (ubicación y operaciones anuales)
+- Extensión y estructura del espacio aéreo (límites laterales y verticales)
+- Detalles de los procedimientos instrumentales del aeropuerto principal
+- Lista de posiciones/sectores del espacio aéreo
+- Información sobre los distintos aeropuertos controlados por la posición (ubicación, operaciones anuales, tipo de tráfico)
+- Recursos adicionales (documentos, vídeos, archivos, etc.)
 
-See reference materials for an example of an airport guide.
-
----
-
-## Requirements for "Premium Airport" Designation
-
-### Airways
-
-Relevant airways, whether they are used by procedures or spawn patterns or not, must be included as a part of the airport submission. This includes:
-
-- All airways within the lateral airspace boundary
-  - Must extend a minimum of 50 miles from the airspace boundary
-- All airways _connected to_ any airway that transits the airspace
-  - Must extend a minimum of 50 miles from the airspace boundary
-
-### Full documentation on facility's airspace
-
-Depending on the country of origin, this can be difficult to obtain or generate. But to the extent possible, documentation must be generated about the general flows of traffic, relevant local procedures and conventions, standard/acceptable/unacceptable routings, agreements with neighboring sectors or facilities, and any other unusual information specific to this facility that a user would need to know in order to run the airspace realistically.
-
-### Airspace and traffic flow diagrams
-
-To go with the written documentation, diagrams should be provided as a visual aid to show the airspace structure, alignment of SID/STARs, arrival and departure corridors (if applicable), airspace sectorization (including what "sector(s)" _we_ are simulating).
-
-### Accurate Airspace Stratification
-
-The airspace in the submitted airport must have the same stratification (aka 'shelving') as the real-world facility. This means that if one section is owned from the SFC-8000, and another section from 4000-8000, they must have separate entries within the `airspace` tag of the airport file. Users will be able to examine the airspace stratification _in-game_ with a button that will toggle on and off the airspace section outlines with altitude ranges indicated within them in text.
-
-### Exceptionally high realism (subjective to local knowledge)
-
-In general, in order to achieve "Premier Airport" status, the airport must be accurate to its real-world counterpart to the maximum degree achievable with the current limitations of the simulator. This requirement is subjective, and may often require that we find individuals who are familiar with the airspace and can verify its authenticity. So while choosing an airport to bring into the level of the "Premium" designation, be sure to choose one where you know we can get feedback from people who control (or fly) in that airspace on a regular basis.
+En los materiales de referencia hay un ejemplo de guía de aeropuerto.
 
 ---
 
-### Further Reference Materials
+## Requisitos para la designación «Premium Airport»
 
-- [Terrain Generation Document](terreno.md)
-- [qGIS (for GPS-referenced modeling)](http://www.qgis.org/en/site/)
-- [Airport Format Document](formato-aeropuerto.md)
-- [Spawn Pattern Format Document](spawn-patterns.md)
-- [Example Airport Guide for KSEA](guias/ksea.md)
+### Aerovías
+
+Las aerovías relevantes, se usen o no en procedimientos o spawn patterns, deben incluirse como parte del aeropuerto. Esto incluye:
+
+- Todas las aerovías dentro del límite lateral del espacio aéreo
+  - Deben extenderse un mínimo de 50 millas desde el límite del espacio aéreo
+- Todas las aerovías _conectadas a_ cualquier aerovía que atraviese el espacio aéreo
+  - Deben extenderse un mínimo de 50 millas desde el límite del espacio aéreo
+
+### Documentación completa del espacio aéreo de la instalación
+
+Según el país de origen, esto puede ser difícil de obtener o de generar. Pero, en la medida de lo posible, hay que redactar documentación sobre los flujos generales de tráfico, los procedimientos y convenciones locales relevantes, las rutas estándar, aceptables e inaceptables, los acuerdos con sectores o instalaciones vecinas y cualquier otra información inusual propia de esta instalación que un usuario necesite para operar el espacio aéreo de forma realista.
+
+### Diagramas del espacio aéreo y de los flujos de tráfico
+
+Junto con la documentación escrita, deben aportarse diagramas como ayuda visual que muestren la estructura del espacio aéreo, la alineación de las SID/STAR, los corredores de llegada y salida (si procede) y la sectorización del espacio aéreo (incluido qué «sector(es)» simulamos _nosotros_).
+
+### Estratificación precisa del espacio aéreo
+
+El espacio aéreo del aeropuerto presentado debe tener la misma estratificación (también llamada «escalonamiento») que la instalación real. Esto significa que, si una sección pertenece desde SFC hasta 8000 y otra desde 4000 hasta 8000, deben tener entradas separadas dentro de la etiqueta `airspace` del archivo del aeropuerto. Los usuarios podrán examinar la estratificación del espacio aéreo _en el juego_ con un botón que activa y desactiva los contornos de las secciones del espacio aéreo, con los rangos de altitud indicados en texto dentro de ellos.
+
+### Realismo excepcionalmente alto (sujeto al conocimiento local)
+
+En general, para alcanzar la categoría «Premier Airport», el aeropuerto debe ser fiel a su contraparte real en el máximo grado posible dentro de las limitaciones actuales del simulador. Este requisito es subjetivo y a menudo exigirá encontrar a personas que conozcan el espacio aéreo y puedan verificar su autenticidad. Por eso, al elegir un aeropuerto para llevarlo al nivel «Premium», elige uno del que sepas que podemos obtener opinión de personas que controlan (o vuelan) en ese espacio aéreo de forma habitual.
+
+---
+
+### Materiales de referencia adicionales
+
+- [Documento de generación de terreno](terreno.md)
+- [qGIS (para modelado con referencia GPS)](http://www.qgis.org/en/site/)
+- [Documento de formato de aeropuerto](formato-aeropuerto.md)
+- [Documento de formato de spawn patterns](spawn-patterns.md)
+- [Ejemplo de guía de aeropuerto para KSEA](guias/ksea.md)

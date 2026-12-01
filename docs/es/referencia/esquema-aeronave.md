@@ -6,7 +6,7 @@ Cada tipo de aeronave es un archivo `assets/aircraft/<tipo>.json`. Guía: [Forma
 
 ## Raíz
 
-Escrito a partir de lo que leen AircraftTypeDefinitionModel y AircraftModel. Ver docs/motor/formato-aeronave.md.
+Escrito a partir de lo que leen AircraftTypeDefinitionModel y AircraftModel. Ver docs/en/motor/formato-aeronave.md.
 
 | Propiedad | Obligatoria | Tipo | Límites | Descripción |
 |---|---|---|---|---|

@@ -1,16 +1,16 @@
-### About this facility
-Oslo TMA, Røyken, Norway
-237,618 annual operations in 2016 (Reported by Avinor)
+### Acerca de esta instalación
+TMA de Oslo, Røyken, Noruega
+237.618 operaciones anuales en 2016 (según Avinor)
 
-The Oslo TMA is one of three sectors of the Oslo Kontrollsentral (ATCC), responsible for all airspace in Eastern Norway. The Oslo ATCC is located 30km from Oslo and 65km Southwest of Oslo Gardemoen Airport (ENGM).
+La TMA de Oslo es uno de los tres sectores del Centro de Control de Oslo (Oslo Kontrollsentral, ATCC), responsable de todo el espacio aéreo del este de Noruega. El ATCC de Oslo está situado a 30 km de Oslo y a 65 km al suroeste del aeropuerto de Oslo-Gardermoen (ENGM).
 
-### Airspace
-The Oslo TMA consists of Class C airspace (equivalent to American class B airspace) which covers a large area on top of Akershus County and the Oslo metropolitan area up to FL215. It also includes a small shelf to the South with a floor of FL115; below this, the airspace is ceded to the Tarris TMA.
+### Espacio aéreo
+La TMA de Oslo consiste en espacio aéreo de clase C (equivalente al espacio aéreo de clase B estadounidense) que cubre una gran área sobre el condado de Akershus y el área metropolitana de Oslo hasta FL215. También incluye una pequeña plataforma al sur con límite inferior en FL115; por debajo de ella, el espacio aéreo se cede a la TMA de Tarris.
 
-### Instrument Procedures
-The procedures are quite modern for a European airport. All SIDs and STARs are RNAV and include both altitude and speed restrictions, although descent clearances are given by ATC. Oslo was also the first airport in the world to adopt a point merge system, minimizing conflicts between departing and arriving aircraft as well as reducing fuel consumption. Once within the point merge arches, aircraft can be given shortucts or vectors to join the ILS approach.
+### Procedimientos de vuelo por instrumentos
+Los procedimientos son bastante modernos para un aeropuerto europeo. Todas las SID y STAR son RNAV e incluyen restricciones de altitud y velocidad, aunque las autorizaciones de descenso las da el ATC. Oslo fue además el primer aeropuerto del mundo en adoptar un sistema de point merge, que minimiza los conflictos entre aeronaves en salida y en llegada y reduce el consumo de combustible. Una vez dentro de los arcos del point merge, se pueden dar a las aeronaves atajos o vectores para incorporarse a la aproximación ILS.
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 D - Director    (default)
 F - Final       (unavailable)
@@ -18,35 +18,35 @@ E - East Radar  (unavailable)
 W - West Radar  (unavailable)
 ```
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### ENGM (Primary Airport)
-Oslo Gardermoen Airport  
-237,618 annual operations
+#### ENGM (aeropuerto principal)
+Aeropuerto de Oslo-Gardermoen  
+237.618 operaciones anuales
 
-Located 35km Northeast of Oslo, Gardermoen is the main international airport in Norway and the second busiest in Scandinavia. The airport has two parallel runways (01-19) used simultaneously; usually 01L is used for departures while 01R is used for arrivals.
+Situado a 35 km al noreste de Oslo, Gardermoen es el principal aeropuerto internacional de Noruega y el segundo más transitado de Escandinavia. El aeropuerto tiene dos pistas paralelas (01-19) que se utilizan simultáneamente; normalmente la 01L se usa para salidas y la 01R para llegadas.
 
 #### ENTO
-Torp Sandefjord Airport  
-42,139 annual operations  
-66.1nm South of ENGM
+Aeropuerto de Torp Sandefjord  
+42.139 operaciones anuales  
+66,1 nm al sur de ENGM
 
-Torp Airport is a low-cost hub for airlines flying into Oslo, controlled by the Farris TMA. Despite being 110km South of Oslo, airlines such as Ryanair and Wizz Air insisted the airport be renamed "Oslo Torp Airport". This caused some controversy so the airport authorities decided to market the airport as "Torp Sandefjord Lufthavn", since it is located just 7km from Sandefjord.
+El aeropuerto de Torp es un centro de operaciones de bajo coste para las aerolíneas que vuelan a Oslo, controlado por la TMA de Farris. A pesar de estar a 110 km al sur de Oslo, aerolíneas como Ryanair y Wizz Air insistieron en que el aeropuerto se renombrara «Oslo Torp Airport». Esto causó cierta polémica, por lo que las autoridades aeroportuarias decidieron comercializar el aeropuerto como «Torp Sandefjord Lufthavn», ya que se encuentra a solo 7 km de Sandefjord.
 
-#### ENRY (Military)
-Rygge Air Station  
-22,056 annual operations  
-50.4nm South of ENGM
+#### ENRY (militar)
+Base aérea de Rygge  
+22.056 operaciones anuales  
+50,4 nm al sur de ENGM
 
-Previously an international airport serving some low-cost airlines, Rygge Moss Airport was renamed to Rygge Air Station after it shut down to all civilian traffic on 1 November 2016. The airfield is now operated exclusively by the Royal Norwegian Air Force and controlled by the Farris TMA.
+Anteriormente un aeropuerto internacional que daba servicio a algunas aerolíneas de bajo coste, el aeropuerto de Rygge Moss pasó a llamarse Base aérea de Rygge tras cerrarse a todo el tráfico civil el 1 de noviembre de 2016. El aeródromo es ahora operado exclusivamente por la Real Fuerza Aérea Noruega y controlado por la TMA de Farris.
 
 #### ENKJ
-Kjeller Airport  
-Unknown annual operations  
-14.1nm South of ENGM
+Aeropuerto de Kjeller  
+Operaciones anuales desconocidas  
+14,1 nm al sur de ENGM
 
-Kjeller Airport became the first in Norway when it was established in 1912 to serve the Norwegian Army Air Service. Today it is a small airport used primarily for general aviation and military operations.
+El aeropuerto de Kjeller fue el primero de Noruega cuando se estableció en 1912 para dar servicio al Servicio Aéreo del Ejército noruego. Hoy es un pequeño aeropuerto utilizado principalmente para aviación general y operaciones militares.
 
-### Additional Resources
-<a href="https://ais.avinor.no/AIP/Latest/aip/ad/engm/engm_en.html" target="_blank">ENGM Charts</a>
-<a href="http://vatsim-scandinavia.org/wp-content/uploads/2017/01/LOPOsloTMA.pdf" target="_blank">VATSIM SOP</a>
+### Recursos adicionales
+<a href="https://ais.avinor.no/AIP/Latest/aip/ad/engm/engm_en.html" target="_blank">Cartas de ENGM</a>
+<a href="http://vatsim-scandinavia.org/wp-content/uploads/2017/01/LOPOsloTMA.pdf" target="_blank">SOP de VATSIM</a>

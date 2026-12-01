@@ -1,14 +1,14 @@
-### About Ottawa
-Ottawa Macdonald–Cartier International Airport is an international airport in Ontario, Canada.
-It's owned by the government of Canada and opened for civillian traffic in the 1950s.
+### Sobre Ottawa
+El Aeropuerto Internacional de Ottawa Macdonald–Cartier es un aeropuerto internacional de Ontario, Canadá.
+Es propiedad del Gobierno de Canadá y se abrió al tráfico civil en la década de 1950.
 
-### Statistics
-4,743,091 passengers in 2015-2016  
-153,347 aircraft movement in 2015-2016
+### Estadísticas
+4.743.091 pasajeros en 2015-2016  
+153.347 movimientos de aeronaves en 2015-2016
 
-### Positions
+### Posiciones
 
-|Callsign             | Frequency  | Remarks
+|Indicativo           | Frecuencia | Observaciones
 |---------------------|:----------:|:---------------------------------------------:|
 |"OTTAWA DELIVERY"    | 119.400MHz |                                               |
 |"OTTAWA GROUND"      | 121.900MHz |                                               |
@@ -16,142 +16,142 @@ It's owned by the government of Canada and opened for civillian traffic in the 1
 |                     |            |                                               |
 |"OTTAWA ARRIVALS"    | 119.200MHz |                                               |
 |"OTTAWA DEPARTURES"  | 118.700MHz |                                               |
-|"OTTAWA TERMINAL"    | 127.700MHz | Rarely used                                   |
+|"OTTAWA TERMINAL"    | 127.700MHz | Rara vez usada                                |
 |                     |            |                                               |
 |"OTTAWA ATIS"        | 121.150MHz |                                               |
-|"OTTAWA ATIS"        | 132.950MHz | French ATIS                                   |
+|"OTTAWA ATIS"        | 132.950MHz | ATIS en francés                               |
 
-### About the Ottawa Terminal Control Area
-The airspace boundary around Ottawa is detailed in NAVCanada's Designated Airspace Handbook. There are two main radar positions, Ottawa Departure and Ottawa Arrival.
+### Sobre el área de control terminal de Ottawa
+El límite del espacio aéreo alrededor de Ottawa se detalla en el Designated Airspace Handbook de NAV CANADA. Hay dos posiciones de radar principales, Ottawa Departure y Ottawa Arrival.
 
-Use <a href="https://bit.ly/openscopeCYOW" target="_blank">this map</a> to see the different areas of Ottawa's Airpsace.
+Usa <a href="https://bit.ly/openscopeCYOW" target="_blank">este mapa</a> para ver las distintas áreas del espacio aéreo de Ottawa.
 
-### Instrument Procedures
-##### Departures
-The only departure Ottawa has is the Ottawa 4 departure, which is a vector departure. When cleared for the Ottawa Four departure, pilots should climb to an altitude of 3000' on runway heading.
+### Procedimientos instrumentales
+##### Salidas
+La única salida de Ottawa es la Ottawa 4, que es una salida por vectores. Al ser autorizados a la salida Ottawa Four, los pilotos deben ascender a una altitud de 3000' con rumbo de pista.
 
-The Ottawa Four for runway 14 states that there should be no left turn below 1000'.
+La Ottawa Four de la pista 14 establece que no debe haber viraje a la izquierda por debajo de 1000'.
 
-##### Arrivals
-Montreal Centre will assign STARs to aircraft and will give initial descent instructions.
+##### Llegadas
+Montreal Centre asignará las STAR a las aeronaves y dará las instrucciones iniciales de descenso.
 
-Ottawa Arrivals is responsible for the following:
-* issuing further descent clearances;
-* clearing aircraft onto a final approach, ILS, RNAV, Visual or LOC;
-* ensuring aircraft have sufficient spacing between them.
+Ottawa Arrivals es responsable de lo siguiente:
+* emitir las siguientes autorizaciones de descenso;
+* autorizar a las aeronaves a la aproximación final, ILS, RNAV, visual o LOC;
+* asegurar que las aeronaves mantengan separación suficiente entre sí.
 
-The various advised altitude restrictions can be found on charts. Charts are available for free from <a href="https://www.czul.ca/charts" target="_blank">VATCAN's Montreal FIR</a>
+Las distintas restricciones de altitud recomendadas se encuentran en las cartas. Las cartas están disponibles gratuitamente en <a href="https://www.czul.ca/charts" target="_blank">la FIR de Montreal de VATCAN</a>
 
-The following fixes are Final Approach Course Fixes, meaning that aircraft can be cleared for an approach after these fixes:
+Los siguientes fijos son fijos de rumbo de aproximación final, es decir, tras ellos se puede autorizar a las aeronaves a la aproximación:
 * TEFLY - RNAV 25
 * RAFNO - RNAV 14
 * TEXEN - ILS 32, RNAV 32
 * VISOL - ILS 07, RNAV 07
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 Ottawa Departures
 Ottawa Arrivals
 ```
 
-### Restricted Airspace
-There are six restricted areas within Ottawa's airspaces.
+### Espacio aéreo restringido
+Hay seis áreas restringidas dentro de los espacios aéreos de Ottawa.
 
 ##### CYR620 Harrington Lake, Quebec
-The airspace within the area bounded by a circle of:
-    1 mile radius centred on
+El espacio aéreo dentro del área delimitada por un círculo de:
+    1 milla de radio centrado en
     N45°33'06.00" W075°55'45.00"
 
-Designated Altitude – Surface to 2000´
-Time of Designation – Continuous
-Operating Procedures – No person shall operate an aircraft, including model aircraft, within the area described unless the flight has been authorized by the User/Controlling Agency
+Altitud designada – Superficie a 2000´
+Horario de designación – Continuo
+Procedimientos operativos – Nadie debe operar una aeronave, incluidos los aeromodelos, dentro del área descrita a menos que el vuelo haya sido autorizado por el usuario/agencia controladora
 
-This restricted airspace is here probably to protect Harrington Lake estate, the summer residence of the Prime Minister of Canada.
+Este espacio aéreo restringido está probablemente para proteger la finca de Harrington Lake, residencia de verano del Primer Ministro de Canadá.
 
 ##### CYR531 Connaught Range, Ontario
-The airspace within the area bounded by a line beginning at:
-    N45°24'00.00" W075°55'00.00" to
-    N45°22'00.00" W075°53'00.00" to
-    N45°21'00.00" W075°55'00.00" to
-    N45°23'00.00" W075°57'00.00" to
+El espacio aéreo dentro del área delimitada por una línea que comienza en:
+    N45°24'00.00" W075°55'00.00" a
+    N45°22'00.00" W075°53'00.00" a
+    N45°21'00.00" W075°55'00.00" a
+    N45°23'00.00" W075°57'00.00" a
     N45°24'00.00" W075°55'00.00"
 
-Designated Altitude – Surface to 1000´
-Time of Designation – Continuous
-Operating Procedures – No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
+Altitud designada – Superficie a 1000´
+Horario de designación – Continuo
+Procedimientos operativos – Nadie debe operar una aeronave dentro del área descrita a menos que el vuelo haya sido autorizado por el usuario/agencia controladora.
 
-Connaught Range is a cadet training centre.
+Connaught Range es un centro de instrucción de cadetes.
 
 ##### CYR508 Hazeldean, Ontario
-The airspace within the area bounded by a circle of:
-    0.4 mile radius centred on
+El espacio aéreo dentro del área delimitada por un círculo de:
+    0,4 millas de radio centrado en
     N45°19'18.00" W075°52'32.00"
 
-Designated Altitude – Surface to 1400´
-Time of Designation – Continuous during daylight
-Operating Procedures – No person shall operate an aircraft within the area described unless the flight has been authorized by the User/Controlling Agency.
+Altitud designada – Superficie a 1400´
+Horario de designación – Continuo durante las horas de luz diurna
+Procedimientos operativos – Nadie debe operar una aeronave dentro del área descrita a menos que el vuelo haya sido autorizado por el usuario/agencia controladora.
 
-Within this airspace is CANMET Complex, a building which hosts many different research facilities.
+Dentro de este espacio aéreo se encuentra el complejo CANMET, un edificio que alberga numerosas instalaciones de investigación.
 
 ##### CYR537 Parliament Hill, Ontario
-The airspace within the area bounded by a circle of:
-    0.35 mile radius centred on
+El espacio aéreo dentro del área delimitada por un círculo de:
+    0,35 millas de radio centrado en
     N45°25'29.00" W075°41'59.00"
 
-Designated Altitude – Surface to 3000´
-Time of Designation – Continuous
-Operating Procedures – No person shall operate an aircraft, including model aircraft, within the area described unless the flight has been authorized by the User/Controlling Agency, except for medical, police and military aircraft on official duty flights and IFR flights.
+Altitud designada – Superficie a 3000´
+Horario de designación – Continuo
+Procedimientos operativos – Nadie debe operar una aeronave, incluidos los aeromodelos, dentro del área descrita a menos que el vuelo haya sido autorizado por el usuario/agencia controladora, salvo las aeronaves médicas, policiales y militares en vuelos oficiales y los vuelos IFR.
 
-Within this area is the Parliament of Canada.
+Dentro de esta área se encuentra el Parlamento de Canadá.
 
 ##### CYR538 Rideau Hall, Ontario
-The airspace within the area bounded by a circle of:
-    0.4 mile radius centred on
+El espacio aéreo dentro del área delimitada por un círculo de:
+    0,4 millas de radio centrado en
     N45°26'38.90" W075°41'17.80"
 
-Designated Altitude – Surface to 3000´
-Time of Designation – Continuous
-Operating Procedures – No person shall operate an aircraft, including model aircraft, within the area described unless the flight has been authorized by the User/Controlling Agency, except for medical, police and military aircraft on official duty flights and IFR flights.
+Altitud designada – Superficie a 3000´
+Horario de designación – Continuo
+Procedimientos operativos – Nadie debe operar una aeronave, incluidos los aeromodelos, dentro del área descrita a menos que el vuelo haya sido autorizado por el usuario/agencia controladora, salvo las aeronaves médicas, policiales y militares en vuelos oficiales y los vuelos IFR.
 
-Rideau Hall is the official residence of the Canadian monarch and/or his/her representative.
+Rideau Hall es la residencia oficial del monarca canadiense y/o de su representante.
 
 ##### CYR536 Dwyer Hill, Ontario
-The airspace within the area bounded by a line beginning at:
-    N45°09'46.00" W075°56'24.00" to
-    N45°07'25.00" W075°53'37.00" to
-    N45°05'16.00" W075°57'09.00" to
-    N45°07'35.00" W075°59'10.00" to
+El espacio aéreo dentro del área delimitada por una línea que comienza en:
+    N45°09'46.00" W075°56'24.00" a
+    N45°07'25.00" W075°53'37.00" a
+    N45°05'16.00" W075°57'09.00" a
+    N45°07'35.00" W075°59'10.00" a
     N45°09'46.00" W075°56'24.00"
 
-Designated Altitude – Surface to 2500´
-Time of Designation – Continuous
-Operating Procedures – No person shall operate an aircraft within the area described
+Altitud designada – Superficie a 2500´
+Horario de designación – Continuo
+Procedimientos operativos – Nadie debe operar una aeronave dentro del área descrita
 
-Located here is a Canadian Forces Training Centre.
+Aquí se encuentra un centro de instrucción de las Fuerzas Canadienses.
 
-### Other aerodromes within the Ottawa TCA
-##### Carp Airport, CYRP
-Carp Airport was built as a relief landing field during World War II. Today it is a popular home base for local general aviation pilots as it is the only place in Ottawa where private hangar space is available.
+### Otros aeródromos dentro de la TCA de Ottawa
+##### Aeropuerto de Carp, CYRP
+El aeropuerto de Carp se construyó como campo de aterrizaje auxiliar durante la Segunda Guerra Mundial. Hoy es una base muy popular entre los pilotos locales de aviación general, ya que es el único lugar de Ottawa donde hay hangares privados disponibles.
 
-Runways:
-  * 10/28, 1,200m, Asphalt
-  * 04/22, 672m, Gravel
+Pistas:
+  * 10/28, 1.200m, asfalto
+  * 04/22, 672m, grava
 
-##### Gatineau-Ottawa Executive Airport, CYND
-Gatineau-Ottawa Executive Airport is a small airport in Gatineau, Quebec. It has customs facilities for international arrivals but has few regularly scheduled commercial flights. It has one runway, 09/27 (1,829m long) made out of Asphalt.
-
-
-### Videomap
-Provided with the videomap is a top down view of the Ottawa's airport layout.
-
-The videomap also contains:
-* Top down view of Carp Airport (CYRP);
-* Top down view of Gatineau-Ottawa Executive Airport (CYND);
-* All restricted airspaces;
-* Ottawa VOR;
-* Extended centrelines.
+##### Aeropuerto Ejecutivo de Gatineau-Ottawa, CYND
+El Aeropuerto Ejecutivo de Gatineau-Ottawa es un pequeño aeropuerto de Gatineau, Quebec. Dispone de instalaciones de aduana para llegadas internacionales, pero tiene pocos vuelos comerciales regulares. Tiene una pista, la 09/27 (1.829m de longitud), de asfalto.
 
 
-### Additional Resources
-<a href="https://www.czul.ca/charts" target="_blank">Ottawa Charts, Montreal FIR (VATCAN)</a>
+### Mapa de vídeo
+El mapa de vídeo incluye una vista cenital de la disposición del aeropuerto de Ottawa.
+
+El mapa de vídeo contiene además:
+* Vista cenital del aeropuerto de Carp (CYRP);
+* Vista cenital del Aeropuerto Ejecutivo de Gatineau-Ottawa (CYND);
+* Todos los espacios aéreos restringidos;
+* El VOR de Ottawa;
+* Prolongaciones del eje de pista.
+
+
+### Recursos adicionales
+<a href="https://www.czul.ca/charts" target="_blank">Cartas de Ottawa, FIR de Montreal (VATCAN)</a>
 <a href="https://www.navcanada.ca/EN/products-and-services/Documents/DAH_Current_EN.pdf" target="_blank">Designated Airspace Handbook</a>

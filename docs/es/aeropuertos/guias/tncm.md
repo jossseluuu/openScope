@@ -1,54 +1,54 @@
-# TNCM - Princess Juliana International Airport
+# TNCM - Aeropuerto Internacional Princesa Juliana
 
-## About TNCM
-Princess Juliana International Airport (IATA: SXM, ICAO: TNCM) is the main airport on the Caribbean island of Saint Martin/Sint Maarten. The airport is located on the Dutch side of the island. It is named after Queen Juliana of the Netherlands, who landed there while still only heir presumptive in 1944. Due to high terrain to the East, arriving aircraft approach the airport from the West, flying low over the famous Maho Beach. The proximity of Maho Beach to the runway has made the airport one of the world's favorite places among planespotters despite the dangers.
+## Sobre TNCM
+El Aeropuerto Internacional Princesa Juliana (IATA: SXM, OACI: TNCM) es el principal aeropuerto de la isla caribeña de San Martín/Sint Maarten. El aeropuerto está en la parte neerlandesa de la isla. Lleva el nombre de la reina Juliana de los Países Bajos, que aterrizó allí en 1944, cuando aún era solo heredera presunta. Debido al terreno elevado al este, las aeronaves que llegan se aproximan al aeropuerto desde el oeste, volando a baja altura sobre la famosa playa de Maho. La proximidad de la playa de Maho a la pista ha convertido al aeropuerto en uno de los lugares favoritos del mundo de los aficionados a observar aviones, pese a los peligros.
 
-## About the Juliana TMA
-The Juliana Terminal Maneuvering Area controls a relatively small area within the San Juan CERAP covering the island of Saint Martin/Sint Maarten as well as some of the surrounding islands up to FL150. The airspace also borders the Piarco FIR to the Southeast.
+## Sobre la TMA de Juliana
+El Área de Maniobras Terminal de Juliana controla una zona relativamente pequeña dentro del CERAP de San Juan que cubre la isla de San Martín/Sint Maarten y algunas de las islas circundantes hasta FL150. El espacio aéreo también limita con la FIR de Piarco al sureste.
 
-## Instrument Procedures
-Due to the high terrain East of Princess Juliana Airport, all departure procedures out of RWY10 instruct aircraft to turn right towards the ocean as soon as practicable to gain some altitude before turning towards their departure waypoints. In order to separate jet aircraft from propeller aircraft, different departure procedures are used for different aircraft types. In general, propeller aircraft fly Southwest after departure (BOPAT2 and MULLT2 departures), allowing jet aircraft to depart without delay to the South (MODOR2 departure). There is just one standard arrival into TNCM, ULUBA1, which takes aircraft from the borders of the TMA onto the VOR Approach for RWY10, although radar vectors are usually given to guide aircraft into Sint Maarten. 
+## Procedimientos de instrumentos
+Debido al terreno elevado al este del Aeropuerto Princesa Juliana, todos los procedimientos de salida de la RWY10 indican a las aeronaves que giren a la derecha hacia el océano en cuanto sea factible para ganar algo de altitud antes de girar hacia sus puntos de recorrido de salida. Para separar las aeronaves a reacción de las de hélice, se usan distintos procedimientos de salida según el tipo de aeronave. En general, las aeronaves de hélice vuelan hacia el suroeste tras el despegue (salidas BOPAT2 y MULLT2), lo que permite que las aeronaves a reacción salgan sin demora hacia el sur (salida MODOR2). Solo hay una llegada normalizada a TNCM, ULUBA1, que lleva a las aeronaves desde los límites de la TMA hasta la aproximación VOR de la RWY10, aunque normalmente se dan vectores radar para guiar a las aeronaves hacia Sint Maarten. 
 
-## Sectors Available in openScope
+## Sectores disponibles en openScope
 
-`Juliana TMA` from the surface up to FL150
+`Juliana TMA` desde la superficie hasta FL150
 
-## Restricted Airspace
-There are two restricted areas within the Juliana TMA, stretching from the French side of Saint Martin to nearby island, Saint-Barthélemy, from the ground up to 2600ft. 
+## Espacio aéreo restringido
+Hay dos áreas restringidas dentro de la TMA de Juliana, que se extienden desde la parte francesa de San Martín hasta la cercana isla de San Bartolomé, desde el suelo hasta 2600 ft. 
 
-## Airports of Interest
+## Aeropuertos de interés
 
 ### TFFG
-Grand Case-Espérance Airport  
-5nm Northast of TNCM  
+Aeropuerto de Grand Case-Espérance  
+5 nm al nordeste de TNCM  
 
-L'Espérance Airport, also known as Grand Case Airport, is a public use airport located in Grand Case, on the French side of Saint Martin. The airport is mainly used for flights to Guadeloupe and Saint Barth, as well as private aircraft. It is the second and smaller airport of Sint Maarten, after Princess Juliana. Due to the short length of the runway, larger aircraft, such as the ATR 72-500, are forced to powerback after lining up on the runway for departure.
+El Aeropuerto de L'Espérance, también conocido como Aeropuerto de Grand Case, es un aeropuerto de uso público situado en Grand Case, en la parte francesa de San Martín. Se usa principalmente para vuelos a Guadalupe y San Bartolomé, así como para aeronaves privadas. Es el segundo aeropuerto, y el más pequeño, de Sint Maarten tras Princesa Juliana. Debido a la poca longitud de la pista, las aeronaves de mayor tamaño, como el ATR 72-500, se ven obligadas a retroceder con empuje (powerback) tras alinearse en la pista para la salida.
 
 ### TQPF
-Clayton J. Lloyd International Airport  
-10nm Northeast of TNCM  
+Aeropuerto Internacional Clayton J. Lloyd  
+10 nm al nordeste de TNCM  
 
-Formerly known as the Anguilla Wallblake Airport, the Clayton J. Lloyd Airport is a small international airport located on the island of Anguilla, a British Overseas Territory in the Caribbean. The airport is located very close to The Valley, the island's capital, and was also a featured airport in one of the Flight Simulator X game demos
+Antes conocido como Aeropuerto de Anguilla-Wallblake, el Aeropuerto Clayton J. Lloyd es un pequeño aeropuerto internacional situado en la isla de Anguila, un territorio británico de ultramar en el Caribe. El aeropuerto está muy cerca de The Valley, la capital de la isla, y también fue un aeropuerto destacado en una de las demos de Flight Simulator X.
 
 ### TFFJ
-Saint Barthélemy Airport  
-17nm Southeast of TNCM  
+Aeropuerto de San Bartolomé  
+17 nm al sudeste de TNCM  
 
-Saint Barthélemy Airport is a public use airport located in the village of St. Jean on the Caribbean island of Saint Barthélemy. The airport is also known as Gustaf III Airport, Rémy de Haenen Airport and St. Jean Airport. The short airstrip is at the base of a gentle slope ending directly on the beach. The arrival descent is extremely steep over the hilltop traffic circle, making it a famous approach within the Flight Simulation community.
+El Aeropuerto de San Bartolomé es un aeropuerto de uso público situado en la localidad de St. Jean, en la isla caribeña de San Bartolomé. El aeropuerto también se conoce como Aeropuerto Gustaf III, Aeropuerto Rémy de Haenen y Aeropuerto de St. Jean. La corta pista está al pie de una suave pendiente que termina directamente en la playa. El descenso de llegada es extremadamente empinado sobre la rotonda de la colina, lo que la convierte en una aproximación famosa en la comunidad de simulación de vuelo.
 
 ### TNCS
-Juancho E. Yrausquin Airport  
-25nm Southwest of TNCM  
+Aeropuerto Juancho E. Yrausquin  
+25 nm al suroeste de TNCM  
 
-The airport, named after the Aruban Minister Juancho Irausquin, has the shortest commercial runway in the world, only 400 meters (1,312 ft) long, flanked on one side by high hills, with cliffs that drop into the sea at both ends. Although the airport is closed to jet traffic, regional airline propeller aircraft are able to land there under waivers from The Netherlands Antilles' Civil Aviation Authority. The most common aircraft to land there are the STOL-capable de Havilland Canada DHC-6 Twin Otter and BN-2 Islander.
+El aeropuerto, que lleva el nombre del ministro arubeño Juancho Irausquin, tiene la pista comercial más corta del mundo, de solo 400 metros (1312 ft), flanqueada a un lado por colinas altas y con acantilados que caen al mar en ambos extremos. Aunque el aeropuerto está cerrado al tráfico de aeronaves a reacción, las aeronaves de hélice de aerolíneas regionales pueden aterrizar allí con exenciones de la Autoridad de Aviación Civil de las Antillas Neerlandesas. Las aeronaves que más aterrizan allí son el de Havilland Canada DHC-6 Twin Otter y el BN-2 Islander, capaces de operar en pistas muy cortas (STOL).
 
 ### TNCE
-F. D. Roosevelt Airport  
-33nm South of TNCM  
+Aeropuerto F. D. Roosevelt  
+33 nm al sur de TNCM  
 
-F. D. Roosevelt Airport is located on the island of Sint Eustatius, Caribbean Netherlands. It was opened as "Golden Rock Airport" in 1946 and subsequently named after Franklin Delano Roosevelt. As of 2012, the only commercial aircraft that serves the island is the DHC-6 Twin Otter, although the runway can accommodate larger turboprop aircraft and some smaller jets.
+El Aeropuerto F. D. Roosevelt está situado en la isla de Sint Eustatius, Caribe Neerlandés. Se inauguró como "Aeropuerto de Golden Rock" en 1946 y posteriormente recibió el nombre de Franklin Delano Roosevelt. En 2012, la única aeronave comercial que servía a la isla era el DHC-6 Twin Otter, aunque la pista puede acoger turbohélices de mayor tamaño y algunas aeronaves a reacción pequeñas.
 
 
-## Additional Resources
-- <a href="http://dc-ansp.org/eAIS/eAIP-Publications/2019-01-31/html/eAIP/DC-AD2.1TNCM-en-GB.html" target="_blank">Dutch Caribbean AIP</a>
-- <a href="https://sanjuan.vatcar.org/website/charts/TNCM/TNCM.pdf" target="_blank">TNCM Charts (San Juan CERAP VATSIM)</a>
+## Recursos adicionales
+- <a href="http://dc-ansp.org/eAIS/eAIP-Publications/2019-01-31/html/eAIP/DC-AD2.1TNCM-en-GB.html" target="_blank">AIP del Caribe Neerlandés</a>
+- <a href="https://sanjuan.vatcar.org/website/charts/TNCM/TNCM.pdf" target="_blank">Cartas de TNCM (CERAP de San Juan, VATSIM)</a>

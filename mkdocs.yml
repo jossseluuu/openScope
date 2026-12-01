@@ -1,19 +1,26 @@
-# Documentación del fork de openScope (docs-as-code).
-# Fuente: docs/. Se publica en https://jossseluuu.github.io/openScope/docs/ (pages.yml) y se copia a la
-# Wiki de GitHub (wiki-sync.yml). Vista previa local: mkdocs serve
-site_name: openScope (fork) — Documentación
+# Documentation of the openScope fork (docs-as-code), in two languages.
+# Sources: docs/en/ (English, default, published at the root) and docs/es/ (Spanish, published under /es/).
+# Both folders have the same tree: a page lives at the same relative path in each language.
+# Published at https://jossseluuu.github.io/openScope/docs/ (pages.yml) and copied to the GitHub Wiki
+# (wiki-sync.yml). Local preview: mkdocs serve
+site_name: openScope (fork) — Documentation
 site_url: https://jossseluuu.github.io/openScope/docs/
-site_description: Simulador de control de tráfico aéreo con controladores automáticos (bots) y aeropuertos españoles actualizados
+site_description: Air traffic control simulator with automated controllers (bots) and airports built from the current AIP
 repo_url: https://github.com/jossseluuu/openScope
 repo_name: jossseluuu/openScope
-edit_uri: edit/main/docs/
+edit_uri: edit/develop/docs/
 docs_dir: docs
 site_dir: site
 strict: true
+exclude_docs: |
+  requirements.txt
 
 theme:
   name: material
-  language: es
+  language: en
+  # brand images: docs/<lang>/images/brand/ (same files in both languages)
+  logo: images/brand/logo.png
+  favicon: images/brand/favicon.png
   features:
     - navigation.sections
     - navigation.indexes
@@ -26,20 +33,102 @@ theme:
       primary: indigo
       toggle:
         icon: material/weather-night
-        name: Modo oscuro
+        name: Dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: indigo
       toggle:
         icon: material/weather-sunny
-        name: Modo claro
+        name: Light mode
 
 plugins:
-  - search:
-      lang: es
+  - search
+  - i18n:
+      docs_structure: folder
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          name: English
+          default: true
+          build: true
+        - locale: es
+          name: Español
+          build: true
+          site_name: openScope (fork) — Documentación
+          site_description: Simulador de control de tráfico aéreo con controladores automáticos (bots) y aeropuertos creados desde el AIP vigente
+          nav_translations:
+            Home: Inicio
+            Player guide: Guía del jugador
+            Commands: Comandos
+            Aircraft commands: Comandos de aeronave
+            Scope commands: Comandos del radar
+            Scoring: Puntuación
+            Emergencies: Emergencias
+            Collision alerts: Alertas de colisión
+            Weather: Meteorología
+            Voice and natural language: Voz y lenguaje natural
+            Copilot: Copiloto
+            Privacy and cookies: Privacidad y cookies
+            Airports: Aeropuertos
+            Build an airport from the AIP: Crear un aeropuerto desde el AIP
+            Airport format: Formato de aeropuerto
+            Standards: Estándares
+            Load list: Lista de carga
+            Spawn patterns: Spawn patterns
+            Spawn pattern methods: Métodos de spawn patterns
+            Terrain: Terreno
+            Validator: Validador
+            Airport guides: Guías de aeropuertos
+            Engine: Motor
+            Architecture: Arquitectura
+            Simulation loop: Bucle de simulación
+            Aircraft: Aeronaves
+            Life of a command: Cadena de un comando
+            Safety nets (STCA, TCAS): Redes de seguridad (STCA, TCAS)
+            Dynamic weather: Meteorología dinámica
+            Operational realism: Realismo operacional
+            Aircraft separation: Separación de aeronaves
+            Aircraft format: Formato de aeronave
+            Airline format: Formato de aerolínea
+            Reference: Referencia
+            Airport schema: Esquema de aeropuerto
+            Aircraft schema: Esquema de aeronave
+            Airline schema: Esquema de aerolínea
+            Specification: Especificación
+            Units and atmosphere: Unidades y atmósfera
+            Separation: Separación
+            Operations: Operaciones
+            Airspace and terrain: Espacio aéreo y terreno
+            Alerts: Alertas
+            Bots: Bots
+            Reasoning model: Modelo de razonamiento
+            Prioritization: Priorización
+            Automation levels: Niveles de automatización
+            Command matrix: Matriz de comandos
+            Bot A: Bot A
+            Bot B: Bot B
+            Bot C: Bot C
+            Bot A parameters: Parámetros del Bot A
+            Evaluation: Evaluación
+            Limitations: Limitaciones
+            Technical information: Información técnica
+            Training: Entrenamiento
+            Glossary: Glosario
+            Development: Desarrollo
+            Testing: Testing
+            CI/CD: CI/CD
+            Writing documentation: Documentar
+            Diagrams: Diagramas
+            Processes: Procesos
+            Git workflow: Flujo de git
+            JSON Schema standards: Estándares de JSON Schema
+            Environments: Entornos
+            Analytics events: Eventos de analítica
+            Decisions (ADR): Decisiones (ADR)
   - git-revision-date-localized:
       type: date
-      locale: es
       fallback_to_build_date: true
       strict: false
 
@@ -49,7 +138,7 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
-      # anclajes como los de GitHub (conservan tildes), para que los enlaces valgan en GitHub, MkDocs y la Wiki
+      # GitHub-style anchors (accents kept), so links work on GitHub, MkDocs and the Wiki
       slugify: !!python/object/apply:pymdownx.slugs.slugify
         kwds:
           case: lower
@@ -70,76 +159,77 @@ validation:
     unrecognized_links: info
 
 nav:
-  - Inicio: index.md
-  - Guía del jugador:
-      - Comandos: guia-jugador/comandos.md
-      - Comandos de aeronave: guia-jugador/comandos-aeronave.md
-      - Comandos del radar: guia-jugador/comandos-radar.md
-      - Puntuación: guia-jugador/puntuacion.md
-      - Emergencias: guia-jugador/emergencias.md
-      - Alertas de colisión: guia-jugador/alertas.md
-      - Meteorología: guia-jugador/meteorologia.md
-      - Voz y lenguaje natural: guia-jugador/voz.md
-      - Copiloto: guia-jugador/copiloto.md
-  - Aeropuertos:
-      - Crear un aeropuerto desde el AIP: aeropuertos/crear-aeropuerto.md
-      - Formato de aeropuerto: aeropuertos/formato-aeropuerto.md
-      - Estándares: aeropuertos/estandares.md
-      - Lista de carga: aeropuertos/lista-de-carga.md
+  - Home: index.md
+  - Player guide:
+      - Commands: guia-jugador/comandos.md
+      - Aircraft commands: guia-jugador/comandos-aeronave.md
+      - Scope commands: guia-jugador/comandos-radar.md
+      - Scoring: guia-jugador/puntuacion.md
+      - Emergencies: guia-jugador/emergencias.md
+      - Collision alerts: guia-jugador/alertas.md
+      - Weather: guia-jugador/meteorologia.md
+      - Voice and natural language: guia-jugador/voz.md
+      - Copilot: guia-jugador/copiloto.md
+      - Privacy and cookies: guia-jugador/privacidad.md
+  - Airports:
+      - Build an airport from the AIP: aeropuertos/crear-aeropuerto.md
+      - Airport format: aeropuertos/formato-aeropuerto.md
+      - Standards: aeropuertos/estandares.md
+      - Load list: aeropuertos/lista-de-carga.md
       - Spawn patterns: aeropuertos/spawn-patterns.md
-      - Métodos de spawn patterns: aeropuertos/spawn-patterns-metodos.md
-      - Terreno: aeropuertos/terreno.md
-      - Validador: aeropuertos/validador.md
-      - Guías de aeropuertos: aeropuertos/guias/airport-guide-directory.md
-  - Motor:
-      - Arquitectura: motor/arquitectura.md
-      - Bucle de simulación: motor/bucle.md
-      - Aeronaves: motor/aeronaves.md
-      - Cadena de un comando: motor/comandos.md
-      - Redes de seguridad (STCA, TCAS): motor/stca-tcas.md
-      - Meteorología dinámica: motor/meteorologia.md
-      - Realismo operacional: motor/realismo.md
-      - Separación de aeronaves: motor/separacion-aeronaves.md
-      - Formato de aeronave: motor/formato-aeronave.md
-      - Formato de aerolínea: motor/formato-aerolinea.md
-  - Referencia:
-      - Esquema de aeropuerto: referencia/esquema-aeropuerto.md
-      - Esquema de aeronave: referencia/esquema-aeronave.md
-      - Esquema de aerolínea: referencia/esquema-aerolinea.md
-  - Especificación:
+      - Spawn pattern methods: aeropuertos/spawn-patterns-metodos.md
+      - Terrain: aeropuertos/terreno.md
+      - Validator: aeropuertos/validador.md
+      - Airport guides: aeropuertos/guias/airport-guide-directory.md
+  - Engine:
+      - Architecture: motor/arquitectura.md
+      - Simulation loop: motor/bucle.md
+      - Aircraft: motor/aeronaves.md
+      - Life of a command: motor/comandos.md
+      - Safety nets (STCA, TCAS): motor/stca-tcas.md
+      - Dynamic weather: motor/meteorologia.md
+      - Operational realism: motor/realismo.md
+      - Aircraft separation: motor/separacion-aeronaves.md
+      - Aircraft format: motor/formato-aeronave.md
+      - Airline format: motor/formato-aerolinea.md
+  - Reference:
+      - Airport schema: referencia/esquema-aeropuerto.md
+      - Aircraft schema: referencia/esquema-aeronave.md
+      - Airline schema: referencia/esquema-aerolinea.md
+  - Specification:
       - especificacion/index.md
-      - Unidades y atmósfera: especificacion/unidades-atmosfera.md
-      - Aeronaves: especificacion/aeronaves.md
-      - Separación: especificacion/separacion.md
-      - Operaciones: especificacion/operaciones.md
-      - Espacio aéreo y terreno: especificacion/espacio-aereo-terreno.md
-      - Puntuación: especificacion/puntuacion.md
-      - Alertas: especificacion/alertas.md
-      - Meteorología: especificacion/meteorologia.md
+      - Units and atmosphere: especificacion/unidades-atmosfera.md
+      - Aircraft: especificacion/aeronaves.md
+      - Separation: especificacion/separacion.md
+      - Operations: especificacion/operaciones.md
+      - Airspace and terrain: especificacion/espacio-aereo-terreno.md
+      - Scoring: especificacion/puntuacion.md
+      - Alerts: especificacion/alertas.md
+      - Weather: especificacion/meteorologia.md
   - Bots:
       - bots/index.md
-      - Arquitectura: bots/arquitectura.md
-      - Modelo de razonamiento: bots/razonamiento.md
-      - Priorización: bots/priorizacion.md
-      - Niveles de automatización: bots/automatizacion.md
-      - Matriz de comandos: bots/matriz-comandos.md
+      - Architecture: bots/arquitectura.md
+      - Reasoning model: bots/razonamiento.md
+      - Prioritization: bots/priorizacion.md
+      - Automation levels: bots/automatizacion.md
+      - Command matrix: bots/matriz-comandos.md
       - Bot A: bots/bot-a.md
       - Bot B: bots/bot-b.md
       - Bot C: bots/bot-c.md
-      - Parámetros del Bot A: bots/parametros.md
-      - Evaluación: bots/evaluacion.md
-      - Limitaciones: bots/limitaciones.md
-      - Información técnica: bots/informacion.md
-      - Entrenamiento: bots/entrenamiento.md
-      - Glosario: bots/glosario.md
-  - Desarrollo:
+      - Bot A parameters: bots/parametros.md
+      - Evaluation: bots/evaluacion.md
+      - Limitations: bots/limitaciones.md
+      - Technical information: bots/informacion.md
+      - Training: bots/entrenamiento.md
+      - Glossary: bots/glosario.md
+  - Development:
       - Testing: desarrollo/testing.md
       - CI/CD: desarrollo/ci.md
-      - Documentar: desarrollo/documentar.md
-      - Diagramas: desarrollo/diagramas.md
-      - Procesos: desarrollo/procesos.md
-      - Flujo de git: desarrollo/flujo-git.md
-      - Estándares de JSON Schema: desarrollo/json-schema.md
-      - Entornos: desarrollo/entornos.md
-      - Eventos: desarrollo/eventos.md
-      - Decisiones (ADR): adr/index.md
+      - Writing documentation: desarrollo/documentar.md
+      - Diagrams: desarrollo/diagramas.md
+      - Processes: desarrollo/procesos.md
+      - Git workflow: desarrollo/flujo-git.md
+      - JSON Schema standards: desarrollo/json-schema.md
+      - Environments: desarrollo/entornos.md
+      - Analytics events: desarrollo/eventos.md
+      - Decisions (ADR): adr/index.md

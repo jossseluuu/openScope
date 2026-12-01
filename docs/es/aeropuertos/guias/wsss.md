@@ -1,45 +1,45 @@
-### About this facility
-Singapore Approach (CAAS), Singapore
+### Sobre esta instalación
+Singapore Approach (CAAS), Singapur
 
-Singapore Approach controls the arrivals and departures of Singapore Changi, one of the busiest international airports in Asia and the hub of Singapore Airlines. Its traffic is almost entirely international, with a large share of wide-body aircraft.
+Singapore Approach controla las llegadas y salidas de Singapur-Changi, uno de los aeropuertos internacionales más concurridos de Asia y base de Singapore Airlines. Su tráfico es casi totalmente internacional, con una gran proporción de aeronaves de fuselaje ancho.
 
-### Airspace
-The airspace is the SINGAPORE/JOHOR AIRSPACE COMPLEX, from 2000 ft to FL250, as published in ENR 2.1 (AIRAC 29 OCT 2026), with the CHANGI CTR (surface to 3000 ft) of AD 2 WSSS. **An aircraft that descends below 2000 ft outside the CTR leaves the airspace**, and an arrival that does so is lost. The transition altitude is 11000 ft; departures are initially cleared to 3000 ft.
+### Espacio aéreo
+El espacio aéreo es el COMPLEJO DE ESPACIO AÉREO DE SINGAPUR/JOHOR, de 2000 ft a FL250, tal como se publica en ENR 2.1 (AIRAC 29 OCT 2026), con la CTR DE CHANGI (de la superficie a 3000 ft) de AD 2 WSSS. **Una aeronave que descienda por debajo de 2000 ft fuera de la CTR abandona el espacio aéreo**, y una llegada que lo haga se pierde. La altitud de transición es 11000 ft; las salidas se autorizan inicialmente a 3000 ft.
 
-The game starts with the arrivals of the first ten minutes already inside the airspace, each on a different STAR and at a different distance; new arrivals then appear on their STAR shortly before the airspace boundary, at least 90 seconds apart. Traffic is an estimate: about 18 arrivals and 25 departures an hour.
+La partida comienza con las llegadas de los primeros diez minutos ya dentro del espacio aéreo, cada una en una STAR distinta y a una distancia distinta; después aparecen nuevas llegadas en su STAR poco antes del límite del espacio aéreo, con al menos 90 segundos entre ellas. El tráfico es una estimación: unas 18 llegadas y 25 salidas por hora.
 
-### Runway Configurations
-Changi has three parallel runways of 4000 m: 02L/20R, 02C/20C and 02R/20L. Runway 02R/20L is not available for civil use.
+### Configuraciones de pista
+Changi tiene tres pistas paralelas de 4000 m: 02L/20R, 02C/20C y 02R/20L. La pista 02R/20L no está disponible para uso civil.
 
-- **North configuration:** arrivals land on 02L and departures use 02C.
-- **South configuration:** arrivals land on 20R and departures use 20C.
+- **Configuración norte:** las llegadas aterrizan en la 02L y las salidas usan la 02C.
+- **Configuración sur:** las llegadas aterrizan en la 20R y las salidas usan la 20C.
 
-openScope chooses the configuration from the wind. ILS approaches are available on 02L, 20R, 02C and 20C.
+openScope elige la configuración según el viento. Hay aproximaciones ILS en la 02L, 20R, 02C y 20C.
 
-### Instrument Procedures
-All SIDs and STARs are RNAV1 (GNSS).
+### Procedimientos de instrumentos
+Todas las SID y STAR son RNAV1 (GNSS).
 
-- **SIDs:** one family per runway (`A` 02C, `B` 20C, `C` 02R, `D` 20L, `E` 02L, `F` 20R).
-- **STARs:** `A` (runways 02) and `B` (runways 20). They continue past the initial approach fix to the downwind or base leg, at 3000-4000 ft, from where aircraft are cleared for the approach.
+- **SID:** una familia por pista (`A` 02C, `B` 20C, `C` 02R, `D` 20L, `E` 02L, `F` 20R).
+- **STAR:** `A` (pistas 02) y `B` (pistas 20). Continúan más allá del fijo de aproximación inicial hasta el viento en cola o el tramo base, a 3000-4000 ft, desde donde se autoriza a las aeronaves a la aproximación.
 
-### Ground Operations
-Taxi times are approximate: about 7 to 8 minutes to any runway.
+### Operaciones en tierra
+Los tiempos de rodaje son aproximados: unos 7 a 8 minutos hasta cualquier pista.
 
-### Terrain
-The airport lies on the east coast of Singapore at an elevation of 22 ft. The terrain is flat; Bukit Timah, the highest hill of Singapore, reaches 538 ft.
+### Terreno
+El aeropuerto está en la costa este de Singapur, a una elevación de 22 ft. El terreno es llano; Bukit Timah, la colina más alta de Singapur, alcanza 538 ft.
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### WSSS (Primary Airport)
-Singapore Changi International Airport
+#### WSSS (aeropuerto principal)
+Aeropuerto Internacional de Singapur-Changi
 
-Located 17 km east of the centre of Singapore at an elevation of 22 ft.
+Situado a 17 km al este del centro de Singapur, a una elevación de 22 ft.
 
-### Deviations from Reality
-- The lower limit of the airspace complex varies from 2000 to 3500 ft; it is modelled as 2000 ft. The edge of the CTR along the Kuala Lumpur/Singapore FIR boundary is drawn as a straight line.
-- The STAR `LELIB3B` is not modelled (one of its waypoints is not published in ENR 4.4).
-- Seletar, Paya Lebar and the airports of Johor and Batam, and their traffic, are not modelled.
-- Taxi times and the split of the traffic between routes and airlines are estimates.
+### Diferencias con la realidad
+- El límite inferior del complejo de espacio aéreo varía de 2000 a 3500 ft; se modela como 2000 ft. El borde de la CTR a lo largo del límite de las FIR de Kuala Lumpur/Singapur se dibuja como una línea recta.
+- La STAR `LELIB3B` no se modela (uno de sus puntos de recorrido no está publicado en ENR 4.4).
+- No se modelan Seletar, Paya Lebar ni los aeropuertos de Johor y Batam, ni su tráfico.
+- Los tiempos de rodaje y el reparto del tráfico entre rutas y aerolíneas son estimaciones.
 
-### Additional Resources
-CAAS, eAIP Singapore, AD 2 WSSS (https://aim-sg.caas.gov.sg/aip/)
+### Recursos adicionales
+CAAS, eAIP de Singapur, AD 2 WSSS (https://aim-sg.caas.gov.sg/aip/)

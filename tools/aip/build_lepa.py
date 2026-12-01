@@ -8,7 +8,7 @@ Usage (from the repo root):
 The folder must contain, as `<name>.raw` (pdftotext -raw):
     LE_AD_2_LEPA_LESJ_SID_<1..4>_en, LE_AD_2_LEPA_LESJ_STAR_<1..4>_en, LE_AD_2_LEPA_LESJ_IAC_<n>_en,
     LE_ENR_2_1_en, LE_ENR_4_4_en
-See docs/aeropuertos/crear-aeropuerto.md for where to download them.
+See docs/en/aeropuertos/crear-aeropuerto.md for where to download them.
 
 Data that is not in a table of the AIP is written here by hand, with its source:
 - runways (AD 2.12), navaids (AD 2.19 / ENR 4.1), CTR (AD 2.17), preferential runways (AD 2.20.5.1)

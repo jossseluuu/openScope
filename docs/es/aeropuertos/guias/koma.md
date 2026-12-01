@@ -1,21 +1,21 @@
-# KOMA - Omaha Eppley / R90 Omaha TRACON
+# KOMA - Omaha Eppley / TRACON de Omaha R90
 
-## About MDO
-Eppley Airfield (IATA: OMA, ICAO: KOMA, FAA LID: OMA) is an airport in the midwestern United States, located three miles (5 km) northeast of downtown Omaha, Nebraska. On the west bank of the Missouri River in Douglas County, it is the largest airport in Nebraska, and is classified as a medium hub airport by the Federal Aviation Administration (FAA). It is owned and operated by the Omaha Airport Authority (OAA).(Wikipedia)
+## Sobre OMA
+Eppley Airfield (IATA: OMA, OACI: KOMA, FAA LID: OMA) es un aeropuerto del medio oeste de Estados Unidos, situado a tres millas (5 km) al noreste del centro de Omaha, Nebraska. Está en la orilla oeste del río Missouri, en el condado de Douglas; es el mayor aeropuerto de Nebraska y la Administración Federal de Aviación (FAA) lo clasifica como aeropuerto de tamaño medio (medium hub). Es propiedad de la Autoridad Aeroportuaria de Omaha (OAA), que también lo gestiona. (Wikipedia)
 
-## Airspace
-The R90 TRACON airspace is fairly large and covers multiple smaller airports from the surface to 15,000'.
+## Espacio aéreo
+El espacio aéreo del TRACON R90 es bastante grande y abarca varios aeropuertos menores desde la superficie hasta 15.000 ft.
 
-## Procedures
-OMA is served primarily by conventional SIDs and STARs. The published SIDs require radar vectors to the first fix, while aircraft on the STARs will require radar vectors to the final approach course. At the time of publication (early 2022), two RNAV STARs have been published and included in the simulator. This will be updated if-and-when more RNAV procedures are published.
+## Procedimientos
+OMA está servido principalmente por SID y STAR convencionales. Las SID publicadas requieren vectores radar hasta el primer fijo, mientras que las aeronaves en las STAR requerirán vectores radar hasta el rumbo de aproximación final. En el momento de la publicación (principios de 2022) se han publicado e incluido en el simulador dos STAR RNAV. Se actualizará si se publican más procedimientos RNAV.
 
-Although both SIDs (BLUFS4 and CATTL3) have departures assigned to runway heading, the following headings are recommended based on the SOP documents below. 
+Aunque ambas SID (BLUFS4 y CATTL3) tienen las salidas asignadas al rumbo de pista, se recomiendan los siguientes rumbos según los documentos SOP que figuran más abajo. 
 
-| SID    | North Flow (32L/R & 36) | South Flow (14L/R & 18) |
+| SID    | Flujo norte (32L/R y 36) | Flujo sur (14L/R y 18) |
 |--------|-------------------------|-------------------------|
 | BLUFS4 | 360°                    | 140°                    |
 | CATTL3 | 320°                    | 180°                    |
 
-## Additional Resources
-<a href="http://www.minniecenter.org/file/OMA_ATCT_7110_4A.pdf" target="_blank">Vatsim ZJX — Orlando ATCT Procedures</a> 
-<a href="http://www.minniecenter.org/file/R90_Order_7220_10A.pdf>" target="_blank">Vatsim ZMP — R90 Omaha TRACON Procedures</a>
+## Recursos adicionales
+<a href="http://www.minniecenter.org/file/OMA_ATCT_7110_4A.pdf" target="_blank">Vatsim ZJX — Procedimientos de la ATCT de Orlando</a> 
+<a href="http://www.minniecenter.org/file/R90_Order_7220_10A.pdf>" target="_blank">Vatsim ZMP — Procedimientos del TRACON de Omaha R90</a>

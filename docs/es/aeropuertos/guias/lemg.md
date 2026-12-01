@@ -1,50 +1,50 @@
-### About this facility
-Málaga Approach (ENAIRE), Spain
+### Sobre esta instalación
+Aproximación de Málaga (ENAIRE), España
 
-Málaga Approach controls the arrivals and departures of Málaga-Costa del Sol, the main gateway to the Costa del Sol and one of the busiest airports in Spain. Most of its traffic is short- and medium-haul leisure flights to the United Kingdom, Ireland, Scandinavia and the rest of Europe.
+Aproximación de Málaga controla las llegadas y salidas de Málaga-Costa del Sol, la principal puerta de entrada a la Costa del Sol y uno de los aeropuertos más activos de España. Gran parte de su tráfico son vuelos de ocio de corto y medio radio al Reino Unido, Irlanda, Escandinavia y el resto de Europa.
 
-### Airspace
-The airspace is Area 3 of the TMA SEVILLA together with the CTR MÁLAGA, as published in ENR 2.1 and AD 2-LEMG (AIRAC 2610), up to FL245. It is split by the floors of the TSEV sectors that lie inside it: 1000 ft over the sea to the south-east, between 2000 and 4500 ft along the coast, and up to 8500 ft over the mountains to the north-east. The CTR MÁLAGA (surface to 7500 ft) with TSEV-13 above it reaches down to the surface around the airport. **An aircraft that descends below the floor of the sector it is in leaves the airspace**, and an arrival that does so is lost. The sector floors are shown on the scope. The transition altitude is 13000 ft, and departures are initially cleared to 10000 ft on all SIDs.
+### Espacio aéreo
+El espacio aéreo es el Área 3 de la TMA SEVILLA junto con la CTR MÁLAGA, tal como se publica en ENR 2.1 y AD 2-LEMG (AIRAC 2610), hasta FL245. Está dividido por los límites inferiores de los sectores TSEV que contiene: 1000 ft sobre el mar al sureste, entre 2000 y 4500 ft a lo largo de la costa y hasta 8500 ft sobre las montañas al noreste. La CTR MÁLAGA (de la superficie a 7500 ft) con TSEV-13 por encima llega hasta la superficie alrededor del aeropuerto. **Una aeronave que descienda por debajo del límite inferior del sector en el que se encuentra abandona el espacio aéreo**, y una llegada que lo haga se pierde. Los límites inferiores de los sectores se muestran en la pantalla. La altitud de transición es 13000 ft y las salidas se autorizan inicialmente a 10000 ft en todas las SID.
 
-The game starts with the arrivals of the first ten minutes already inside the airspace, each on a different STAR and at a different distance; new arrivals then appear on their STAR shortly before the airspace boundary, at least 150 seconds apart. Traffic follows the 2025 average (186,990 movements, about 14 arrivals and 14 departures an hour over an 18-hour day).
+La partida comienza con las llegadas de los primeros diez minutos ya dentro del espacio aéreo, cada una en una STAR distinta y a una distancia distinta; después, las nuevas llegadas aparecen en su STAR poco antes del límite del espacio aéreo, con al menos 150 segundos de separación entre ellas. El tráfico sigue la media de 2025 (186.990 movimientos, unas 14 llegadas y 14 salidas por hora en un día de 18 horas).
 
-### Runway Configurations
-Málaga has two runways that converge to the south-east: 13/31 (3198 m) and 12/30 (2749 m). Runway 12 can only be used for landing and runway 30 only for take-off.
+### Configuraciones de pista
+Málaga tiene dos pistas que convergen hacia el sureste: la 13/31 (3198 m) y la 12/30 (2749 m). La pista 12 solo puede usarse para aterrizar y la pista 30 solo para despegar.
 
-- **South configuration (preferential):** arrivals land on 12 and departures use 13.
-- **North configuration:** arrivals land on 31 and departures use 30.
+- **Configuración sur (preferente):** las llegadas aterrizan en la 12 y las salidas usan la 13.
+- **Configuración norte:** las llegadas aterrizan en la 31 y las salidas usan la 30.
 
-openScope uses the south configuration unless the wind gives more than 5 kt of tailwind or 20 kt of crosswind on its runways, in which case it uses the north configuration (the AIP keeps the preferential configuration up to 10 kt of tailwind, but openScope applies the EASA limits to every European airport). Traffic is generated for the configuration in use. ILS approaches are available on 12, 13 and 31.
+openScope usa la configuración sur salvo que el viento dé más de 5 kt de viento de cola o 20 kt de viento cruzado en sus pistas, en cuyo caso usa la configuración norte (el AIP mantiene la configuración preferente hasta 10 kt de viento de cola, pero openScope aplica los límites de EASA a todos los aeropuertos europeos). El tráfico se genera para la configuración en uso. Hay aproximaciones ILS disponibles en la 12, 13 y 31.
 
-### Instrument Procedures
-All SIDs are RNAV1 and end at one of eleven exit points: `BLN`, `EPATA`, `GDA`, `INKAL`, `JRZ`, `NESDA`, `PIMOS`, `RIXUR`, `SVL`, `UMUKA` and `VIBAS`. The last letter identifies the runway: `H` from 13, `L` from 30 and `P` from 31 (for example `BLN5H`, `BLN4L` and `BLN5P`).
+### Procedimientos de instrumentos
+Todas las SID son RNAV1 y terminan en uno de once puntos de salida: `BLN`, `EPATA`, `GDA`, `INKAL`, `JRZ`, `NESDA`, `PIMOS`, `RIXUR`, `SVL`, `UMUKA` y `VIBAS`. La última letra identifica la pista: `H` desde la 13, `L` desde la 30 y `P` desde la 31 (por ejemplo `BLN5H`, `BLN4L` y `BLN5P`).
 
-STARs are RNAV1 trombone procedures:
+Las STAR son procedimientos RNAV1 en trombón:
 
-- **South configuration:** `A` STARs end at `LENHI` (7000 ft or above), after a trombone north of the airport.
-- **North configuration:** `B` STARs end at `RAZID` (3000 ft or above), after a trombone south-east of the airport.
+- **Configuración sur:** las STAR `A` terminan en `LENHI` (7000 ft o por encima), tras un trombón al norte del aeropuerto.
+- **Configuración norte:** las STAR `B` terminan en `RAZID` (3000 ft o por encima), tras un trombón al sureste del aeropuerto.
 
-From the last fix of the STAR, aircraft must be vectored to the ILS. The `G` and `R` STARs are for tactical ATC use, and the `X` and `Y` STARs can only be planned at night: they are available but no traffic is generated on them.
+Desde el último fijo de la STAR, las aeronaves deben vectorizarse al ILS. Las STAR `G` y `R` son para uso táctico del ATC, y las STAR `X` e `Y` solo pueden planificarse de noche: están disponibles, pero no se genera tráfico en ellas.
 
-### Ground Operations
-Taxi times from the terminals to the holding points are approximate: about 5 minutes to 13 and 31, and 8 minutes to 30, which requires crossing runway 13/31.
+### Operaciones en tierra
+Los tiempos de rodaje desde las terminales hasta los puntos de espera son aproximados: unos 5 minutos a la 13 y la 31, y 8 minutos a la 30, que obliga a cruzar la pista 13/31.
 
-### Terrain
-The airport lies on the coast at an elevation of 52 ft, with the Montes de Málaga rising to the north and the Sierra de Mijas to the west. La Maroma, in the Sierra Tejeda about 25 nm to the north-east, reaches 6780 ft.
+### Terreno
+El aeropuerto está en la costa, a una elevación de 52 ft, con los Montes de Málaga al norte y la sierra de Mijas al oeste. La Maroma, en la sierra Tejeda, a unas 25 nm al noreste, alcanza 6780 ft.
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### LEMG (Primary Airport)
-Málaga-Costa del Sol Airport
+#### LEMG (aeropuerto principal)
+Aeropuerto de Málaga-Costa del Sol
 
-Located 8 km south-west of Málaga at an elevation of 52 ft, it is shared with the Málaga Air Base of the Spanish Air and Space Force.
+Situado a 8 km al suroeste de Málaga, a una elevación de 52 ft, comparte instalaciones con la Base Aérea de Málaga del Ejército del Aire y del Espacio.
 
-### Deviations from Reality
-- The initial conventional climbs of the `EPATA1V` and `EPATA1Q` SIDs, and the contingency departure `LEMG1L`, are not modelled.
-- The RNP and GLS approaches are not modelled, so arriving aircraft must be vectored to the ILS.
-- The CTR and sector limits are drawn with 50 m of overlap between neighbouring sectors, so that no gaps are left by rounding in the published coordinates.
-- Terrain contours are generated from the AWS Terrain Tiles (derived from SRTM and other public-domain elevation data) and are approximate, and terrain is only modelled inside the airspace. Minimum vectoring altitudes are computed from them and do not reproduce the published MVA chart.
-- Taxi times and the split of the traffic between routes and airlines are estimates.
+### Diferencias con la realidad
+- Los ascensos convencionales iniciales de las SID `EPATA1V` y `EPATA1Q`, y la salida de contingencia `LEMG1L`, no se modelan.
+- Las aproximaciones RNP y GLS no se modelan, por lo que las aeronaves en llegada deben vectorizarse al ILS.
+- Los límites de la CTR y de los sectores se dibujan con 50 m de solape entre sectores vecinos, para que no queden huecos por el redondeo de las coordenadas publicadas.
+- Las curvas de nivel del terreno se generan a partir de los AWS Terrain Tiles (derivados de SRTM y otros datos de elevación de dominio público) y son aproximadas, y el terreno solo se modela dentro del espacio aéreo. Las altitudes mínimas de vectorización (MVA) se calculan a partir de ellas y no reproducen la carta MVA publicada.
+- Los tiempos de rodaje y el reparto del tráfico entre rutas y compañías son estimaciones.
 
-### Additional Resources
+### Recursos adicionales
 ENAIRE AIP España, AD 2-LEMG (https://aip.enaire.es/AIP/#LEMG)

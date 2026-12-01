@@ -1,59 +1,59 @@
-# RJSS - Sendai Airport
+# RJSS - Aeropuerto de Sendai
 
-## About this facility
+## Sobre esta instalación
 
-Sendai Airport (alternatively referred to as Sendai International Airport) is a Japanese airport in the city of Sendai, Miyagi Prefecture. 
+El Aeropuerto de Sendai (también llamado Aeropuerto Internacional de Sendai) es un aeropuerto japonés situado en la ciudad de Sendai, prefectura de Miyagi. 
 
-Opened in 1940 as a military airfield, despite the damage during World War II and the 2011 Tohoku earthquake and tsunami, it now connects to major cities in Japan and nearby Asia.
+Inaugurado en 1940 como aeródromo militar, a pesar de los daños sufridos durante la Segunda Guerra Mundial y por el terremoto y tsunami de Tohoku de 2011, hoy conecta con las principales ciudades de Japón y de la vecina Asia.
 
-## Positions
+## Posiciones
 
-|Callsign             | Frequency  | Remarks
+|Indicativo           | Frecuencia | Observaciones
 |---------------------|:----------:|:---------------------------------------------:|
 |"SENDAI GROUND"      | 121.700MHz |                                               |
-|"SENDAI TOWER"       | 118.700MHz | Primary Frequency                             |
+|"SENDAI TOWER"       | 118.700MHz | Frecuencia primaria                           |
 |                     | 126.200MHz |                                               |
 |"SENDAI DEPARTURE"   | 120.000MHz |                                               |
 |"SENDAI APPROACH"    | 118.700MHz |                                               |
 |"SENDAI RADAR"       | 121.200MHz |                                               |
-|"SENDAI TCA"         | 121.025MHz | For Terminal Control Area Advisory            |
+|"SENDAI TCA"         | 121.025MHz | Para el asesoramiento del área de control terminal |
 |"SENDAI ATIS"        | 126.450MHz |                                               |
 
-## Airspace
+## Espacio aéreo
 
-There are four radar positions in the Sendai Approach Control Area (ACA) — Depature, Approach, Radar, and TCA.
+Hay cuatro posiciones de radar en el Área de Control de Aproximación (ACA) de Sendai: Salidas, Aproximación, Radar y TCA.
 
-As the name suggests, the Departure and Approach positions are for departing and arriving aircrafts to Sendai Airport.
+Como indica su nombre, las posiciones de Salidas y Aproximación atienden a las aeronaves que salen y llegan al Aeropuerto de Sendai.
 
-The Radar position is used as a combined position of Depature and Approach.
+La posición de Radar se usa como posición combinada de Salidas y Aproximación.
 
-Finally, the TCA position provides advisory service to VFR traffic in the Sendai Terminal Control Area. 
+Por último, la posición TCA presta servicio de asesoramiento al tráfico VFR en el Área de Control Terminal de Sendai. 
 
-## Instrument Procedures
-###Departures
+## Procedimientos de instrumentos
+###Salidas
 
-Departing aircraft will be assigned the Steed Three Depature, Derby Three Departure, or Cubic Three Departure; they are generally assigned to aircraft departing southbound, westbound, and northbound, respectively. Pilots are given an initial climb of FL160. 
+Se asignará a las aeronaves de salida la Steed Three Departure, la Derby Three Departure o la Cubic Three Departure; se asignan, en general, a las aeronaves que salen hacia el sur, el oeste y el norte, respectivamente. Los pilotos reciben un ascenso inicial a FL160. 
 
-Due to obstructions, pilots departing RWY09 are required to climb at a 5.0% gradient up to 500FT, and those departing RWY27 are required to climb at a 5.0% gradient up to 1000FT, except for the Derby Three Depature, where pilots are required to climb at a 5.9% gradient until 1300FT.
+Debido a los obstáculos, los pilotos que salen por la RWY09 deben ascender con un gradiente del 5,0 % hasta 500 FT, y los que salen por la RWY27 deben ascender con un gradiente del 5,0 % hasta 1000 FT, salvo en la Derby Three Departure, en la que deben ascender con un gradiente del 5,9 % hasta 1300 FT.
 
-###Arrivals
+###Llegadas
 
-Tokyo Control will assign STARs to aircraft and give initial descent instructions.
+Tokyo Control asignará las STAR a las aeronaves y dará las instrucciones iniciales de descenso.
 
-After handed off from Tokyo Control, Sendai Approach is responsible for: 
-* issuing further descent clearance;
-* vectoring the aircraft to the final approach course if necessary;
-* issuing approach clearance
-* ensuring sufficient spacing between aircraft;
+Tras recibir la transferencia de Tokyo Control, Sendai Approach es responsable de: 
+* emitir nuevas autorizaciones de descenso;
+* vectorizar las aeronaves hacia el rumbo de aproximación final si es necesario;
+* emitir la autorización de aproximación;
+* garantizar una separación suficiente entre aeronaves;
 
-YUCCA is the Final Approach Fix (FAF) for ILS 27, meaning that aircraft can be cleared for the approach after this fix. Approach should issue a descent clearance so that the aircraft is at 1700ft at YUCCA (note: in real life, the intercept altitude is 1500ft; however due to constraints, the minimum intercept altitude in the simulator is 1700ft.)
+YUCCA es el fijo de aproximación final (FAF) del ILS 27, lo que significa que las aeronaves pueden ser autorizadas a la aproximación tras este fijo. Aproximación debe emitir una autorización de descenso para que la aeronave esté a 1700 ft en YUCCA (nota: en la realidad la altitud de interceptación es 1500 ft; sin embargo, por limitaciones, la altitud mínima de interceptación en el simulador es 1700 ft).
 
-## Sectors Available in openScope
+## Sectores disponibles en openScope
 ```
 Sendai Depature
 Sendai Approach
 (Sendai Radar)
 ```
 
-## Additional Resources
-<a href="https://aisjapan.mlit.go.jp" target="_blank">Japan Civil Aviation Bureau (JCAB) provided charts</a> (Sign up necessary)
+## Recursos adicionales
+<a href="https://aisjapan.mlit.go.jp" target="_blank">Cartas proporcionadas por la Oficina de Aviación Civil de Japón (JCAB)</a> (requiere registro)

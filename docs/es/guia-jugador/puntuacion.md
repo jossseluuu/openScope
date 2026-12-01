@@ -1,118 +1,105 @@
-# Scoring
+# Puntuación
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+La puntuación se basa en muchas variables independientes. Se calcula sumando todas las variables después de
+multiplicar cada una por su propio factor (de modo que una colisión mortal resta muchos más puntos que un
+aterrizaje con viento cruzado, por ejemplo).
 
-Scoring is based on many separate variables. The score is computed by
-summing all of the variables after multiplying each one by its own
-unique factor (so that a fatal collision docks many more points than a
-crosswind landing, for example.)
+## Llegada
 
-## Arrival
+Cada aeronave de llegada que aterriza con éxito te da 10 puntos.
 
-Each arriving aircraft that is successfully landed gives you 10 points.
+## Salida
 
-## Departure
+Cada aeronave de salida que se encamina con éxito fuera del espacio aéreo con la autorización a su ruta de salida
+presentada te da 10 puntos.
 
-Each departing aircraft that is successfully routed out of the airspace
-with a clearance onto their filed departure route earns you 10 points.
+## Llegada fallida
 
-## Failed arrival
+Pierdes 200 puntos por cada aeronave de llegada que sale de la zona (y por tanto no ha aterrizado).
 
-You lose 200 points for every arriving aircraft that leaves the area
-(and therefore hasn't landed).
+## Salidas fallidas
 
-## Failed Departures
+Debemos autorizar a todas las aeronaves a la ruta de su plan de vuelo antes de que salgan de nuestro espacio aéreo.
+Si salen del espacio aéreo sin haber sido autorizadas a su fijo deseado (normalmente lo hacemos mediante una SID),
+pierdes 25 puntos.
 
-We must clear all aircraft onto their flightplan route before they leave
-our airspace. If they exit the airspace without being cleared to their
-desired fix (usually we do this via a SID), you will lose 25 points.
+## Zonas restringidas
 
-## Restricted areas
+Pierdes 200 puntos cada vez que una aeronave penetra en una zona restringida.
 
-You lose 200 points whenever a plane penetrates into a restricted area.
+## Aterrizajes con viento
 
-## Windy landings
+Cuando una aeronave se ve obligada a aterrizar con viento cruzado o de cola, pierdes 2 puntos por nudo,
+multiplicados por el ángulo (es decir, si es viento de cara directo, pierdes 0 puntos; si es viento de cola directo
+de 10 kt, pierdes 20 puntos).
 
-When an aircraft is forced to land with a crosswind or a tailwind, you
-lose 2 points per knot, multiplied by the angle (i.e. if it's a
-direct headwind, you lose 0 points; if it's a direct 10kt tailwind,
-you lose 20 points.)
+## Colisiones
 
-## Collisions
+Se pierden 1000 puntos cuando dos aeronaves colisionan (a unos 50 pies verticalmente y 165 pies lateralmente) o una
+aeronave vuela contra el terreno.
 
-1000 points are lost whenever two aircraft collide (within 50 or so feet
-vertically and 165 feet laterally), or an aircraft flies into terrain.
+## Incursiones en pista
 
-## Runway incursions
+Pierdes 500 puntos cuando una aeronave aterriza o inicia la carrera de despegue en una pista ocupada por otra
+aeronave. Las aeronaves que aterrizan ocupan la pista durante su tiempo de ocupación de pista (de 45 a 70 segundos
+según su tamaño); las salidas, hasta que estén en el aire pasado el final de la pista.
 
-You lose 500 points whenever an aircraft lands or starts its takeoff roll
-on a runway that is occupied by another aircraft. Landing aircraft occupy the
-runway for their runway occupancy time (45 to 70 seconds depending on their
-size), departures until they are airborne past the runway end.
+## Pérdida de separación
 
-## Loss of separation
+Pierdes 200 puntos cada vez que dos aeronaves bajo tu control pierden la separación radar (3 NM o 1000 ft) o se
+acercan más del mínimo en la misma aproximación final. Cada pérdida se cuenta una sola vez, por mucho que dure. A
+las aeronaves que entran en tu espacio aéreo ya demasiado cerca se les dan 60 segundos para separarse.
 
-You lose 200 points each time two aircraft under your control lose radar
-separation (3 nm or 1000 ft), or get closer than the minimum on the same final
-approach. Each loss is counted once, however long it lasts. Aircraft that
-enter your airspace already too close are given 60 seconds to be separated.
+También pierdes 200 puntos cuando una salida inicia su carrera de despegue mientras una llegada está a menos de
+2 NM del umbral de la misma pista.
 
-You also lose 200 points when a departure starts its takeoff roll while an
-arrival is less than 2 nm from the threshold of the same runway.
+## Estela turbulenta
 
-## Wake turbulence
+Pierdes 100 puntos cuando no se respeta la separación por estela turbulenta: distancia entre aeronaves consecutivas
+en la misma final, o tiempo entre salidas de la misma pista (o de pistas paralelas a menos de 2500 ft). Los mínimos
+dependen del perfil normativo del aeropuerto: RECAT-EU en Europa, FAA JO 7110.65 en EE. UU. y ICAO Doc 4444 en el
+resto.
 
-You lose 100 points when wake turbulence separation is not respected:
-distance between consecutive aircraft on the same final, or time between
-departures from the same runway (or from parallel runways less than 2500 ft
-apart). The minima depend on the airport's regulatory profile: RECAT-EU in
-Europe, FAA JO 7110.65 in the US and ICAO Doc 4444 elsewhere.
+## Altitud mínima de vectorización
 
-## Minimum vectoring altitude
+En los aeropuertos con datos de terreno, pierdes 150 puntos cada vez que una aeronave que vuela un rumbo asignado
+por ti desciende más de 100 ft por debajo de la altitud mínima de vectorización (1000 ft sobre el terreno en un
+radio de 3 NM).
 
-At airports with terrain data, you lose 150 points each time an aircraft
-flying a heading you assigned descends more than 100 ft below the minimum
-vectoring altitude (1000 ft above the terrain within 3 nm).
+## Emergencias
 
-## Emergencies
+De vez en cuando un vuelo declara una emergencia (squawk 7700) y se dibuja en rojo; la frecuencia se fija con el
+ajuste «Emergencies (squawk 7700)» (1 % de los vuelos por defecto). Debe aterrizar antes de su plazo, de al menos 15
+a 25 minutos según el tipo de emergencia, más si declara lejos. Ganas 50 puntos (además de los 10 del aterrizaje)
+cuando aterriza a tiempo, y pierdes 300 puntos cuando vence el plazo con la aeronave aún en el aire o cuando sale
+del espacio aéreo. Ver [emergencias](emergencias.md).
 
-Now and then a flight declares an emergency (squawk 7700) and is drawn in red;
-how often is set with the "Emergencies (squawk 7700)" setting (1% of flights by
-default). It must land before its deadline, at least 15 to 25 minutes depending
-on the kind of emergency, more when it declares far away. You earn 50 points
-(on top of the 10 for the landing) when it lands in time, and lose 300 points
-when the deadline passes with the aircraft still airborne or when it leaves the
-airspace. See [emergencies](emergencias.md).
+## Frustradas
 
-## Go-arounds
+Pierdes 50 puntos por cada frustrada, la hayas ordenado tú o haya tenido que hacerla el piloto: las aeronaves hacen
+la frustrada cuando no están estabilizadas a 1000 ft sobre la pista (no establecidas, o más de 20 kt por encima de
+su velocidad de aterrizaje) o cuando la pista está ocupada a 200 ft.
 
-You lose 50 points for each go-around, whether you instructed it or the
-pilot had to: aircraft go around when they are not stable at 1000 ft above
-the runway (not established, or more than 20 kt above their landing speed) or
-when the runway is occupied at 200 ft.
+## Despegues cancelados
 
-## Cancelled takeoffs
+El comando `abort` cancela un despegue. Pierdes 50 puntos cuando nada lo justificaba: la pista estaba libre, había
+pasado el intervalo de estela, ninguna llegada estaba más cerca que la separación llegada-salida más 1 NM y ninguna
+aeronave en emergencia iba a aterrizar en esa pista en los 4 minutos siguientes. Una cancelación justificada no
+puntúa.
 
-The `abort` command cancels a takeoff. You lose 50 points when nothing justified
-it: the runway was free, the wake interval had passed, no arrival was closer than
-the arrival-departure separation plus 1 nm, and no aircraft in emergency was
-landing on that runway within 4 minutes. A justified cancellation scores nothing.
+## Despegues con viento
 
-## Windy takeoffs
+Los despegues más allá del límite de viento de cola (5 kt) o de viento cruzado (20 kt) del perfil normativo cuestan
+lo mismo que un aterrizaje con viento de cola o cruzado fuerte.
 
-Takeoffs beyond the tailwind (5 kt) or crosswind (20 kt) limit of the
-regulatory profile cost the same as a high tailwind or crosswind landing.
+## ~~Aviso~~
 
-## ~~Warning~~
+~~Cada vez que se emite un aviso para una aeronave se pierden 5 puntos. El aviso más común es cuando dos aeronaves
+están separadas por menos de 3 millas náuticas o menos de 1000 pies de altitud. Sin embargo, hay varias situaciones
+en las que las aeronaves pueden estar separadas por menos; para más detalles consulta las
+[reglas de separación de aeronaves](../motor/separacion-aeronaves.md)~~
 
-~~Any time a warning is issued for an aircraft 5 points are lost.  The
-most common warning is when two aircraft are separated by less 3
-nautical miles or less than 1000 feet of altitude.  However there are
-a number of situations where aircraft can be separated by less, for
-complete details refer to the
-[aircraft separation rules](../motor/separacion-aeronaves.md)~~
+## ~~Rodaje abortado~~
 
-## ~~Aborted taxi~~
-
-~~2 points are lost whenever an aircraft's taxiing is aborted (i.e. when
-you want to assign it a different runway.)~~
+~~Se pierden 2 puntos cada vez que se aborta el rodaje de una aeronave (es decir, cuando quieres asignarle una pista
+distinta).~~

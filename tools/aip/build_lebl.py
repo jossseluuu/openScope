@@ -7,7 +7,7 @@ Usage (from the repo root):
 
 The folder must contain LE_AD_2_LEBL_{SID_5,SID_9,STAR_2,STAR_3,TRAN_2..TRAN_5}_en.raw (and the other
 LEBL charts for their WPT COORD tables), LE_ENR_2_1_en.raw, LE_ENR_4_1_en.raw and LE_ENR_4_4_en.raw.
-See docs/aeropuertos/crear-aeropuerto.md.
+See docs/en/aeropuertos/crear-aeropuerto.md.
 
 Every SID, STAR and approach transition of LEBL is RNAV1 with a tabular description, so all of
 them are read from the charts. Written by hand, with their source:

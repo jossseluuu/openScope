@@ -1,48 +1,48 @@
-### About this facility
-Bremen Radar (HAM), Hamburg, Germany
-187,741 annual operations in 2016 (Reported by Eurocontrol)
+### Sobre esta instalación
+Bremen Radar (HAM), Hamburgo, Alemania
+187.741 operaciones anuales en 2016 (según Eurocontrol)
 
-The Hamburg sector covers only a portion of Bremen Radar's control area, located 100km away from Hamburg in the city of Bremen. Although Bremen Radar controls most of the airspace in Northern Germany, the HAM sector only covers the Hamburg and Lübeck metropolitan areas.
+El sector de Hamburgo cubre solo una parte del área de control de Bremen Radar, situado a 100km de Hamburgo, en la ciudad de Bremen. Aunque Bremen Radar controla la mayor parte del espacio aéreo del norte de Alemania, el sector HAM solo cubre las áreas metropolitanas de Hamburgo y Lübeck.
 
-### Airspace
-The HAM sector controls a large area around Hamburg and Lübeck from the ground up to FL100, as well as a small shelf to the West which extends from FL65 to FL100; Below FL65 this area belongs to the BRE sector.
-Class C and D airspace (equivalent to American class B airspace) exists on top of Hamburg and the surrounding areas up to FL100.
-Of unique note here is the location of Hamburg Finkenwerder Airport (EDHI), which is less than 10km Southwest of Hamburg Airport (EDDH), right along the approach course to runway 05. Pilots sometimes confuse the two airports which has led to several incidents in the past.
+### Espacio aéreo
+El sector HAM controla una gran área en torno a Hamburgo y Lübeck desde el suelo hasta FL100, además de una pequeña plataforma al oeste que se extiende de FL65 a FL100; por debajo de FL65 esta área pertenece al sector BRE.
+Sobre Hamburgo y sus alrededores existe espacio aéreo de clase C y D (equivalente al espacio aéreo de clase B estadounidense) hasta FL100.
+Cabe destacar la ubicación del aeropuerto de Hamburg Finkenwerder (EDHI), a menos de 10km al suroeste del aeropuerto de Hamburgo (EDDH), justo sobre el rumbo de aproximación a la pista 05. Los pilotos confunden a veces ambos aeropuertos, lo que ha provocado varios incidentes en el pasado.
 
-### Instrument Procedures
-The procedures are fairly standard for a German airport. All SID's and STAR's are RNAV and include both altitude and speed restrcitions. Despite this, climb and descent clearances will be issued by ATC. Aircraft will **not** follow the altitude restrictions in the charts. Although not required, vectors are normally used to guide aircraft to their final approach course. There are also several approach procedures which are only used in special circumstances (i.e. Loss of communications or emergencies). These procedures are not available in the sim, since such special situations are not simulated.
+### Procedimientos instrumentales
+Los procedimientos son bastante estándar para un aeropuerto alemán. Todas las SID y STAR son RNAV e incluyen restricciones de altitud y de velocidad. Pese a ello, ATC emitirá las autorizaciones de ascenso y descenso. Las aeronaves **no** seguirán las restricciones de altitud de las cartas. Aunque no es obligatorio, normalmente se usan vectores para guiar a las aeronaves hasta el rumbo de aproximación final. Hay además varios procedimientos de aproximación que solo se usan en circunstancias especiales (por ejemplo, pérdida de comunicaciones o emergencias). Estos procedimientos no están disponibles en el simulador, ya que esas situaciones especiales no se simulan.
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 D - Director    (default)
 E - East Radar  (unavailable)
 W - West Radar  (unavailable)
 ```
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### EDDH (Primary Airport)
-Hamburg Airport  
-160,904 annual operations
+#### EDDH (aeropuerto principal)
+Aeropuerto de Hamburgo  
+160.904 operaciones anuales
 
-Hamburg Airport, known in German as Flughafen Hamburg, is the main airport of Hamburg. Opened in January 1911, it is the oldest airport in the world which is still in operation. The airport has two crossing runways, which are normally used simultaneously. The usage of runway 33-15 is very restricted due the noise of aircraft flying over the city.
+El aeropuerto de Hamburgo, en alemán Flughafen Hamburg, es el aeropuerto principal de Hamburgo. Inaugurado en enero de 1911, es el aeropuerto más antiguo del mundo que sigue en funcionamiento. Tiene dos pistas que se cruzan, que normalmente se usan a la vez. El uso de la pista 33-15 está muy restringido por el ruido de las aeronaves que sobrevuelan la ciudad.
 
 #### EDHI
-Hamburg Finkenwerder Airport  
-4,563 annual operations  
-8nm Southwest of EDDH
+Aeropuerto de Hamburg Finkenwerder  
+4.563 operaciones anuales  
+8nm al suroeste de EDDH
 
-Hamburg Finkenwerder, commonly referred to as "Finki", is part of the Airbus facility in Hamburg, which plays a huge role in the manufacturing process of the A320, A330, A350 and A380 families. Although the airport doesn't handle any commercial traffic, it has several transfer, freight, and test flights for Airbus as well as a corporate shuttle service to the Airbus plant in Toulouse twice a day. Tours of the plant and the aircraft production lines are available every day.
+Hamburg Finkenwerder, conocido comúnmente como «Finki», forma parte de las instalaciones de Airbus en Hamburgo, que desempeñan un papel enorme en la fabricación de las familias A320, A330, A350 y A380. Aunque el aeropuerto no gestiona tráfico comercial, tiene varios vuelos de traslado, carga y pruebas de Airbus, así como un servicio de lanzadera corporativa a la planta de Airbus en Toulouse dos veces al día. Cada día se ofrecen visitas a la planta y a las líneas de producción de aeronaves.
 
 #### EDHL
-Lübeck Airport  
-22,274 annual operations  
-28.1nm Northeast of EDDH
+Aeropuerto de Lübeck  
+22.274 operaciones anuales  
+28,1nm al noreste de EDDH
 
-Lübeck Airport is a small airport serving the city of Lübeck in Schleswig-Holstein. It has very little traffic and has struggled financially in the past few years. Most of the airlines which operated at the airport have ceased their operations at Lübeck, including Ryanair and Wizz Air.
+El aeropuerto de Lübeck es un pequeño aeropuerto que sirve a la ciudad de Lübeck, en Schleswig-Holstein. Tiene muy poco tráfico y ha tenido dificultades económicas en los últimos años. La mayoría de las aerolíneas que operaban en el aeropuerto han cesado su actividad en Lübeck, entre ellas Ryanair y Wizz Air.
 
-### Additional Resources
-<a href="http://nav.vatsim-germany.org/files/edww/charts/eddh/public/EDDH_AIO.pdf" target="_blank">EDDH Charts</a>
-<a href="http://nav.vatsim-germany.org/files/edww/charts/edhi/public/EDHI_AIO.pdf" target="_blank">EDHI Charts</a>
-<a href="http://nav.vatsim-germany.org/files/edww/charts/edhl/public/EDHL_AIO.pdf" target="_blank">EDDL Charts</a>
-<a href="https://drive.google.com/file/d/1wOl8Pj-5YgAAvY87f5_mq_rfeLSPw_kb/view?usp=sharing" target="_blank">VATSIM SOP (in German)</a>
+### Recursos adicionales
+<a href="http://nav.vatsim-germany.org/files/edww/charts/eddh/public/EDDH_AIO.pdf" target="_blank">Cartas de EDDH</a>
+<a href="http://nav.vatsim-germany.org/files/edww/charts/edhi/public/EDHI_AIO.pdf" target="_blank">Cartas de EDHI</a>
+<a href="http://nav.vatsim-germany.org/files/edww/charts/edhl/public/EDHL_AIO.pdf" target="_blank">Cartas de EDDL</a>
+<a href="https://drive.google.com/file/d/1wOl8Pj-5YgAAvY87f5_mq_rfeLSPw_kb/view?usp=sharing" target="_blank">SOP de VATSIM (en alemán)</a>

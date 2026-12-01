@@ -1,124 +1,122 @@
-# spawnPattern methods
+# Métodos de spawnPattern
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
-
-At the very least, an arrival stream MUST have definitions for the
-following parameters. Additional may be required if the spawn method
-is set to one other than 'random'.
+Como mínimo, un flujo de llegadas DEBE tener definidos los parámetros
+siguientes. Pueden hacer falta otros si el método de aparición
+no es 'random'.
 
 ```text
-            BARE MINIMUM PARAMETERS:
-   PARAMETER   REQ      PARAMETER DESCRIPTION
-+-------------+---+-------------------------------+
-| 'airlines'  | * | weighted array of airlines    |
-+-------------+---+-------------------------------+
-| 'altitude'  | * | altitude to spawn at          |
-+-------------+---+-------------------------------+
-| 'frequency' | * | spawn rate, aircraft per hour |
-+-------------+---+-------------------------------+
-| 'heading'   | * | heading to fly on spawn       |
-|    (OR)     |   |                               |
-|  'fixes'    | * | array of fixes to go to       |
-|    (OR)     |   |                               |
-|  'route'    | * | properly formatted route*     |
-+-------------+---+-------------------------------+
-| 'speed'     | * | speed to spawn at (knots)     |
-+-------------+---+-------------------------------+
-  * *see index.md for route format (ex: 'BSR.BSR1.KSFO')*
+            PARÁMETROS MÍNIMOS:
+   PARÁMETRO   OBL      DESCRIPCIÓN DEL PARÁMETRO
++-------------+---+----------------------------------+
+| 'airlines'  | * | array ponderado de aerolíneas    |
++-------------+---+----------------------------------+
+| 'altitude'  | * | altitud a la que aparecen        |
++-------------+---+----------------------------------+
+| 'frequency' | * | ritmo de aparición, aeronaves/h  |
++-------------+---+----------------------------------+
+| 'heading'   | * | rumbo a volar al aparecer        |
+|    (O)      |   |                                  |
+|  'fixes'    | * | array de fijos a los que ir      |
+|    (O)      |   |                                  |
+|  'route'    | * | ruta con el formato correcto*    |
++-------------+---+----------------------------------+
+| 'speed'     | * | velocidad al aparecer (nudos)    |
++-------------+---+----------------------------------+
+  * *ver index.md para el formato de ruta (por ejemplo, 'BSR.BSR1.KSFO')*
 ```
 
-## Random (default)
+## Random (por defecto)
 
-If the 'type' key is omitted, this spawning method will be used. The
-aircraft will be spawned at random intervals that average out to achieve
-the prescribed spawn rate. Thus, you may randomly get some back-to-back,
-and some massive gaps in your traffic, just as it is most likely to occur
-in real life.
+Si se omite la clave 'type', se usa este método de aparición. Las
+aeronaves aparecen a intervalos aleatorios cuya media da el ritmo de
+aparición indicado. Así, puedes tener al azar algunas aeronaves seguidas
+y algunos huecos enormes en el tráfico, que es lo más probable que ocurra
+en la vida real.
 
 ```text
-       PARAMETERS SPECIFIC TO 'RANDOM':
+       PARÁMETROS ESPECÍFICOS DE 'RANDOM':
 +-----------------------------------------------+
-| only the "bare minimum parameters" are needed |
+| solo hacen falta los «parámetros mínimos»     |
 +-----------------------------------------------+
 ```
 
 ## Cyclic
 
-The cyclic algorithm creates a stream of varying density. This will be more
-predictable than 'random', and can be shaped to your liking. Basically, you
-define the 'frequency', which is the average spawn rate, and an additional
-'variance' parameter that adds some swells and lulls in the traffic. During
-the cycle, the spawn rate will range throughout frequency +/- variation in
-a linear fashion. Spawn rate will start at 'frequency', and steadily
-increase to ('frequency' + 'variation'), then steadily decrease to
-('frequency' - 'variation').
+El algoritmo cyclic crea un flujo de densidad variable. Es más
+predecible que 'random' y se puede moldear a tu gusto. Básicamente,
+defines la 'frequency', que es el ritmo medio de aparición, y un
+parámetro adicional 'variation' que añade picos y valles al tráfico. A lo
+largo del ciclo, el ritmo de aparición recorre de forma lineal el rango
+frequency +/- variation. El ritmo empieza en 'frequency', aumenta
+de forma constante hasta ('frequency' + 'variation') y luego disminuye
+de forma constante hasta ('frequency' - 'variation').
 
 ```text
-               PARAMETERS SPECIFIC TO 'CYCLIC':
-   PARAMETER   REQ        PARAMETER DESCRIPTION         DEFAULT
-+-------------+---+------------------------------------+-------+
-| 'offset'    |   | min into the cycle to start at     | 0     |
-+-------------+---+------------------------------------+-------+
-| 'period'    |   | length of each cycle, in minutes   | 30    |
-+-------------+---+------------------------------------+-------+
-| 'variation' | * | the amount to +/- from 'frequency' | 0     |
-+-------------+---+------------------------------------+-------+
-|     (also include "bare minimum parameters" - see above)     |
-+--------------------------------------------------------------+
+               PARÁMETROS ESPECÍFICOS DE 'CYCLIC':
+   PARÁMETRO   OBL      DESCRIPCIÓN DEL PARÁMETRO         DEFECTO
++-------------+---+----------------------------------------+-------+
+| 'offset'    |   | minuto del ciclo en que empezar        | 0     |
++-------------+---+----------------------------------------+-------+
+| 'period'    |   | duración de cada ciclo, en minutos     | 30    |
++-------------+---+----------------------------------------+-------+
+| 'variation' | * | cantidad a sumar/restar a 'frequency'  | 0     |
++-------------+---+----------------------------------------+-------+
+|   (incluye también los «parámetros mínimos»: ver arriba)         |
++------------------------------------------------------------------+
 ```
 
 ## Wave
 
-The wave algorithm works exactly like the cyclic algorithm, however,
-instead of a linear shift between arrival rates, the arrival rate will
-vary throughout ('frequency' +/- 'variation') in a sinusoidal pattern.
-As a result, less time will be spent right at the average, and the flow
-of traffic will have changes in arrival rates that come along slightly
-sooner. Overall, very similar to cyclic though.
+El algoritmo wave funciona exactamente igual que cyclic, pero, en
+lugar de un cambio lineal entre ritmos de llegada, el ritmo de llegada
+varía a lo largo de ('frequency' +/- 'variation') con un patrón sinusoidal.
+Como resultado, se pasa menos tiempo justo en la media y el flujo
+de tráfico tiene cambios en el ritmo de llegadas que llegan algo
+antes. En conjunto, es muy parecido a cyclic.
 
 ```text
-                PARAMETERS SPECIFIC TO 'WAVE':
-   PARAMETER   REQ        PARAMETER DESCRIPTION         DEFAULT
-+-------------+---+------------------------------------+-------+
-| 'offset'    |   | min into the cycle to start at     | 0     |
-+-------------+---+------------------------------------+-------+
-| 'period'    |   | length of each cycle, in minutes   | 30    |
-+-------------+---+------------------------------------+-------+
-| 'variation' | * | the amount to +/- from 'frequency' | 0     |
-+-------------+---+------------------------------------+-------+
-|     (also include "bare minimum parameters" - see above)     |
-+--------------------------------------------------------------+
+                PARÁMETROS ESPECÍFICOS DE 'WAVE':
+   PARÁMETRO   OBL      DESCRIPCIÓN DEL PARÁMETRO         DEFECTO
++-------------+---+----------------------------------------+-------+
+| 'offset'    |   | minuto del ciclo en que empezar        | 0     |
++-------------+---+----------------------------------------+-------+
+| 'period'    |   | duración de cada ciclo, en minutos     | 30    |
++-------------+---+----------------------------------------+-------+
+| 'variation' | * | cantidad a sumar/restar a 'frequency'  | 0     |
++-------------+---+----------------------------------------+-------+
+|   (incluye también los «parámetros mínimos»: ver arriba)         |
++------------------------------------------------------------------+
 ```
 
 ## Surge
 
-The surge algorithm generates a group of aircraft back to back. For departures
-the spacing is 10 seconds, for arrivals, you can specify the entrail distance
-while in and out of the "surge". This way, a "surge" can be gentle, or extreme,
-and at any arrival rate.
+El algoritmo surge genera un grupo de aeronaves seguidas. En las salidas
+la separación es de 10 segundos; en las llegadas, se puede especificar la
+distancia entre aeronaves (entrail) dentro y fuera de la «oleada» (surge).
+Así, una oleada puede ser suave o extrema, con cualquier ritmo de llegadas.
 
-Note that if you request something that's impossible to deliver, like either...
+Ten en cuenta que, si pides algo imposible de cumplir, como...
 
-- "frequency": 50, "entrail": [ 7, 15] <-- even if all are 7MIT, that's 35acph
-- "frequency": 7,  "entrail": [10, 25] <-- even if all are 25MIT, that's 10acph
-- Note: The above assumes spawn speed of 250kts, for example purposes
+- "frequency": 50, "entrail": [ 7, 15] <-- aunque todas estén a 7 MIT, son 35 acph
+- "frequency": 7,  "entrail": [10, 25] <-- aunque todas estén a 25 MIT, son 10 acph
+- Nota: lo anterior supone una velocidad de aparición de 250 kt, a modo de ejemplo
 
-...the sim will throw a warning in the console advising you that it has
-clamped the arrival rate to match the entrail and speed settings, and it tells
-you what range of frequencies it is mathematically capable of delivering.
+...el simulador lanzará un aviso en la consola indicando que ha
+limitado el ritmo de llegadas para ajustarlo a los valores de entrail y
+de velocidad, y te dice qué rango de frecuencias puede cumplir matemáticamente.
 
 ```text
-              PARAMETERS SPECIFIC TO 'SURGE':
-  PARAMETER  REQ        PARAMETER DESCRIPTION         DEFAULT
+              PARÁMETROS ESPECÍFICOS DE 'SURGE':
+  PARÁMETRO  OBL        DESCRIPCIÓN DEL PARÁMETRO         DEFECTO
 +-----------+---+---------------------------------------------+-------+
-| 'offset'  |   | min into the cycle to start at              | 0     |
+| 'offset'  |   | minuto del ciclo en que empezar             | 0     |
 +-----------+---+---------------------------------------------+-------+
-| 'period'  |   | length of each cycle, in minutes            | 30    |
+| 'period'  |   | duración de cada ciclo, en minutos          | 30    |
 +-----------+---+---------------------------------------------+-------+
-|           |   | array of:                                   |       |
-| 'entrail' | * | [ miles between arrivals during the surge,  | [5.5, | <-- only for arrivals
-|           |   |   miles between arrivals during the lull  ] |  10]  |
+|           |   | array de:                                   |       |
+| 'entrail' | * | [ millas entre llegadas durante la oleada,  | [5.5, | <-- solo para llegadas
+|           |   |   millas entre llegadas durante el valle  ] |  10]  |
 +-----------+---+---------------------------------------------+-------+
-|        (also include "bare minimum parameters" - see above)         |
+|      (incluye también los «parámetros mínimos»: ver arriba)         |
 +---------------------------------------------------------------------+
 ```

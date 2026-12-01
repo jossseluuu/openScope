@@ -1,48 +1,48 @@
-# Naming Convention
+# Convención de nombres
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+> **Nota del fork:** este documento describe el proceso del proyecto original openScope (GitFlow con `develop` y `master`, Slack, publicación mensual). Este fork trabaja con ramas de funcionalidad → pull request a `develop`; `develop` → `main` solo para versiones verificadas; ver [CONTRIBUTING.md](https://github.com/jossseluuu/openScope/blob/develop/CONTRIBUTING.md). Se conserva como referencia histórica.
 
-Each issue and corresponding pull request will be placed in one of the following categories:
+Cada issue y su pull request correspondiente se colocará en una de las siguientes categorías:
 
-- `feature`: addition of a _completely new feature_
-- `enhancement`: notable _improvement or expansion upon an existing feature_
-- `refactor`: code changes that _neither fix a defect nor add functionality_
-- `bugfix`: fix a _defect of the simulator itself_ (regular bug fix)
-- `hotfix`: fix a _defect of the simulator itself_ (emergency fix pushed straight to production)
-- `documentation`: changes to _documentation files only_
+- `feature`: adición de una _funcionalidad completamente nueva_
+- `enhancement`: _mejora o ampliación notable de una funcionalidad existente_
+- `refactor`: cambios de código que _ni corrigen un defecto ni añaden funcionalidad_
+- `bugfix`: corrección de un _defecto del propio simulador_ (corrección de errores habitual)
+- `hotfix`: corrección de un _defecto del propio simulador_ (corrección urgente enviada directamente a producción)
+- `documentation`: cambios _solo en archivos de documentación_
 
-All GitHub issues will be have a label that places it in one of these categories. All branches and pull requests should use names in the shape of `ISSUE_CATEGORY/ISSUE_NUMBER`.
+Todas las issues de GitHub tendrán una etiqueta que las sitúe en una de estas categorías. Todas las ramas y pull requests deben usar nombres con la forma `CATEGORÍA_DE_LA_ISSUE/NÚMERO_DE_LA_ISSUE`.
 
 ```bash
-# Github issue #333 in category 'bugfix'
+# Issue #333 de GitHub en la categoría 'bugfix'
 bugfix/333
 
-# Github issue #321 in category 'feature'
+# Issue #321 de GitHub en la categoría 'feature'
 feature/321
 
-# GitHub issue #347 in category 'refactor'
+# Issue #347 de GitHub en la categoría 'refactor'
 refactor/347
 ```
 
-Pull Requests should reference the issue number in the first line of the description:
+Las pull requests deben referenciar el número de la issue en la primera línea de la descripción:
 
 ```bash
 Resolves #321.
 
-Short description of the purpose of these changes
+Descripción breve del propósito de estos cambios
 ```
 
-## Git Flow Process
+## Proceso Git Flow
 
-The post linked below has a thorough explanation of a very effective git branching strategy. Though slightly modified, our branching strategy and conventions are based heavily on this write-up.
+El artículo enlazado abajo explica a fondo una estrategia de ramas de git muy eficaz. Aunque algo modificadas, nuestra estrategia de ramas y nuestras convenciones se basan en gran medida en ese texto.
 
 [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
 
-Below you will find a helpful flow chart showing the exact git branching strategy employed at openScope. Additional information on the phases of our development lifecycle can be found [here](procesos.md).
+A continuación hay un diagrama de flujo que muestra la estrategia exacta de ramas de git empleada en openScope. Puedes encontrar más información sobre las fases de nuestro ciclo de desarrollo [aquí](procesos.md).
 
 ```text
          +------------------------+-------------------------+-----------------------------------+
-         |      DEVELOPMENT       |         TESTING         |          INITIALIZATION           |
+         |      DESARROLLO        |         PRUEBAS         |          INICIALIZACIÓN           |
          +------------------------+-------------------------+-----------------------------------+
          |                        |                         |              hotfix    hotfix     |
          |                        |                         |              o-o-o-o   o-o-o-o    |

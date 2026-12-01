@@ -10,7 +10,7 @@ The folder must contain, from https://aim-sg.caas.gov.sg/aim-content/uploads/aip
 - SG-AD-2-WSSS-en-GB.html saved as ad2.html; SG-ENR-2.1/4.1/4.4-en-GB.html as SG-ENR-2.1.html, ...
 - the SID and STAR chart PDFs converted with `pdftotext -table` to `.tbl` (their back page carries the
   formal and abbreviated descriptions read by caas_charts.py)
-See docs/aeropuertos/crear-aeropuerto.md.
+See docs/en/aeropuertos/crear-aeropuerto.md.
 
 Written by hand, with their source:
 - airspace: SINGAPORE/JOHOR AIRSPACE COMPLEX (ENR 2.1: 2000 ft to FL250; the lower limit varies from

@@ -12,7 +12,8 @@ comprueba que todos se pueden dibujar.
   poder buscarlos en el código.
 - Unos 25 nodos como máximo; si crece más, se parte en dos diagramas.
 - Sin colores fijos (`style`, `classDef` con colores): el tema claro y el oscuro los dibujan bien por sí solos.
-- Texto en español; `<br/>` para partir líneas largas dentro de un nodo.
+- Texto en el idioma de la página (inglés en `docs/en/`, español en `docs/es/`); `<br/>` para partir líneas largas
+  dentro de un nodo.
 - Cada diagrama, en la página que explica lo que representa, con un párrafo antes que diga qué se ve.
 
 ## Diagramas existentes

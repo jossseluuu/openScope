@@ -1,16 +1,16 @@
-### About this facility
-Albuquerque Combined TRACON and ATCT (ABQ), Albuquerque, New Mexico, USA  
-198,987 annual operations in 2017 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+### Acerca de esta instalación
+TRACON y ATCT combinados de Albuquerque (ABQ), Albuquerque, Nuevo México, EE. UU.  
+198.987 operaciones anuales en 2017 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-This level 8 combined TRACON/ATCT facility controls a number of airfields in Albuquerque and its surrounding areas. Since this is a combined facility, the TRACON and ATC Tower are co-located at Albuquerque International Sunport (KABQ), just over 3 miles from Downtown Albuquerque.
+Esta instalación combinada TRACON/ATCT de nivel 8 controla varios aeródromos de Albuquerque y sus alrededores. Al ser una instalación combinada, la TRACON y la torre de control ATC están ubicadas conjuntamente en el aeropuerto internacional Sunport de Albuquerque (KABQ), a poco más de 3 millas del centro de Albuquerque.
 
-### Airspace
-The ABQ TRACON airspace encompasses a fairly large area around Albuquerque extending from the surface up to 20,000 feet (FL200). Class C airspace exists with tops of 9,400 feet over Albuquerque.
+### Espacio aéreo
+El espacio aéreo de la TRACON de ABQ abarca un área bastante grande alrededor de Albuquerque, desde la superficie hasta 20.000 pies (FL200). Existe espacio aéreo de clase C con techo de 9.400 pies sobre Albuquerque.
 
-### Instrument Procedures
-Most procedures for KABQ are RNAV, so controllers only need to vector arriving aircraft to their final approach course. Different RNAV departures will be used depending on the runway configuration:  
+### Procedimientos de vuelo por instrumentos
+La mayoría de los procedimientos de KABQ son RNAV, por lo que los controladores solo necesitan vectorizar a las aeronaves en llegada hasta su rumbo de aproximación final. Se usarán distintas salidas RNAV según la configuración de pistas:  
 
-| RWYs 21/26 | RWYs 3/8 |
+| Pistas 21/26 | Pistas 3/8 |
 |------------|----------|
 | ADYOS3     | GRZZZ3   |
 | ATOMK3     | JEMEZ3   |
@@ -18,45 +18,45 @@ Most procedures for KABQ are RNAV, so controllers only need to vector arriving a
 | DOOKK3     | RDRNR3   |
 | FYSTA3     |          |  
 
-Non-RNAV departures apply to all runways.
+Las salidas no RNAV se aplican a todas las pistas.
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 N - North Approach
 S - South Approach
 F - Final Approach
 ```
-The airspace available in openscope is a combination of these 3 sectors.
+El espacio aéreo disponible en openScope es una combinación de estos 3 sectores.
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KABQ (Primary Airport)
-Albuquerque International Sunport  
-134,992 annual operations
+#### KABQ (aeropuerto principal)
+Aeropuerto internacional Sunport de Albuquerque  
+134.992 operaciones anuales
 
-Albuquerque Sunport is the largest commercial airport in the state of New Mexico, handling almost 5 million passengers anually. Since 1940, the airport shares its three runways with Kirtland Air Force Base, which also handles rescue and firefighting operations. Runway 3/21 is the primary runway for both departures and arrivals, although runway 8/26 can also be used in heavy traffic conditions. Due to high terrain to the East of the airfield, ILS approaches are not possible into runways 21 and 26, so RNAV approaches are normally used instead.
+El Sunport de Albuquerque es el mayor aeropuerto comercial del estado de Nuevo México y atiende a casi 5 millones de pasajeros al año. Desde 1940, el aeropuerto comparte sus tres pistas con la base de la Fuerza Aérea de Kirtland, que también se encarga de las operaciones de salvamento y extinción de incendios. La pista 3/21 es la principal tanto para salidas como para llegadas, aunque la pista 8/26 también puede utilizarse con tráfico intenso. Debido al terreno elevado al este del aeródromo, no son posibles las aproximaciones ILS a las pistas 21 y 26, por lo que normalmente se utilizan aproximaciones RNAV.
 
 #### KAEG
-Double Eagle II Airport  
-63,843 annual operations  
-11.2nm Northwest of KABQ
+Aeropuerto Double Eagle II  
+63.843 operaciones anuales  
+11,2 nm al noroeste de KABQ
 
-Named after the Double Eagle II balloon, the first balloon to cross the Atlantic Ocean, this airport is located 7 miles Northwest of Downtown Albuquerque. It is used primarily for general and corporate aviation.
+Nombrado en honor al globo Double Eagle II, el primer globo en cruzar el océano Atlántico, este aeropuerto está situado a 7 millas al noroeste del centro de Albuquerque. Se utiliza principalmente para aviación general y corporativa.
 
 #### KE98
 Mid Valley Airpark  
-20,000 annual operations  
-18.0nm Southwest of KABQ
+20.000 operaciones anuales  
+18,0 nm al suroeste de KABQ
 
-Mid Valley Airpark is a fly-in community located in Los Lunas, containing its own privately owned airport which has been accessible to the public since 1970. It houses approximately 200 aircraft used by the residents of the community. All roads within the Airpark also serve as taxiways, called "Auto-Plane Drives"; aircraft have the right of way.
+Mid Valley Airpark es una comunidad fly-in situada en Los Lunas, que cuenta con su propio aeropuerto privado, accesible al público desde 1970. Alberga aproximadamente 200 aeronaves utilizadas por los residentes de la comunidad. Todas las carreteras dentro del Airpark sirven también como calles de rodaje, llamadas «Auto-Plane Drives»; las aeronaves tienen prioridad de paso.
 
 #### KE80
-Alexander Municipal Airport  
-17,520 annual operations  
-26.1nm Southwest of KABQ
+Aeropuerto municipal Alexander  
+17.520 operaciones anuales  
+26,1 nm al suroeste de KABQ
 
-This small airport located in the city of Belen, 30 miles Southwest of Albuquerque, is home to just over 50 aircraft, a skydive club, a propeller maintenance facility, aerial photography, and other aviation businesses. It is also an air operations training site for the United States Air Force.
+Este pequeño aeropuerto, situado en la ciudad de Belén, a 30 millas al suroeste de Albuquerque, alberga algo más de 50 aeronaves, un club de paracaidismo, un taller de mantenimiento de hélices, empresas de fotografía aérea y otros negocios aeronáuticos. También es un centro de entrenamiento de operaciones aéreas de la Fuerza Aérea de los Estados Unidos.
 
-### Additional Resources
-<a href="https://skyvector.com/airport/ABQ/Albuquerque-International-Sunport-Airport" target="_blank">KABQ Charts</a>
-<a href="https://zabartcc.org/files/40" target="_blank">VATSIM SOP</a>
+### Recursos adicionales
+<a href="https://skyvector.com/airport/ABQ/Albuquerque-International-Sunport-Airport" target="_blank">Cartas de KABQ</a>
+<a href="https://zabartcc.org/files/40" target="_blank">SOP de VATSIM</a>

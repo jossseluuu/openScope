@@ -1,109 +1,109 @@
-# Development Processes Checklists
+# Listas de comprobación de los procesos de desarrollo
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+> **Nota del fork:** este documento describe el proceso del proyecto original openScope (GitFlow con `develop` y `master`, Slack, publicación mensual). Este fork trabaja con ramas de funcionalidad → pull request a `develop`; `develop` → `main` solo para versiones verificadas; ver [CONTRIBUTING.md](https://github.com/jossseluuu/openScope/blob/develop/CONTRIBUTING.md). Se conserva como referencia histórica.
 
-## Processes of Each Sprint
+## Procesos de cada sprint
 
-**Note**: In order to complete all of the steps below a user will need:
+**Nota**: para completar todos los pasos siguientes, un usuario necesitará:
 
-- to be a member of the `openscope-admins` team within the openScope team on GitHub
-- have access to the openScope pipeline on Heroku
+- ser miembro del equipo `openscope-admins` dentro del equipo openScope en GitHub
+- tener acceso al pipeline de openScope en Heroku
 
-Each sprint is considered to progress through these three phases. Further details about each phase can be found in the sections below. The development phase lasts the majority of the sprint, with the first two days of the sprint being reserved to the initialization phase, and the last three being reserved to the testing phase.
+Se considera que cada sprint pasa por estas tres fases. Más adelante hay más detalles de cada fase. La fase de desarrollo ocupa la mayor parte del sprint; los dos primeros días se reservan a la fase de inicialización y los tres últimos a la fase de pruebas.
 
-1. __Initialization Phase__ _(first two days)_
-1. __Development Phase__
-1. __Testing Phase__ _(last three days)_
+1. __Fase de inicialización__ _(primeros dos días)_
+1. __Fase de desarrollo__
+1. __Fase de pruebas__ _(últimos tres días)_
 
-The checklists below must be completed at the beginning of the phase for which they are named.
+Las listas de comprobación siguientes deben completarse al comienzo de la fase a la que dan nombre.
 
-_Note: Except on the first merge of a hotfix/bugfix/feature branch, please always use `git merge branchName` with up-to-date local branches, and not `git pull origin branchName`, as the latter forces a non-FF merge, which is often undesirable._
+_Nota: salvo en la primera fusión de una rama hotfix/bugfix/feature, usa siempre `git merge branchName` con las ramas locales actualizadas, y no `git pull origin branchName`, porque este último fuerza una fusión sin avance rápido (non-FF), que a menudo no es deseable._
 
-In total, each sprint cycle will include the following actions in the following order:
+En total, cada ciclo de sprint incluirá las siguientes acciones, en este orden:
 
-1. [Sprint Closeout Procedure](#sprint-closeout-procedure)
-1. [Before Development Phase Checklist](#before-development-phase-checklist)
-1. Proceed with development in accordance with the [Development Procedures](#development-procedures)
-1. [Testing Phase Checklist](#testing-phase-checklist)
-1. [Release Procedure](#release-procedure)
+1. [Procedimiento de cierre del sprint](#procedimiento-de-cierre-del-sprint)
+1. [Lista de comprobación previa a la fase de desarrollo](#lista-de-comprobación-previa-a-la-fase-de-desarrollo)
+1. Continuar con el desarrollo de acuerdo con los [Procedimientos de desarrollo](#procedimientos-de-desarrollo)
+1. [Lista de comprobación de la fase de pruebas](#lista-de-comprobación-de-la-fase-de-pruebas)
+1. [Procedimiento de publicación de versiones](#procedimiento-de-publicación-de-versiones)
 
 ---
 
-## Sprint Closeout Procedure
+## Procedimiento de cierre del sprint
 
-1. Clean up sprint board and milestone.
-    - Ensure they only contain resolved items.
-    - Move any items that have not been resolved.
-1. Close sprint (Zube) and milestone (GitHub).
+1. Limpiar el tablero del sprint y el hito (milestone).
+    - Asegurarse de que solo contienen elementos resueltos.
+    - Mover los elementos que no se hayan resuelto.
+1. Cerrar el sprint (Zube) y el hito (GitHub).
 
-## Before Development Phase Checklist
+## Lista de comprobación previa a la fase de desarrollo
 
-1. Checkout `develop`.
-1. Attempt to merge `master` into `develop` with `git merge master`.
-    - By design, develop should contain no changes, resulting in git replying `Already up-to-date`.
-1. If changes _were_ merged, push to origin.
-1. Delete _previous_ release branch, and leave only the _latest_ release branch.
+1. Cambiar a `develop` (checkout).
+1. Intentar fusionar `master` en `develop` con `git merge master`.
+    - Por diseño, develop no debería contener cambios, de modo que git responde `Already up-to-date`.
+1. Si _sí_ se fusionaron cambios, hacer push a origin.
+1. Borrar la rama de versión _anterior_ y dejar solo la rama de versión _más reciente_.
 
-## Development Procedures
+## Procedimientos de desarrollo
 
-1. Merging feature and bugfix branches:
-    - Use non-FF merges into `develop` via "the green button" or either of the below commands:
-        - `git pull origin feature/###` (merges latest version of upstream branch)
-        - `git merge --no-ff feature/###` (merges local version of branch)
-    - Set/amend the merge commit's message to take the following form:
-        - Include summary of `Merge [category]/### (#[PRNumber])`.
-        - Include description that very briefly explains the purpose of that branch.
-1. Merging hotfix branches:
-    - Use non-FF merges into `master` via "the green button" or either of the below commands:
-        - `git pull origin hotfix/###` (merges latest version of upstream branch)
-        - `git merge --no-ff hotfix/###` (merges local version of branch)
-    - Set/amend the merge commit's message to take the following form:
-        - Include summary of `Merge hotfix/### (#[PRNumber])`.
-        - Include description that very briefly explains the purpose of that branch.
-    - Merge `master` into `develop` with `git merge master`.
-        - Note that this merge _will_ have conflicts due to the different version numbers and CHANGELOG. Resolve and allow the merge commit.
-        - Include summary of `Merge hotfix/### (#[PRNumber]) from master`.
-        - Include the same description in the second line.
+1. Fusión de ramas feature y bugfix:
+    - Usar fusiones non-FF en `develop` mediante «el botón verde» o cualquiera de los comandos siguientes:
+        - `git pull origin feature/###` (fusiona la última versión de la rama remota)
+        - `git merge --no-ff feature/###` (fusiona la versión local de la rama)
+    - Fijar o corregir el mensaje del commit de fusión con la forma siguiente:
+        - Incluir el resumen `Merge [category]/### (#[PRNumber])`.
+        - Incluir una descripción que explique muy brevemente el propósito de esa rama.
+1. Fusión de ramas hotfix:
+    - Usar fusiones non-FF en `master` mediante «el botón verde» o cualquiera de los comandos siguientes:
+        - `git pull origin hotfix/###` (fusiona la última versión de la rama remota)
+        - `git merge --no-ff hotfix/###` (fusiona la versión local de la rama)
+    - Fijar o corregir el mensaje del commit de fusión con la forma siguiente:
+        - Incluir el resumen `Merge hotfix/### (#[PRNumber])`.
+        - Incluir una descripción que explique muy brevemente el propósito de esa rama.
+    - Fusionar `master` en `develop` con `git merge master`.
+        - Ten en cuenta que esta fusión _tendrá_ conflictos por los distintos números de versión y por el CHANGELOG. Resuélvelos y permite el commit de fusión.
+        - Incluir el resumen `Merge hotfix/### (#[PRNumber]) from master`.
+        - Incluir la misma descripción en la segunda línea.
 
-## Testing Phase Checklist
+## Lista de comprobación de la fase de pruebas
 
-At least three days prior to the end of the sprint, we will create a `release` branch that represents the state of the simulator after the current sprint's work. This release branch is temporary and has a short lifespan.  It exists solely to provide a testing environment segregated from both the development and production versions of the app.
+Al menos tres días antes del final del sprint, crearemos una rama `release` que representa el estado del simulador tras el trabajo del sprint en curso. Esta rama de versión es temporal y tiene una vida corta. Existe únicamente para ofrecer un entorno de pruebas separado tanto de la versión de desarrollo como de la de producción de la aplicación.
 
-1. Checkout `develop`.
-1. Create new branch `release/#.#.#` from `develop`.
-1. Open a pull request for `release/#.#.#` into `master`.
-    - Include a title of the version number, eg 'v#.#.#'.
-    - Include a description of copied from the `CHANGELOG`.
-1. On Heroku, change staging app to point to this new release branch.
-1. Broadcast publishing of testing app and seek feedback and/or bug reports. Any bugs should be reported to the `#bugs` room in slack and will be triaged from there.
-1. Merge any applicable bugfix branches into `release/#.#.#`.
-    - Include summary of `Merge bugfix/ (#[PRNumber])`
-    - Then on `develop`, run `git merge release/#.#.#` (results in a FF) and push.
+1. Cambiar a `develop` (checkout).
+1. Crear la nueva rama `release/#.#.#` a partir de `develop`.
+1. Abrir una pull request de `release/#.#.#` a `master`.
+    - Poner como título el número de versión, por ejemplo 'v#.#.#'.
+    - Incluir una descripción copiada del `CHANGELOG`.
+1. En Heroku, cambiar la aplicación de staging para que apunte a esta nueva rama de versión.
+1. Anunciar la publicación de la aplicación de pruebas y pedir comentarios o informes de errores. Cualquier error debe comunicarse en la sala `#bugs` de Slack y se clasificará desde allí.
+1. Fusionar en `release/#.#.#` las ramas bugfix que correspondan.
+    - Incluir el resumen `Merge bugfix/ (#[PRNumber])`
+    - Después, en `develop`, ejecutar `git merge release/#.#.#` (resulta en un FF) y hacer push.
 
-_Only bugfix branches may be merged (to `release/#.#.# --> develop`) during this phase._
+_Durante esta fase solo se pueden fusionar ramas bugfix (a `release/#.#.# --> develop`)._
 
-## Release Procedure
+## Procedimiento de publicación de versiones
 
-1. Checkout `release/#.#.#`.
-1. Commit and push to origin the following finalizations to the release branch.
-    - Set new release's version number in `package.json`.
-    - Clean up changelog file.
-        - Remove the extra empty lines in each section.
-        - Update current sprint's version number and release date.
-    - Use commit message `ARCH - Finalize CHANGELOG and set version number for v#.#.# release`
-1. Merge `release/#.#.#` into `master` by accepting the existing pull request for the `release/#.#.#` branch.
-    - Include summary of `Deploy v#.#.# (#[PRNumber])`.
-1. Checkout `master`.
-1. Create and push a new version tag.
-    - `git tag v#.#.#` and `git push origin v#.#.#`
-1. On the repository's [tags](https://github.com/openscope/openscope/tags) page, find the newly created tag and add release notes.
-    - Include title of the version number, eg `v#.#.#`.
-    - Include a description copied from the `CHANGELOG`.
-1. On Heroku, change staging app to maintenance mode.
-1. Checkout `develop`.
-1. Merge `master` into `develop` with `git merge master` (results in a FF).
-1. Commit with `ARCH - Prepare CHANGELOG and set beta version for upcoming sprint` and push.
-    - Set version number to planned number for this sprint, plus `-BETA`, eg `v#.#.#-BETA`.
-    - Prepare changelog for next sprint by adding sections and whitespace.
+1. Cambiar a `release/#.#.#` (checkout).
+1. Hacer commit y push a origin de las siguientes finalizaciones en la rama de versión.
+    - Fijar el número de versión de la nueva versión en `package.json`.
+    - Limpiar el archivo de changelog.
+        - Quitar las líneas vacías sobrantes de cada sección.
+        - Actualizar el número de versión y la fecha de publicación del sprint en curso.
+    - Usar el mensaje de commit `ARCH - Finalize CHANGELOG and set version number for v#.#.# release`
+1. Fusionar `release/#.#.#` en `master` aceptando la pull request existente de la rama `release/#.#.#`.
+    - Incluir el resumen `Deploy v#.#.# (#[PRNumber])`.
+1. Cambiar a `master` (checkout).
+1. Crear y subir una nueva etiqueta de versión.
+    - `git tag v#.#.#` y `git push origin v#.#.#`
+1. En la página de [etiquetas](https://github.com/openscope/openscope/tags) del repositorio, buscar la etiqueta recién creada y añadir las notas de la versión.
+    - Poner como título el número de versión, por ejemplo `v#.#.#`.
+    - Incluir una descripción copiada del `CHANGELOG`.
+1. En Heroku, poner la aplicación de staging en modo de mantenimiento.
+1. Cambiar a `develop` (checkout).
+1. Fusionar `master` en `develop` con `git merge master` (resulta en un FF).
+1. Hacer commit con `ARCH - Prepare CHANGELOG and set beta version for upcoming sprint` y push.
+    - Fijar el número de versión al número previsto para este sprint, más `-BETA`, por ejemplo `v#.#.#-BETA`.
+    - Preparar el changelog del siguiente sprint añadiendo secciones y espacios en blanco.
 
-_Only hotfix branches may be merged (to `master --> develop`) during the initialization phase. Always add tags and release notes with each hotfix._
+_Durante la fase de inicialización solo se pueden fusionar ramas hotfix (a `master --> develop`). Añade siempre etiquetas y notas de versión con cada hotfix._

@@ -4,7 +4,7 @@
 
 Una única fuente de verdad con las constantes físicas y las reglas ATC del simulador: valor, unidad, norma de la que salen, dónde están implementadas y si un test comprueba que el código coincide.
 
-- **Fuente:** `docs/especificacion/reglas.yaml`. Estas páginas se generan con `node tools/docs/generate-spec.js`; CI falla si no están al día.
+- **Fuente:** `docs/es/especificacion/reglas.yaml` (valores y texto en español) y `docs/en/especificacion/reglas.en.yaml` (texto en inglés). Estas páginas se generan en los dos idiomas con `node tools/docs/generate-spec.js`; CI falla si no están al día o si falta una traducción.
 - **Comprobación:** `test/spec/reglas.spec.js` compara cada regla que tiene `check` con el valor del código.
 - **Identificadores:** `DOMINIO-NNN`. Son estables: el código y los tests los citan en comentarios (por ejemplo `// SEP-002`). No se reutiliza un identificador borrado.
 
@@ -126,6 +126,6 @@ Una única fuente de verdad con las constantes físicas y las reglas ATC del sim
 
 ## Añadir o cambiar una regla
 
-1. Edita `reglas.yaml` (añade `check` si el valor está exportado en el código).
+1. Edita `docs/es/especificacion/reglas.yaml` (añade `check` si el valor está exportado en el código) y su texto en inglés en `docs/en/especificacion/reglas.en.yaml`.
 2. Ejecuta `node tools/docs/generate-spec.js` y `npx ava test/spec/reglas.spec.js`.
 3. Cita el identificador en el código y en los tests que la implementan.

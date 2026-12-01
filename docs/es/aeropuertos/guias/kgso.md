@@ -1,10 +1,10 @@
-# KGSO - Piedmont Triad International Airport
+# KGSO - Aeropuerto internacional Piedmont Triad
 
-## About GSO
-The Piedmont Triad Int'l Airport, locally known as "PTI", is a medium sized airport that primarily serves the Triad region of central North Carolina. The primary cities it serves are Greensboro, Winston-Salem, and High Point. This airport is located on the western side of Greensboro, almost halfway to Winston-Salem. In 2019, GSO had just under 160,000 aircraft operations. GSO is currently a small hub for FedEx.
+## Acerca de GSO
+El aeropuerto internacional Piedmont Triad, conocido localmente como «PTI», es un aeropuerto de tamaño medio que sirve principalmente a la región Triad del centro de Carolina del Norte. Las principales ciudades a las que da servicio son Greensboro, Winston-Salem y High Point. Este aeropuerto está situado en el lado oeste de Greensboro, casi a mitad de camino de Winston-Salem. En 2019, GSO tuvo algo menos de 160.000 operaciones de aeronaves. GSO es actualmente un pequeño hub de FedEx.
 
-## Airspace
-The GSO airspace is fairly large and covers multiple smaller airports in the region from the surface to 12,000 ft in most places. It is bordered to the east by Raleigh TRACON and to the south by Charlotte TRACON.
+## Espacio aéreo
+El espacio aéreo de GSO es bastante grande y abarca varios aeropuertos menores de la región desde la superficie hasta 12.000 ft en la mayoría de las zonas. Limita al este con la TRACON de Raleigh y al sur con la TRACON de Charlotte.
 
-## Procedures
-GSO is served by both of conventional and RNAV departures and arrivals. When the airport is on a southwest flow (as is currently depicted), 23R is typically the departure runway and 23L is used for arrivals. ATC will have aircraft on the TRAKS and BLOCC arrivals cross those fixes, respectively, at 11,000 ft. On the HENBY arrival, aircraft will be cleared to cross HENBY at 12,000 ft. All aircraft must be manually descended from those fixes onward.
+## Procedimientos
+GSO está servido tanto por salidas y llegadas convencionales como RNAV. Cuando el aeropuerto está en flujo suroeste (como se representa actualmente), 23R es normalmente la pista de salida y 23L se usa para llegadas. El ATC hará que las aeronaves en las llegadas TRAKS y BLOCC crucen esos fijos, respectivamente, a 11.000 ft. En la llegada HENBY, se autorizará a las aeronaves a cruzar HENBY a 12.000 ft. Todas las aeronaves deben descender manualmente desde esos fijos en adelante.

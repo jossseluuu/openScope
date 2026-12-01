@@ -1,53 +1,44 @@
-# Aircraft separation
+# Separación de aeronaves
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+## Separación general
 
-## General Separation
+En vuelo, si no se aplica una regla más específica, las aeronaves deben estar separadas al menos 3 nm
+lateralmente o 1000 ft verticalmente. No se registran incidentes de separación para las aeronaves durante su
+primer minuto de vuelo.
 
-While in flight if there is not a more specific rule which applies
-then aircraft must be separated by at least 3nm laterally or 1000 feet
-vertically.  No separation incidents are registered for aircraft in
-their first minute of flight.
+Se emite un aviso para las aeronaves que no tienen separación vertical suficiente y están a menos de 1 nm del
+mínimo de separación aplicable (normalmente 3 nm).
 
-A notice will occur for aircraft which do not have sufficient vertical
-separation and are within 1nm of the applicable separation minimum
-(usually 3nm).
+Se produce una colisión cuando una aeronave está a unos 160 ft o menos de otra. De momento, las aeronaves en
+tierra son inmunes a las colisiones.
 
-Collisions occur when an aircraft is within approximately 160 feet of
-another aircraft. At this time, aircraft on the ground are immune to
-collisions.
+## Rumbos divergentes
 
-## Diverging courses
+Las aeronaves pueden acercarse más si sus rumbos difieren al menos 15 grados y una de ellas ha pasado el punto
+donde se cortan los rumbos. Si los rumbos difieren más de 165 grados, las aeronaves pueden acercarse más una
+vez que la distancia entre ellas aumenta.
 
-Aircraft may approach closer if they are on courses which differ by at
-least 15 degrees and one aircraft has passed the point where the
-courses intersect.  If the headings differ by more than 165 degrees,
-then the aircraft may approach closer once the distance between them
-is increasing.
+## Uso de la pista en sentido contrario
 
-## Opposite direction runway usage
+Se emite un aviso si dos aeronaves a menos de 6 millas una de otra usan la misma pista desde cabeceras
+opuestas (comprobándolo por el rumbo).
 
-A warning will be issued if two aircraft within 6 miles of each other
-are using the same runway from different ends (by checking heading).
+## Separación lateral reducida durante la aproximación a pista
 
-## Reduced lateral separation during runway approach
+Las aeronaves «establecidas» en el localizador de un sistema de aterrizaje instrumental (ILS) suelen poder
+beneficiarse de mínimos de separación reducidos respecto de otras aeronaves en rumbos de aproximación final
+adyacentes. Se considera que una aeronave está plenamente «establecida» cuando está lateralmente a menos de
+160 ft del rumbo de aproximación final. En ese momento se aplican los requisitos de separación lateral
+reducida, que permiten a las aeronaves bajar de 3 nm de separación hasta el valor correspondiente (depende de
+la distancia entre los ejes de las pistas):
 
-Aircraft "established" on the localizer of an Instrument Landing System
-(ILS) are often eligible for reduced separation minima from other aircraft
-on adjacent final approach courses. Aircraft are considered to be fully
-"established" when they are laterally within 160 feet of the final
-approach course. At this point, the lower lateral separation requirements
-will be applied, allowing the aircraft to go under 3nm separation, all the
-way down to the appropriate value (depends on distance between runway
-centerlines):
+  Separación reducida en rumbos de aproximación final adyacentes
+  Véase FAA JO 7110.65, párr. 5-9-6
 
-  Reduced Separation on Adjacent Final Approach Courses
-  See FAA JO 7110.65, para. 5-9-6
-
-  | Dist btwn ctrln (ft) | Separation Minima  |
-  |:--------------------:|:------------------:|
-  | < 2,500'             | Standard Sep (3nm) |
-  | 2,500' --> 3,600'    | 1.0 nautical mile  |
-  | 3,601' --> 4,300'    | 1.5 nautical miles |
-  | 4,301' --> 9,000'    | 2.0 nautical miles |
-  | > 9,000'             | Standard Sep (3nm) |
+  | Dist. entre ejes (ft) | Mínimo de separación       |
+  |:---------------------:|:--------------------------:|
+  | < 2500'               | Separación estándar (3 nm) |
+  | 2500' --> 3600'       | 1,0 milla náutica          |
+  | 3601' --> 4300'       | 1,5 millas náuticas        |
+  | 4301' --> 9000'       | 2,0 millas náuticas        |
+  | > 9000'               | Separación estándar (3 nm) |

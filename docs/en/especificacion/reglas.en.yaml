@@ -1,0 +1,334 @@
+# English text for docs/es/especificacion/reglas.yaml, used by tools/docs/generate-spec.js to generate
+# docs/en/especificacion/*.md. Keys are the stable ids of reglas.yaml; only translated fields appear.
+domains:
+  UNI: Units and references
+  ATM: Atmosphere and wind
+  VEL: Speeds
+  PER: Aircraft performance
+  APP: Approach and landing
+  SEP: Radar separation
+  WAK: Wake turbulence
+  PAR: Parallel runways
+  DEP: Departures and tower
+  ASP: Airspace
+  TER: Terrain and minimum altitudes
+  EMG: Emergencies
+  SCO: Scoring and rule tiers
+  STC: STCA (short-term conflict alert)
+  TCA: TCAS II / ACAS II
+  MSW: MSAW (minimum safe altitude warning)
+  APW: APW (area proximity warning)
+  MET: Meteorology
+
+rules:
+  UNI-001:
+    rule: Distances are shown in nautical miles; internally the engine works in kilometres
+    source: ICAO Annex 5
+    notes: The Earth radius in NM (3440) is used for the conversions; in km it is 6370.88.
+  UNI-002:
+    rule: Aircraft altitudes are in feet above mean sea level; airspace floors and ceilings are in flight levels (hundreds of feet)
+    source: ICAO Annex 5; airport format
+  UNI-003:
+    rule: The headings the player sees are magnetic; each airport declares its variation (positive east)
+    unit: degrees
+    source: Airport format
+  UNI-004:
+    rule: Speeds that are ordered are indicated airspeed (IAS)
+  UNI-005:
+    rule: Default altimeter setting (standard atmosphere)
+    unit: inHg (1013.25 hPa)
+    notes: There is no variable QNH or transition altitude; everything is treated as altitude. It arrives with the meteorology work (#6).
+  ATM-001:
+    rule: True airspeed (TAS) grows linearly with altitude from the indicated airspeed
+    value: TAS = IAS × (1 + 0.000016 × altitude)
+    unit: "+1.6 % per 1000 ft"
+    source: Engine approximation (rule of thumb ≈ 2 % per 1000 ft)
+    notes: >-
+      Audit 2026-11-20. The code comment says "0.16 % per thousand feet" but the value is 1.6 %.
+      Compared with the International Standard Atmosphere (ISA) it falls short at altitude: at FL240 the real TAS is ≈ IAS × 1.45 and the
+      engine gives × 1.38; at FL390 the real value is ≈ × 2.0 and the engine gives × 1.62. It models neither temperature nor Mach.
+  ATM-002:
+    rule: Wind increases with altitude from the surface wind
+    value: "+2 % per 1000 ft"
+    source: Engine approximation
+    notes: The direction does not change with height. The layered profile arrives with dynamic meteorology (#6).
+  ATM-003:
+    rule: Wind is added as a vector to the true airspeed; the aircraft corrects for drift (crab angle)
+    value: GS = TAS + wind (vector)
+    source: Air navigation
+    notes: On the ground the track is locked to the runway centreline so that the wind does not push the aircraft off it.
+  ATM-004:
+    rule: Reference International Standard Atmosphere (ISA)
+    value: 15 °C and 1013.25 hPa at sea level; -1.98 °C per 1000 ft; tropopause at 36 089 ft
+    source: ICAO Doc 7488
+    notes: Not used in the engine yet; it will serve to correct ATM-001.
+  VEL-001:
+    rule: Speed limit below 10 000 ft
+    source: SERA.6001 and annex (Europe); FAA 14 CFR 91.117
+    notes: The engine applies it to all aircraft, with no exceptions by airspace class.
+  VEL-002:
+    rule: In the last 1000 ft before the cleared level, climbs and descents at 1500 ft/min at most (except expedite order, takeoff or RA)
+    value: "1500 ft/min in the last 1000 ft"
+    source: ICAO Doc 8168 Vol I (ACAS procedures, avoiding unnecessary RAs with traffic 1000 ft away); mandatory for operators in Europe
+    notes: Added on 2026-11-20 when TCAS was enabled. Without it almost all RAs were level-offs 1000 ft from another aircraft (the classic level-off RA).
+  PER-001:
+    rule: Standard rate of turn
+    source: ICAO Doc 8168 (rate 1 turn)
+  PER-002:
+    rule: Fraction of the maximum climb rate that is normally used
+    source: Engine approximation
+  PER-003:
+    rule: Fraction of the maximum descent rate that is normally used
+    source: Engine approximation
+  PER-004:
+    rule: Deceleration factor on the ground with brakes
+    source: Engine approximation
+  PER-005:
+    rule: Minimum height to start a turn after takeoff
+    source: ICAO Doc 8168 Vol II (minimum turn height 120 m / 394 ft)
+  PER-006:
+    rule: Maximum anticipation distance to turn before a waypoint (fly-by)
+    source: Engine approximation
+  APP-001:
+    rule: An aircraft is established on the localizer if it is within ~500 ft of the centreline and within 5° of heading difference
+    value: 0.0822894 NM and 5°
+    source: Engine approximation
+  APP-002:
+    rule: An aircraft is established on the glide path if it is within 100 ft of it
+    source: Engine approximation
+  APP-003:
+    rule: Stabilized approach gate
+    unit: ft above the threshold
+    source: Flight Safety Foundation ALAR; operators' stabilized approach criteria
+    notes: Lateral margin of 0.5 NM (STABILIZED_APPROACH_MARGIN_NM) and speed up to 20 kt above the landing speed (realism/RealismController.js, STABILIZED_APPROACH_SPEED_MARGIN_KT). Outside the criteria, go-around.
+  APP-004:
+    rule: Minimum descent altitude of the instrument approach (equivalent to the DH of a CAT I)
+    source: ICAO Annex 6 / Doc 9365 (CAT I, DH 200 ft)
+    notes: Categories II and III arrive with visibility (#6b).
+  APP-005:
+    rule: If the runway is not clear at 200 ft above the threshold, the pilot goes around
+    source: Typical decision height
+  APP-006:
+    rule: Minimum radar separation on final approach
+    value: "EASA 2.5 NM (RECAT-EU, reduced minimum radar separation); ICAO and FAA 3 NM"
+  APP-007:
+    rule: Runway occupancy time on landing by RECAT-EU category (varies between 90 % and 120 % depending on exit and braking)
+    source: Engine approximation
+  SEP-001:
+    rule: Minimum horizontal radar separation in the terminal area
+    notes: En route the standard is 5 NM, but the simulator only represents terminal areas.
+  SEP-002:
+    rule: Minimum vertical separation
+    notes: Tolerance of 50 ft for Mode C resolution while the aircraft settles (VERTICAL_SEPARATION_TOLERANCE_FT).
+  SEP-003:
+    rule: Below 1000 ft AGL radar separation does not apply; runway separation, wake separation and departure rules govern
+    source: ICAO Doc 4444 7 (aerodrome control)
+  SEP-004:
+    rule: A pair that already enters without separation is a loss of the previous sector; it only counts if it is still so after 60 s
+    source: Simulator decision
+  SEP-005:
+    rule: A new aircraft only appears with an extra margin with respect to the others
+    value: "radar separation + 5 NM, vertical + 1000 ft"
+    source: Simulator decision
+  SEP-006:
+    rule: Conflicts are checked every game second
+    source: Simulator decision
+  SEP-007:
+    rule: Departure separation between a departure and an arrival to the same runway
+    unit: NM (the arrival to the threshold)
+  WAK-001:
+    rule: Wake scheme according to the airport's regulatory profile
+    value: "EASA → RECAT-EU; ICAO → ICAO categories (J/H/M/L); FAA → FAA categories"
+  WAK-002:
+    rule: Wake separation on approach, RECAT-EU (leader → follower; no value = radar separation only)
+    source: RECAT-EU (Eurocontrol, 2015)
+  WAK-003:
+    rule: Wake separation on departure, RECAT-EU
+    source: RECAT-EU (Eurocontrol, 2015)
+  WAK-004:
+    rule: Wake separation on approach, ICAO
+  WAK-005:
+    rule: Wake separation on departure, ICAO
+  WAK-006:
+    rule: Wake separation on approach, FAA
+  WAK-007:
+    rule: Wake separation on departure, FAA
+  WAK-008:
+    rule: Default category when the aircraft file does not declare one
+    value: "RECAT-EU from ICAO: J→A, H→B, M→D, L→F. FAA from ICAO: J→SUPER, H→HEAVY, M→LARGE, L→SMALL"
+    source: Engine approximation
+  PAR-001:
+    rule: Parallel runways less than 2500 ft apart are treated as a single runway for wake purposes
+  PAR-002:
+    rule: Independent parallel approaches (no separation between the two aircraft once established on their localizers) if the centrelines are at least this distance apart
+    value: "EASA and ICAO 3400 ft (1035 m); FAA 4300 ft"
+    source: ICAO Doc 4444 6.7.3.2.1 (mode 1); FAA JO 7110.65 5-9-7
+  PAR-003:
+    rule: Simultaneous departures from separate parallel runways if their headings diverge by at least 15°, within 10 NM of the airport
+  DEP-001:
+    rule: Wind limits for runway selection
+    value: "tailwind 5 kt, crosswind 20 kt"
+    source: ICAO Doc 4444 7.2.3 (noise-preferential runways)
+  DEP-002:
+    rule: V1 for rejecting a takeoff
+    value: 0.9 × the aircraft's minimum speed
+    source: Engine approximation (user decision 2026-10-31)
+  DEP-003:
+    rule: Rejected takeoff timings
+    value: "deceleration 4 kt/s; 45 s to vacate the runway; 120 s until it is ready again; above 80 kt, 60 s more (hot brakes)"
+    source: Engine approximation
+  DEP-004:
+    rule: A rejection is justified by an arrival to the same runway closer than the minimum + 1 NM, or by an emergency landing on it in less than 240 s
+    value: "1 NM / 240 s"
+  DEP-005:
+    rule: The automatic tower releases a departure at least 90 s after another takeoff and 120 s after another on the same SID, and not with arrivals closer than the minimum + 2 NM
+    value: "90 s / 120 s / +2 NM"
+    source: Simulator decision
+  DEP-006:
+    rule: Default taxi time to the runway (varies between 85 % and 125 %)
+    source: Simulator decision; each airport can set it per runway (taxiTimes)
+  DEP-007:
+    rule: Two consecutive departures from the same runway one minute apart need headings that diverge by at least 45°
+    source: ICAO Doc 4444 5.6 (separation of departing aircraft)
+    notes: A rule applied by the bots; the engine does not penalize it by itself.
+  ASP-001:
+    rule: An aircraft that leaves all the airspace polygons (laterally or below their floor) is no longer controllable and is removed
+    source: Engine decision
+    notes: For an arrival it counts -200. That is why the bots respect the stepped floors.
+  ASP-002:
+    rule: Entering a restricted area below its ceiling
+    source: ICAO Annex 11 2.17
+  ASP-003:
+    rule: A sector with floor 0 starts at the surface (SFC), also at airports below sea level
+    source: ICAO Annex 11 (CTR from the surface)
+    notes: Before 2026-11-26 an aircraft on the ground at EHAM (-11 ft) was below the CTR, was not controllable and every landing counted as AIRSPACE_BUST.
+  TER-001:
+    rule: Minimum vectoring altitude (MVA) = highest terrain within 3 NM around + 1000 ft clearance
+    value: "+1000 ft, radius 3 NM"
+  TER-002:
+    rule: A minimum altitude violation is considered when the aircraft is more than 100 ft below the MVA (Mode C resolution)
+    source: Mode C resolution
+  TER-003:
+    rule: If the airport publishes a minimum surveillance altitude chart (SMAC/MVA), the MVA is that of the first published area containing the position; outside all of them TER-001 applies
+    value: "minimumVectoringAltitudes field of the airport JSON"
+    source: ICAO Doc 4444 8.6.5.2 (minimum altitudes published by the ATS authority); AIP Hong Kong AD 2-VHHH-SMAC-1
+  EMG-001:
+    rule: Probability that an arrival declares an emergency (game option)
+    value: "none / rare 1 % (default) / occasional 3 % / frequent 10 %"
+    source: User decision (2026-10-31)
+    notes: Only arrivals declare emergencies; own random generator (seed + 7700) so as not to change the traffic.
+  EMG-002:
+    rule: Time of the declaration, between 60 and 720 s after appearing, unless it is already on short final (cleared at less than 12 NM)
+    source: Simulator decision
+  EMG-003:
+    rule: Deadline to land an emergency = estimate of a straight-in approach (200 kt + 240 s of circuit) + 600 s of margin
+    source: Simulator decision
+  EMG-004:
+    rule: Pilots in an emergency refuse holds and transponder code changes, and descend expeditiously
+  SCO-001:
+    rule: Rule tiers (lexicographic priority)
+    value: "0 safety > 1 separation > 2 procedure > 3 efficiency > 4 environment"
+    source: Design decision (rulebook)
+  SCO-002:
+    rule: Points per game event
+    unit: points
+    source: Simulator decision
+    notes: A separation loss (-200) wipes out about 20 moves; that is why the bots are judged by total score.
+  SCO-003:
+    rule: Rulebook rules, their tier and their regulatory reference
+  SCO-004:
+    rule: Scoring of the new events (provisional values, accepted by default on 2026-11-20)
+    unit: points
+    source: Proposal accepted by default on 2026-11-20
+    notes: Provisional values; they are also in SCO-002.
+  STC-001:
+    rule: STCA prediction horizon and step (linear, respecting the cleared altitude)
+    value: "120 s, 5 s steps"
+    source: Eurocontrol, STCA specification (typical horizon of 2 minutes)
+  STC-002:
+    rule: STCA alert levels
+    value: "preventive (amber) if separation will be lost in ≤ 120 s; alert (red) if in ≤ 60 s or already lost"
+    source: Eurocontrol, STCA specification
+  STC-003:
+    rule: The STCA uses the minima of the regulatory profile (radar and vertical - 50 ft), only between controlled aircraft above 1000 ft AGL, and does not alert for pairs separated by other means (same final, independent parallels, divergent departures)
+    value: "minima of SEP-001/SEP-002; exemptions of the separation rule"
+    source: ICAO Doc 4444 8.7; simulator decision
+    notes: The STCA does not score; it alerts. The penalty remains the separation loss.
+  TCA-001:
+    rule: TCAS II v7.1 thresholds by sensitivity level (tau in s, DMOD in NM, ZTHR and ALIM in ft; TA / RA)
+    value:
+      SL2: "< 1000 ft AGL · tau 20 / — · DMOD 0,30 / — · ZTHR 850 / — · ALIM —"
+      SL3: "1000-2350 ft AGL · tau 25 / 15 · DMOD 0,33 / 0,20 · ZTHR 850 / 600 · ALIM 300"
+      SL4: "2350 ft AGL-5000 ft · tau 30 / 20 · DMOD 0,48 / 0,35 · ZTHR 850 / 600 · ALIM 300"
+      SL5: "5000-10 000 ft · tau 40 / 25 · DMOD 0,75 / 0,55 · ZTHR 850 / 600 · ALIM 350"
+      SL6: "10 000-20 000 ft · tau 45 / 30 · DMOD 1,00 / 0,80 · ZTHR 850 / 600 · ALIM 400"
+      SL7: "20 000-42 000 ft · tau 48 / 35 · DMOD 1,30 / 1,10 · ZTHR 850 / 700 · ALIM 600"
+    source: RTCA DO-185B; Eurocontrol ACAS II Guide (verify against the guide before changing them)
+  TCA-002:
+    rule: RA inhibitions
+    value: "no RA below 1000 ft AGL (TA only); no descend RA below 1100 ft AGL; no climb RA at the aircraft's ceiling"
+  TCA-003:
+    rule: Pilot response to a climb or descend RA, after the reaction time; a level-off RA maintains the current altitude
+    value: "1500 ft/min after 5 s"
+    source: ICAO Doc 8168 Vol I (RA response); Eurocontrol ACAS II Guide
+  TCA-004:
+    rule: RA coordination and termination
+    value: "complementary senses (the upper one climbs, the lower one descends, without crossing); 'clear of conflict' after 3 s without a threat and return to the last clearance"
+    source: ICAO Annex 10 Vol IV; Doc 4444 15.7.3
+  TCA-005:
+    rule: An RA scores once per encounter (separation had already failed before)
+    source: Simulator decision (SCO-004)
+  TCA-006:
+    rule: During an RA the crew rejects any altitude order ('unable, TCAS RA'); an order contrary to the RA is a safety violation. The bots cannot give vertical orders to an aircraft in RA
+  TCA-007:
+    rule: TCAS II equipment
+    value: "all aircraft except those of light wake category (L)"
+    source: ACAS II mandate in Europe (more than 5700 kg or 19 seats), approximated by the wake category
+  MSW-001:
+    rule: MSAW alerts if a controlled aircraft will be more than 100 ft below the MVA in the next 30 s (except on final and departures within 10 NM of the airport, and if it is not descending)
+    value: "30 s; tolerance 100 ft"
+    notes: Only at airports with terrain. It does not score; what scores is MINIMUM_ALTITUDE_VIOLATION.
+  APW-001:
+    rule: APW alerts if a controlled aircraft will enter a restricted area below its ceiling in the next 60 s
+    notes: It does not score; what scores is RESTRICTED_AREA_ENTRY.
+  MET-001:
+    rule: Approach categories by visibility (minimum DH and RVR). A runway supports its category (ilsCategory) and the lower ones; with no data, a runway with ILS is CAT I. Commercial aircraft fly up to CAT IIIA, light aircraft CAT I
+    source: ICAO Annex 6; Doc 9365 (CAT IIIA/IIIB DH simplified to 50/20 ft)
+  MET-002:
+    rule: Vertical wind profile of dynamic meteorology (speed = surface × factor + sum; direction veered to the right with height), interpolated between levels
+    source: Simulator approximation (typical boundary layer and jet stream of mid-latitudes)
+    notes: Only in dynamic meteorology; the static one keeps ATM-002.
+  MET-003:
+    rule: Surface wind evolves every minute (bounded random walk) and produces gusts in strong wind
+    value: "±2°/min and ±0.6 kt/min, at most 40° and 10 kt from the initial; gusts 5-15 kt above from 15 kt"
+    source: Simulator approximation
+  MET-004:
+    rule: Low visibility procedures (LVP) with RVR < 550 m or ceiling < 200 ft; in LVP the minimum separation on final rises to 4 NM
+    value: "RVR 550 m · ceiling 200 ft · final 4 NM"
+    source: ICAO Doc 9365 (LVP); final separation in LVP, simulator decision
+  MET-005:
+    rule: Fog episodes (probability per hour according to the airport's climatology, 5 % by default); visibility drops to 150-800 m in 15 min, lasts 30-60 min and lifts in the same way; associated stratus ceiling
+    value: "5 %/h; 150-800 m; 30-60 min"
+    source: Simulator approximation; climatology in the airport JSON (weather.climatology.fogPerHour)
+  MET-006:
+    rule: Thunderstorms (CB) 15-40 NM from the airport, radius 3-6 NM, top FL300-FL450, maximum intensity 3-5; they move with the wind at 10 000 ft, grow in 15 min and live 45-90 min; at most 4 at a time
+    value: "15 %/h by default"
+    source: Simulator approximation; climatology (weather.climatology.thunderstormsPerHour)
+  MET-007:
+    rule: A cell of intensity ≥ 3 is not entered below its top. The pilot requests a deviation if it is going to enter in less than 60 s; entering scores WEATHER_PENETRATION. For the bots, the cells are restricted areas (with a 1 NM margin)
+    value: "intensity 3; 60 s"
+    source: ICAO Doc 4444 8.6.9 (weather deviations); ICAO Doc 9137
+  MET-008:
+    rule: Airport METAR with the metar (or atis) command
+    source: ICAO Annex 3 (METAR format)
+  MET-009:
+    rule: If the wind takes the runways in use beyond their limits (+2 kt margin), it switches to the preferred configuration that complies, with its spawn patterns (no burst of traffic)
+    value: "limits of DEP-001 + 2 kt"
+  MET-010:
+    rule: Below minima at the decision height, go-around; after 2 weather go-arounds, the arrival diverts to its alternate (DIVERSION)
+    value: "2 go-arounds"
+    source: ICAO Annex 6 Part I 4.4.1 (aerodrome operating minima)
+  MET-011:
+    rule: Dynamic meteorology has its own random generator (seed + 8800). In headless mode it is static unless --weather dynamic, so that the bots' evaluation protocol remains comparable; in the browser it is dynamic by default
+    value: "seed + 8800"
+    source: Simulator decision (ADR 0004)

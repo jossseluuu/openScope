@@ -1,40 +1,40 @@
-### Vienna Schwechat International Airport
-Vienna (Wien) Schwechat International Airport is the largest airport in Austria, serving the Austrian capital Vienna. It is located in the town of Schwechat, 11 miles southeast of Vienna. The airport serves as a hub for Austrian Airlines and Eurowings Europe, and is a focus city for Lauda (formerly known as Laudamotion), Anisec Luftfahrt (branded as LEVEL) and Wizz Air.
+### Aeropuerto Internacional de Viena-Schwechat
+El Aeropuerto Internacional de Viena (Wien) Schwechat es el mayor aeropuerto de Austria y da servicio a la capital austriaca, Viena. Está situado en la localidad de Schwechat, a 11 millas al sureste de Viena. El aeropuerto es centro de conexiones de Austrian Airlines y Eurowings Europe, y ciudad de enfoque de Lauda (antes conocida como Laudamotion), Anisec Luftfahrt (con la marca LEVEL) y Wizz Air.
 
-The airport was originally built in 1938 as a military design and production complex. There was just one runway (11/29), which was extended in 1959, and a second runway (16/34) was built in 1972. In 2006 a new control tower was opened which allows for overview of the entire airport.
+El aeropuerto se construyó originalmente en 1938 como un complejo militar de diseño y producción. Había una sola pista (11/29), que se amplió en 1959, y en 1972 se construyó una segunda pista (16/34). En 2006 se inauguró una nueva torre de control que permite una visión de conjunto de todo el aeropuerto.
 
-### Statistics for LOWW, 2018
-27,037,292 passengers
-295,427 tonnes of cargo handled
-241,004 aircraft movements
+### Estadísticas de LOWW, 2018
+27.037.292 pasajeros
+295.427 toneladas de carga manipuladas
+241.004 movimientos de aeronaves
 
-### Airspace
-Wien Radar is located within the LOVV FIR, covering the area surrounding Vienna from SFC to FL245. It also controls a small area of the Budapest FIR from FL055 to FL245.
+### Espacio aéreo
+Wien Radar está situado dentro de la FIR LOVV y cubre el área que rodea Viena desde SFC hasta FL245. También controla una pequeña área de la FIR de Budapest desde FL055 hasta FL245.
 
-Wien Radar is surrounded by the FIRs of Vienna (LOVV), Prague (LKAA), Bratislava (LZBB) and Budapest (LHCC).
+Wien Radar está rodeado por las FIR de Viena (LOVV), Praga (LKAA), Bratislava (LZBB) y Budapest (LHCC).
 
-### Restricted Airspace
-Aircraft departing from runway 29 make a left turn at 1,000 feet due to restricted airspace LOR-15, which lies over the city of Vienna, and extends up to FL100.
+### Espacio aéreo restringido
+Las aeronaves que salen de la pista 29 giran a la izquierda a 1.000 ft debido al espacio aéreo restringido LOR-15, que se encuentra sobre la ciudad de Viena y se extiende hasta FL100.
 
-Aircraft arriving into Vienna cross through restricted airspace LOR-15 when approaching runway 11 and 16. IFR flights are allowed to enter this airspace when approaching the airport eastbound or southbound. There are other exceptions to this restriction, including VFR flights in accordance to prescribed procedures or military operations.
+Las aeronaves que llegan a Viena cruzan el espacio aéreo restringido LOR-15 al aproximarse a las pistas 11 y 16. Los vuelos IFR pueden entrar en este espacio aéreo cuando se aproximan al aeropuerto en dirección este o sur. Hay otras excepciones a esta restricción, como los vuelos VFR conforme a los procedimientos prescritos o las operaciones militares.
 
-### Instrument Procedures
+### Procedimientos de instrumentos
 
-#### Departures
-Aircraft taking off from Vienna follow RNAV SIDs. Each SID has a suffix that correspond to a specific runway.
+#### Salidas
+Las aeronaves que despegan de Viena siguen SID RNAV. Cada SID tiene un sufijo que corresponde a una pista concreta.
 
-| Suffix | Runway          |
-|:------:|:---------------:|
-| A      | 11              |
-| B      | 16              |
-| C      | 29              |
-| D      | 34              |
-| R      | Noise Abatement |
+| Sufijo | Pista                    |
+|:------:|:------------------------:|
+| A      | 11                       |
+| B      | 16                       |
+| C      | 29                       |
+| D      | 34                       |
+| R      | Atenuación de ruido      |
 
-#### Arrivals
-Aircraft descending into Vienna are funneled onto the Approach by RNAV transitions. Each transition has a suffix that corresponds to a specific runway.
+#### Llegadas
+Las aeronaves que descienden a Viena se encauzan hacia la aproximación mediante transiciones RNAV. Cada transición tiene un sufijo que corresponde a una pista concreta.
 
-| Suffix | Runway             |
+| Sufijo | Pista              |
 |:------:|:------------------:|
 | K      | 11                 |
 | L      | 16                 |
@@ -42,51 +42,51 @@ Aircraft descending into Vienna are funneled onto the Approach by RNAV transitio
 | N      | 34                 |
 | U      | 29 RNAV            |
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 Wien Radar (Approach & Departure)
 Wien Director (Final Approach)
 ```
 
-### Other Airports of Interest
+### Otros aeropuertos de interés
 
 ##### LOAN - Wiener Neustadt Ost
-Wiener Neustadt East Airport serves the city of Wiener Neustadt. It is located about 20 miles southwest of Vienna International Airport. The airfield is owned by Diamond Aircraft Industries, which are based in Wiener Neustadt. There have been no commercial flights leaving from Wiener Neustadt Airport since the 1990s.
+El Aeropuerto de Wiener Neustadt Este da servicio a la ciudad de Wiener Neustadt. Está situado a unas 20 millas al suroeste del Aeropuerto Internacional de Viena. El aeródromo es propiedad de Diamond Aircraft Industries, con sede en Wiener Neustadt. No hay vuelos comerciales que salgan del Aeropuerto de Wiener Neustadt desde la década de 1990.
 
-Runway 10/28, 1067m (3501ft), Asphalt
+Pista 10/28, 1067 m (3501 ft), asfalto
 
 ##### LOAV - Vöslau Köttingbrunn
-Vöslau Köttingbrunn Airfield is located in the town of Köttingbrunn, near Vöslau and lies about 15 miles southwest of Vienna International Airport. It is privately owned and serves general aviation airctaft
+El Aeródromo de Vöslau Köttingbrunn está situado en la localidad de Köttingbrunn, cerca de Vöslau, y se encuentra a unas 15 millas al suroeste del Aeropuerto Internacional de Viena. Es de propiedad privada y da servicio a aeronaves de aviación general.
 
-Runway 13/31, 950m (3117ft), Asphalt
-Runway 13/31 Grass, 650m (2132ft), Grass
+Pista 13/31, 950 m (3117 ft), asfalto
+Pista 13/31 hierba, 650 m (2132 ft), hierba
 
-##### LOXT - Tulln Brumowski Air Base
-Brumowski Air Base is located about 3 miles outside the town of Tulln and about 22 miles northeast of Vienna International Airport. It is an Austrian Air Force (German: Österreichische Luftstreitkräft) base and was opened in October of 1939. The base was under American control from 1945 to 1955, and was then handed over to the Austrian police, since Austria did not have an Air Force at the time.
+##### LOXT - Base Aérea Tulln Brumowski
+La Base Aérea Brumowski está situada a unas 3 millas de la localidad de Tulln y a unas 22 millas al noreste del Aeropuerto Internacional de Viena. Es una base de las Fuerzas Aéreas austriacas (en alemán: Österreichische Luftstreitkräfte) y se inauguró en octubre de 1939. La base estuvo bajo control estadounidense de 1945 a 1955 y después se entregó a la policía austriaca, ya que Austria no tenía entonces fuerzas aéreas.
 
-Runway 08/26, 1400m (4593ft), Asphalt
-Runway 08R/26L, 930m (3050ft), Grass
-Runway 13/31, 671m (2200ft), Grass
-Runway 05/23, 1000m (3280ft), Grass
+Pista 08/26, 1400 m (4593 ft), asfalto
+Pista 08R/26L, 930 m (3050 ft), hierba
+Pista 13/31, 671 m (2200 ft), hierba
+Pista 05/23, 1000 m (3280 ft), hierba
 
 ##### LZIB - Bratislava M. R. Stefanik
-Bratislava Airport is the main international airport in Slovakia, and serves the capital Bratislava. The Airport first opened in 1951 and now serves as a hub for Ryanair and Smartwings Slovakia.
+El Aeropuerto de Bratislava es el principal aeropuerto internacional de Eslovaquia y da servicio a la capital, Bratislava. El aeropuerto abrió por primera vez en 1951 y hoy es centro de conexiones de Ryanair y Smartwings Slovakia.
 
-Aircraft departing the airport westbound cross through airspace controlled by Wien Radar. This is the case for some flights going to the UK, Spain or France.
+Las aeronaves que salen del aeropuerto en dirección oeste cruzan espacio aéreo controlado por Wien Radar. Es el caso de algunos vuelos con destino al Reino Unido, España o Francia.
 
-Runway 04/22, 2900m (9515ft), Concrete
-Runway 13/31, 3190m (10466ft), Concrete
+Pista 04/22, 2900 m (9515 ft), hormigón
+Pista 13/31, 3190 m (10466 ft), hormigón
 
-### Videomap
-The video map includes a top down view of LOWW airport.
+### Mapa de vídeo
+El mapa de vídeo incluye una vista cenital del aeropuerto de LOWW.
 
-The videomap also contains:
-* Top down view of LOAN Wiener Neustadt Ost Airfield
-* Top down view of LOAV Vöslau Köttingbrunn Airfield
-* Top down view of LOXT Tulln Brumowski Air Base
-* All VOR navaids within the controlled airspace
-* 20 mile ILS centerlines
+El mapa de vídeo también contiene:
+* Vista cenital del aeródromo de LOAN Wiener Neustadt Ost
+* Vista cenital del aeródromo de LOAV Vöslau Köttingbrunn
+* Vista cenital de la base aérea de LOXT Tulln Brumowski
+* Todas las radioayudas VOR dentro del espacio aéreo controlado
+* Ejes ILS de 20 millas
 
 
-### Additional Resources and Charts
+### Recursos adicionales y cartas
 <a href="https://eaip.austrocontrol.at/" target="_blank">AustroControl</a>

@@ -1,5 +1,5 @@
 /**
- * Pure logic of the dynamic weather (rules MET-* in docs/especificacion/reglas.yaml).
+ * Pure logic of the dynamic weather (rules MET-* in docs/es/especificacion/reglas.yaml).
  *
  * Positions in nm relative to the airport (x east, y north), altitudes in ft, wind directions in degrees
  * (where the wind comes from, true), speeds in knots, visibility in metres.

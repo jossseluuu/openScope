@@ -1,12 +1,12 @@
-### About this facility
-New York TRACON (N90), Westbury, New York, USA
-1,957,764 annual operations in 2019 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+### Acerca de esta instalación
+TRACON de Nueva York (N90), Westbury, Nueva York, EE. UU.
+1.957.764 operaciones anuales en 2019 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-### Airspace
-Widely considered to be the most complex airspace in the world, the New York TRACON (N90) includes three major airports: KJFK, KEWR, and KLGA. Combined, they accumulated 1.29 million aircraft movements in 2019, and an additional 667,000 movements from various New York area satellite airports. With only 9 miles and 14 miles separating KLGA from KJFK and KEWR (respectively), these powerhouse airports are extremely close together, making simultaneous operations with changing runway configurations and countless crossing flows highly difficult.
+### Espacio aéreo
+Considerado ampliamente como el espacio aéreo más complejo del mundo, la TRACON de Nueva York (N90) incluye tres grandes aeropuertos: KJFK, KEWR y KLGA. En conjunto, acumularon 1,29 millones de movimientos de aeronaves en 2019, y otros 667.000 movimientos de diversos aeropuertos satélite del área de Nueva York. Con solo 9 y 14 millas separando KLGA de KJFK y de KEWR (respectivamente), estos aeropuertos gigantes están extremadamente cerca unos de otros, lo que hace muy difíciles las operaciones simultáneas con configuraciones de pista cambiantes y innumerables flujos que se cruzan.
 
-### Sectors Available in openScope
-N90 includes 5 different areas: Kennedy, LaGuardia, Newark, Islip, and Liberty. In this case, we are only simulating the Newark area, operating as the ARD sector, with all other Kennedy sectors combined at ARD.
+### Sectores disponibles en openScope
+N90 incluye 5 áreas distintas: Kennedy, LaGuardia, Newark, Islip y Liberty. En este caso solo simulamos el área de Newark, que opera como el sector ARD, con todos los demás sectores de Kennedy combinados en ARD.
 
 ```
 P - ARD (default, "Yardley")
@@ -18,15 +18,15 @@ H - METRO satellite (unavailable)
 N - departure (unavailable)
 ```
 
-To the east, we border the LaGuardia area, this creates a very tight area east of the airport.
+Al este limitamos con el área de LaGuardia, lo que crea una zona muy ajustada al este del aeropuerto.
 
-### Vectoring Departures
+### Vectorización de salidas
 
-All departures will need to be vectored to join their route. When departing to the northeast, The EWR4 (Newark 4) SID leaves aircraft on a 290 heading so that they turn away from LaGuardia. When departing to the southwest, the SID leaves aircraft on a 220 heading. In both cases, aircraft will start by making slight turns to the east to create some room for their climb. 
+Todas las salidas necesitarán ser vectorizadas para incorporarse a su ruta. Al salir hacia el noreste, la SID EWR4 (Newark 4) deja a las aeronaves con rumbo 290 para que se alejen de LaGuardia. Al salir hacia el suroeste, la SID deja a las aeronaves con rumbo 220. En ambos casos, las aeronaves comenzarán haciendo ligeros virajes hacia el este para crear espacio para su ascenso. 
 
-### Vectoring Arrivals
+### Vectorización de llegadas
 
-KEWR is served by 3 RNAV Arrivals, one from the north (FLOSI#), one from the west (FQM#), and one from the southwest (PHLBO#). There is no set merge point for these 3 flows so vectors are required to properly merge them into a single flow for final.
+KEWR está servido por 3 llegadas RNAV: una desde el norte (FLOSI#), una desde el oeste (FQM#) y una desde el suroeste (PHLBO#). No hay un punto de fusión establecido para estos 3 flujos, por lo que se necesitan vectores para fusionarlos correctamente en un único flujo para la final.
 
-### Additional Resources
-<a href="https://wiki.nyartcc.org/index.php?title=EWR_SOP" target="_blank">VATSIM vZNY's EWR SOP</a>
+### Recursos adicionales
+<a href="https://wiki.nyartcc.org/index.php?title=EWR_SOP" target="_blank">SOP de EWR de vZNY de VATSIM</a>

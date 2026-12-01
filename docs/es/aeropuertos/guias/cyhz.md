@@ -1,154 +1,154 @@
-# CYHZ - Halifax Stanfield International Airport
+# CYHZ - Aeropuerto Internacional de Halifax Stanfield
 
-## About Halifax
+## Sobre Halifax
 
-Halifax Stanfield International Airport is a Canadian airport serving Halifax and mainland Nova Scotia.
-Opened in June 1960, it is now a hub for Air Canada and Air Canada Express.
+El Aeropuerto Internacional de Halifax Stanfield es un aeropuerto canadiense que da servicio a Halifax y a la Nueva Escocia continental.
+Inaugurado en junio de 1960, es hoy un centro de operaciones (hub) de Air Canada y Air Canada Express.
 
-## Statistics
+## Estadísticas
 
-3,908,799 passengers in 2015-2016
-80,278 aircraft movement in 2015-2016
+3.908.799 pasajeros en 2015-2016
+80.278 movimientos de aeronaves en 2015-2016
 
-## Positions
-Not much is known about Halifax due to lack of local knowledge, however from <a href="https://www.liveatc.net/search/?icao=CYHZ" target="_blank">LiveATC feeds</a>, we know that Halifax Terminal on frequency 119.200MHz is used most.
+## Posiciones
+Se sabe poco de Halifax por falta de conocimiento local; sin embargo, por las <a href="https://www.liveatc.net/search/?icao=CYHZ" target="_blank">emisiones de LiveATC</a> sabemos que la posición más usada es Halifax Terminal en la frecuencia 119.200MHz.
 
-|Callsign             | Frequency  | Remarks
+|Indicativo           | Frecuencia | Observaciones
 |---------------------|:----------:|:---------------------------------------------:|
 |"HALIFAX DELIVERY"   | 123.950MHz |                                               |
 |"HALIFAX GROUND"     | 121.900MHz |                                               |
 |"HALIFAX TOWER"      | 118.400MHz |                                               |
 |                     |            |                                               |
-|"HALIFAX TERMINAL"   | 119.200MHz | Frequency used for both departure and arrival |
-|"HALIFAX TERMINAL"   | 118.700MHz | Looks to be seldom used                       |
-|"HALIFAX TERMINAL"   | 128.550MHz | Low altitude, looks to be rarely used         |
+|"HALIFAX TERMINAL"   | 119.200MHz | Frecuencia usada tanto para salidas como para llegadas |
+|"HALIFAX TERMINAL"   | 118.700MHz | Parece usarse rara vez                        |
+|"HALIFAX TERMINAL"   | 128.550MHz | Baja altitud, parece usarse raramente         |
 |                     |            |                                               |
 |"HALIFAX ATIS"       | 118.025MHz |                                               |
 
-## About the Halifax Terminal Control Areas
+## Sobre las áreas de control terminal de Halifax
 
-NAVCanada outlines the airspace boundary around Halifax in their Designated Airspace Handbook. All radar positions (departure, arrival) surrounding Halifax have the callsign "Halifax Terminal". Aircraft leaving the Halifax TCA should be handed over to Moncton Centre.
+NAV CANADA describe el límite del espacio aéreo alrededor de Halifax en su Designated Airspace Handbook. Todas las posiciones de radar (salidas, llegadas) en torno a Halifax usan el indicativo "Halifax Terminal". Las aeronaves que abandonen la TCA de Halifax deben transferirse a Moncton Centre.
 
-<a href="http://prntscr.com/hv4bf4" target="_blank">This diagram</a> may assist in visualising the airspace around Halifax.
+<a href="http://prntscr.com/hv4bf4" target="_blank">Este diagrama</a> puede ayudar a visualizar el espacio aéreo alrededor de Halifax.
 
-## Instrument Procedures
+## Procedimientos instrumentales
 
-Halifax has one Standard Instrument Departure and four Standard Terminal Arrival Routes.
+Halifax tiene una salida instrumental normalizada (SID) y cuatro rutas normalizadas de llegada (STAR).
 
-### Departures
+### Salidas
 
-All departing aircraft will be assigned the Halifax Four departure. The Halifax Four advises pilots to climb to 5000ft on runway heading. Upon receipt of an aircraft on departure, Halifax Terminal should:
+A todas las aeronaves que salgan se les asignará la salida Halifax Four. La Halifax Four indica a los pilotos que asciendan a 5000ft con rumbo de pista. Al recibir una aeronave en salida, Halifax Terminal debe:
 
-* give a direct to a point along the filed route;
-* give vectors to a point along the filed route;
-* issue climb instructions.
+* dar un directo a un punto de la ruta presentada;
+* dar vectores hacia un punto de la ruta presentada;
+* emitir instrucciones de ascenso.
 
-### Arrivals
+### Llegadas
 
-Moncton Centre will assign STARs to aircraft and will give initial descent instructions.
+Moncton Centre asignará las STAR a las aeronaves y dará las instrucciones iniciales de descenso.
 
-Halifax Terminal is responsible for the following:
+Halifax Terminal es responsable de lo siguiente:
 
-* issuing further descent clearances;
-* clearing aircraft onto a final approach, ILS, RNAV, Visual or LOC;
-* ensuring aircraft have sufficient spacing between them.
+* emitir las siguientes autorizaciones de descenso;
+* autorizar a las aeronaves a la aproximación final, ILS, RNAV, visual o LOC;
+* asegurar que las aeronaves mantengan separación suficiente entre sí.
 
-Where possible, Terminal should issue descent clearances to meet the following restrictions:
+Siempre que sea posible, Terminal debe emitir autorizaciones de descenso que cumplan las siguientes restricciones:
 
-* Runway 05
-  * 5000' at PEPTA
-* Runway 14
-  * 5000' at VIMLA
-  * 5000' at ILOTA
-* Runway 23
-  * 5000' at RUDBU
-  * 5000' at PEPTA
-  * 5000' at LOGPO
-* Runway 32
-  * 5000' at MENVO
-  * 5000' at EBLUV
-  * 5000' at NOTUB
+* Pista 05
+  * 5000' en PEPTA
+* Pista 14
+  * 5000' en VIMLA
+  * 5000' en ILOTA
+* Pista 23
+  * 5000' en RUDBU
+  * 5000' en PEPTA
+  * 5000' en LOGPO
+* Pista 32
+  * 5000' en MENVO
+  * 5000' en EBLUV
+  * 5000' en NOTUB
 
-The following fixes are Final Approach Course Fixes, meaning that aircraft can be cleared for an approach after these fixes:
+Los siguientes fijos son fijos de rumbo de aproximación final (FACF), es decir, tras ellos se puede autorizar a las aeronaves a la aproximación:
 
-* ODKAS -> LOC, NDB or RNAV 05
-* TETAR -> ILS or RNAV 14
-* LEROS -> ILS, RNAV or NDB 23
+* ODKAS -> LOC, NDB o RNAV 05
+* TETAR -> ILS o RNAV 14
+* LEROS -> ILS, RNAV o NDB 23
 * VOKIL -> RNAV 32
 
-There are various transitions which can bring aircraft from an Initial Approach Fix to a FACF or onto approach:
+Hay varias transiciones que llevan a las aeronaves desde un fijo de aproximación inicial (IAF) hasta un FACF o directamente a la aproximación:
 
-| Runway | Type of Approach |       Transition names     |
-|--------|:----------------:|:--------------------------:|
-|   05   |   LOC, RNAV(Z)   |        OBNOM, HOROW        |
-|        |     RNAV (Y)     |        PEPTA, GOSUG        |
-|   14   |   ILS, RNAV(Z)   |        MODIR, IGVOP        |
-|        |     RNAV (Y)     |        ILOTA, VIMLA        |
-|   23   |   ILS, RNAV(Z)   |        DUTIR, OTVUV        |
-|        |     RNAV (Y)     |        LOGPO, RUDBU        |
-|   32   |     RNAV (Z)     |        EMBAX, GABAP        |
-|        |     RNAV (Y)     | NOTUB, EBLUV, MENVO, AVRIX |
+| Pista | Tipo de aproximación |   Nombres de transición    |
+|-------|:--------------------:|:--------------------------:|
+|  05   |   LOC, RNAV(Z)       |        OBNOM, HOROW        |
+|       |     RNAV (Y)         |        PEPTA, GOSUG        |
+|  14   |   ILS, RNAV(Z)       |        MODIR, IGVOP        |
+|       |     RNAV (Y)         |        ILOTA, VIMLA        |
+|  23   |   ILS, RNAV(Z)       |        DUTIR, OTVUV        |
+|       |     RNAV (Y)         |        LOGPO, RUDBU        |
+|  32   |     RNAV (Z)         |        EMBAX, GABAP        |
+|       |     RNAV (Y)         | NOTUB, EBLUV, MENVO, AVRIX |
 
-## Sectors Available in openScope
+## Sectores disponibles en openScope
 
 `Halifax Terminal`
 
-## Restricted Airspace
+## Espacio aéreo restringido
 
-There are three restricted airspaces within the Halifax TCAs, CYR717, CYR 747 and CYR748.
+Hay tres espacios aéreos restringidos dentro de las TCA de Halifax: CYR717, CYR 747 y CYR748.
 
-### CYR717 Halifax, Nova Scotia
+### CYR717 Halifax, Nueva Escocia
 
-CYR717 is the airspace within a circle of radius 0.75nm centred on N44°42'43.00" W063°38'04.00", between the surface and 1,700'.
-This is a continuous restriction; aircraft are not permitted to operate within CYR717 without permission from the Controlling Agency.
+CYR717 es el espacio aéreo dentro de un círculo de 0,75nm de radio centrado en N44°42'43.00" W063°38'04.00", entre la superficie y 1.700'.
+Es una restricción continua; las aeronaves no pueden operar dentro de CYR717 sin permiso de la agencia controladora.
 
-This location contains a Candian navy base, CFB Halifax.
+En esta ubicación hay una base de la armada canadiense, CFB Halifax.
 
-### CYR747 Truro, Nova Scotia
+### CYR747 Truro, Nueva Escocia
 
-CYR747 is the airspace within a circle of radius 1nm centred on N45°20'50.00" W063°18'10.00", between the surface and 1,300'.
-This is a continuous restriction; no person should operate an aircraft within the area described unless the flight has been authorised by the Controlling Agency.
+CYR747 es el espacio aéreo dentro de un círculo de 1nm de radio centrado en N45°20'50.00" W063°18'10.00", entre la superficie y 1.300'.
+Es una restricción continua; nadie debe operar una aeronave en el área descrita a menos que el vuelo haya sido autorizado por la agencia controladora.
 
-Within the area is a federal prison for women.
+Dentro del área hay una prisión federal para mujeres.
 
-### CYR748 Halifax, Nova Scotia
+### CYR748 Halifax, Nueva Escocia
 
-CYR748 is the airspace bounded by the following coordinates:
-N44°36'06.00" W063°26'06.00" to
-N44°32'41.00" W063°25'15.00" to
-N44°26'54.00" W063°10'48.00" to
-N44°36'54.00" W063°05'00.00" to
-N44°38'00.00" W063°24'30.00" to
+CYR748 es el espacio aéreo delimitado por las siguientes coordenadas:
+N44°36'06.00" W063°26'06.00" a
+N44°32'41.00" W063°25'15.00" a
+N44°26'54.00" W063°10'48.00" a
+N44°36'54.00" W063°05'00.00" a
+N44°38'00.00" W063°24'30.00" a
 N44°36'06.00" W063°26'06.00"
 
-The restriction applies between the surface and 1,500'.
+La restricción se aplica entre la superficie y 1.500'.
 
-A NOTAM will be issued when this restriction is enforced; no person should operate an aircraft within the area unless the flight has been authorised by the Controlling Agency.
+Se emitirá un NOTAM cuando se aplique esta restricción; nadie debe operar una aeronave en el área a menos que el vuelo haya sido autorizado por la agencia controladora.
 
-This area is mostly over water; there appears to be some sort of naval presence here.
+Esta área está en su mayor parte sobre el mar; parece haber algún tipo de presencia naval.
 
-## Other aerodromes within the Halifax TCA
+## Otros aeródromos dentro de la TCA de Halifax
 
-### Debert Airport, CCQ3
+### Aeropuerto de Debert, CCQ3
 
-Debert Airport is a small airport to the north of the Halifax TCA. It started off as a military base in 1941. The airport and the land around it was purchased by the Government of Nova Scotia. In 1972, The Truro Flying Club was formed and one of its divisions provide training to pilots today. The airport has three runways, 05/23 (3,144ft), 09/27 (5,000ft) and 16/34 (5,001ft).
+El aeropuerto de Debert es un pequeño aeropuerto al norte de la TCA de Halifax. Comenzó como base militar en 1941. El aeropuerto y los terrenos que lo rodean fueron adquiridos por el Gobierno de Nueva Escocia. En 1972 se fundó el Truro Flying Club, una de cuyas divisiones forma hoy a pilotos. El aeropuerto tiene tres pistas: 05/23 (3.144ft), 09/27 (5.000ft) y 16/34 (5.001ft).
 
 ### CFB Shearwater, CYAW
 
-CFB Shearwater is a Canadian Forces Base. It was previously known as Shearwater Heliport until operations here were scaled back in the mid-1990s. The runways here have been opened and closed various times, but today it has one runway for helicopters, runway 16H-34H and four other helipads.
+CFB Shearwater es una base de las Fuerzas Canadienses. Antes se conocía como Shearwater Heliport, hasta que las operaciones se redujeron a mediados de los años 90. Las pistas se han abierto y cerrado varias veces; hoy tiene una pista para helicópteros, la 16H-34H, y otros cuatro helipuertos.
 
-## Videomap
+## Mapa de vídeo
 
-Provided with the videomap is a top down view of the airport's taxiways and runway. Each dashed line on the extended centrelines represents one (1) nautical mile, with each "T" representing four (4) nautical miles.
+El mapa de vídeo incluye una vista cenital de las calles de rodaje y la pista del aeropuerto. Cada línea discontinua sobre las prolongaciones del eje de pista representa una (1) milla náutica, y cada "T" representa cuatro (4) millas náuticas.
 
-The videomap also contains:
+El mapa de vídeo contiene además:
 
-* Top down view of Debert Airport (CCQ3);
-* Runway 16H-34H of Shearwater Heliport;
-* All restricted airspaces;
-* Circles around VORs.
+* Vista cenital del aeropuerto de Debert (CCQ3);
+* Pista 16H-34H de Shearwater Heliport;
+* Todos los espacios aéreos restringidos;
+* Círculos alrededor de los VOR.
 
-## Additional Resources
+## Recursos adicionales
 
-<a href="http://czqm.ca/Charts.aspx" target="_blank">Halifax Charts, Moncton FIR (VATCAN)</a>
+<a href="http://czqm.ca/Charts.aspx" target="_blank">Cartas de Halifax, FIR de Moncton (VATCAN)</a>
 <a href="https://www.navcanada.ca/EN/products-and-services/Documents/DAH_Current_EN.pdf" target="_blank">Designated Airspace Handbook</a>

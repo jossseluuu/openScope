@@ -1,25 +1,25 @@
-# KMEM - Memphis International Airport
+# KMEM - Aeropuerto Internacional de Memphis
 
-## About MEM
-Memphis International Airport (IATA: MEM, ICAO: KMEM, FAA LID: MEM) is a civil-military airport located seven miles (11 km) southeast of Downtown Memphis in Shelby County, Tennessee, United States. MEM is the primary international airport serving Memphis, Tennessee, United States. It covers 3,900 acres (1,600 ha) and has four runways.
+## Sobre MEM
+El Aeropuerto Internacional de Memphis (IATA: MEM, OACI: KMEM, FAA LID: MEM) es un aeropuerto civil-militar situado a siete millas (11 km) al sureste del centro de Memphis, en el condado de Shelby, Tennessee, Estados Unidos. MEM es el principal aeropuerto internacional que da servicio a Memphis, Tennessee. Ocupa 3.900 acres (1.600 ha) y tiene cuatro pistas.
 
-It is home to the FedEx Express global hub, often referred to as the FedEx Superhub or simply the Superhub, which processes many of the company's packages. Non-stop FedEx destinations from Memphis include cities across the continental United States, Canada, Europe, the Middle East, Asia and South America. From 1993 to 2009, Memphis had the largest cargo operations of any airport worldwide. MEM dropped to the second position in 2010, just behind Hong Kong. It still remained the busiest cargo airport in the United States and in the Western Hemisphere, until 2020, when it once again became the world's busiest cargo handling airport due to the surge in ecommerce partly caused by the COVID-19 pandemic. The airport was also a passenger hub for Republic Airlines, which became Northwest Airlines, and continued as a hub when Northwest merged into Delta Air Lines, from 1985 to 2013.
+Es la sede del centro de distribución mundial de FedEx Express, a menudo llamado FedEx Superhub o simplemente Superhub, que procesa muchos de los paquetes de la compañía. Los destinos directos de FedEx desde Memphis incluyen ciudades de todo el territorio continental de Estados Unidos, Canadá, Europa, Oriente Medio, Asia y Sudamérica. De 1993 a 2009, Memphis tuvo las mayores operaciones de carga de todos los aeropuertos del mundo. MEM descendió al segundo puesto en 2010, justo por detrás de Hong Kong. Aun así siguió siendo el aeropuerto de carga más activo de Estados Unidos y del hemisferio occidental hasta 2020, cuando volvió a ser el aeropuerto con mayor manejo de carga del mundo debido al auge del comercio electrónico, causado en parte por la pandemia de COVID-19. El aeropuerto fue también un centro de pasajeros de Republic Airlines, que pasó a ser Northwest Airlines y continuó como centro cuando Northwest se fusionó con Delta Air Lines, de 1985 a 2013.
 
-On the passenger side, MEM averages over 80 passenger flights per day. The 164th Airlift Wing of the Tennessee Air National Guard is based at the co-located Memphis Air National Guard Base, operating C-17 Globemaster III transport aircraft. (Wikipedia)
+En cuanto a pasajeros, MEM registra una media de más de 80 vuelos de pasajeros al día. El 164.º Ala de Transporte Aéreo de la Guardia Nacional Aérea de Tennessee tiene su base en la contigua Base de la Guardia Nacional Aérea de Memphis, y opera aviones de transporte C-17 Globemaster III. (Wikipedia)
 
-## Airspace - Memphis TRACON (M03)
-The M03 airspace sector extends from the surface to 16,000ft with a roughly 40 nautical mile radius from the MEM VOR. Due to the high levels of FedEx traffic, MEM has a Class B airspace.
+## Espacio aéreo - TRACON de Memphis (M03)
+El sector M03 se extiende desde la superficie hasta 16.000 ft con un radio aproximado de 40 millas náuticas desde el VOR MEM. Debido al elevado tráfico de FedEx, MEM tiene espacio aéreo de clase B.
 
-## Procedures
-MEM has a significant number of RNAV and conventional procedures. All RNAV SIDs are RNAV off-the-ground, and RNAV STARs are highly automated, requiring only vectors to the final approach course. A few of these SIDs (AUTMN6, GENEH7, GMBUD7, and NIKEI5) are only useable from 0200L-0600L, due to their consistent conflict with arriving aircraft. For this reason, no aircraft will be automatically assigned these departures (although the user retains the ability to reroute them as necessary). The sim is currently set up for a SOUTH flow. The following runway assignments are recommended for departures:
+## Procedimientos
+MEM dispone de un número importante de procedimientos RNAV y convencionales. Todas las SID RNAV son RNAV desde el suelo, y las STAR RNAV están muy automatizadas y solo requieren vectores hasta el rumbo de aproximación final. Algunas de estas SID (AUTMN6, GENEH7, GMBUD7 y NIKEI5) solo pueden usarse de 0200L a 0600L, por su conflicto constante con las llegadas. Por ello, no se asignarán automáticamente estas salidas a ninguna aeronave (aunque el usuario conserva la posibilidad de reencaminarlas si es necesario). El simulador está configurado actualmente para flujo SUR. Se recomiendan las siguientes asignaciones de pista para las salidas:
 
-| Runway | Departures |
+| Pista | Salidas |
 |--------|------------|
 | 18L    | AZONE, BBKNG, CRSON, GENEH, GMBUD, GOETZ, SELPH |
 | 18C    | AUTMN, BINKY, CHLDR, DUCKZ, GRRIZ, HOTRD, JTEEE, NIKEI, OLEMS, PIEPE, ZUMIT |
 
 
 
-## Additional Resources
-<a href="https://vzmeartcc.org/storage/0/M03%20Standard%20Operating%20Procedures.pdf" target="_blank">vZME - Memphis TRACON (M03) SOPs</a>
-<a href="https://vzmeartcc.org/storage/0/MEM%20ATCT%20SOP.pdf" target="_blank">vZME - Memphis ATCT SOPs</a>
+## Recursos adicionales
+<a href="https://vzmeartcc.org/storage/0/M03%20Standard%20Operating%20Procedures.pdf" target="_blank">vZME - SOP del TRACON de Memphis (M03)</a>
+<a href="https://vzmeartcc.org/storage/0/MEM%20ATCT%20SOP.pdf" target="_blank">vZME - SOP de la torre de Memphis (ATCT)</a>

@@ -1,17 +1,17 @@
-### About this facility
-Detroit TRACON (D21), Detroit, Michigan, USA
-523,508 annual operations in 2016 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+### Acerca de esta instalación
+TRACON de Detroit (D21), Detroit, Michigan, EE. UU.
+523.508 operaciones anuales en 2016 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-Located at Detroit Metro airport, the D21 TRACON provides services to all traffic in and out of the Detroit metropolitan area.
+Situada en el aeropuerto Detroit Metro, la TRACON D21 presta servicio a todo el tráfico desde y hacia el área metropolitana de Detroit.
 
-### Airspace
-The D21 airspace includes an area within a 40nm radius around the Detroit airport up to 15,000ft. It also includes an area of Canadian land to the East. Class B airspace exists with tops of 10,000 over the Detroit Metro area.
+### Espacio aéreo
+El espacio aéreo de D21 incluye un área de 40 nm de radio alrededor del aeropuerto de Detroit hasta 15.000 ft. También incluye una zona de territorio canadiense al este. Existe espacio aéreo de clase B con techo de 10.000 sobre el área de Detroit Metro.
 
-### Instrument Procedures
-The procedures are somewhat automated, with the design of the SIDs and STARs taking some weight off the controllers. departing aircraft must be vectored to their initial fixes and arriving aircraft must be vectored to the final approach course.
+### Procedimientos de vuelo por instrumentos
+Los procedimientos están algo automatizados, y el diseño de las SID y STAR quita algo de carga a los controladores. Las aeronaves en salida deben vectorizarse hasta sus fijos iniciales y las aeronaves en llegada deben vectorizarse hasta el rumbo de aproximación final.
 
-### Sectors Available in openScope
-_To be completed. There is little to no information on the structure of the TRACON._
+### Sectores disponibles en openScope
+_Por completar. Hay poca o ninguna información sobre la estructura de la TRACON._
 ```
 E - East Departure    (unavailable)
 W - West Departure    (unavailable)
@@ -27,48 +27,48 @@ A - West Arrival  (unavailable)
 V - Third Arrival (unavailable)
 ```
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KDTW (Primary Airport)
-Detroit Metropolitan Wayne County Airport  
-393,427 annual operations
+#### KDTW (aeropuerto principal)
+Aeropuerto Metropolitano del condado de Wayne en Detroit  
+393.427 operaciones anuales
 
-Located 15 miles South of Downtown Detroit, DTW is the biggest and busiest airport in the D21 TRACON. It has four main parallel runways, as well as two other crosswind runways which are rarely used. Normally, the outer two runways (4L-22R & 3R-21L) are used for arrivals, while the inner two (4R-22L & 3L-22R) are used for departures. Simulatenous approaches are permitted into the two outer runways.
+Situado a 15 millas al sur del centro de Detroit, DTW es el aeropuerto más grande y transitado de la TRACON D21. Tiene cuatro pistas paralelas principales, así como otras dos pistas de viento cruzado que rara vez se usan. Normalmente, las dos pistas exteriores (4L-22R y 3R-21L) se utilizan para llegadas, mientras que las dos interiores (4R-22L y 3L-22R) se utilizan para salidas. Se permiten aproximaciones simultáneas a las dos pistas exteriores.
 
 #### KPTK
-Oakland County International Airport  
-125,132 annual operations  
-27.3nm North of KDTW
+Aeropuerto internacional del condado de Oakland  
+125.132 operaciones anuales  
+27,3 nm al norte de KDTW
 
-Oakland County Airport is the sixth-busiest airport in the United States without scheduled passenger service. It holds a yearly open house, displaying military and vintage aircraft based at the airport.
+El aeropuerto del condado de Oakland es el sexto aeropuerto más transitado de Estados Unidos sin servicio regular de pasajeros. Celebra una jornada de puertas abiertas anual en la que se exhiben aeronaves militares y de época con base en el aeropuerto.
 
 #### KDET
-Coleman A. Young Municipal Airport  
-65,734 annual operations  
-19.3nm Northeast of KDTW
+Aeropuerto municipal Coleman A. Young  
+65.734 operaciones anuales  
+19,3 nm al noreste de KDTW
 
-Former Detroit City Airport was Detroit's primary airport until 1946-47 when almost all airline flights moved to Willow Run Airport and later to DTW. It is now used primarily for general aviation due to its poximity to Downtown Detroit
+El antiguo Detroit City Airport fue el aeropuerto principal de Detroit hasta 1946-47, cuando casi todos los vuelos de aerolíneas se trasladaron al aeropuerto de Willow Run y después a DTW. Ahora se utiliza principalmente para aviación general debido a su proximidad al centro de Detroit.
 
 #### KARB
-Ann Arbor Municipal Airport  
-63,521 annual operations  
-17.5nm West of KDTW
+Aeropuerto municipal de Ann Arbor  
+63.521 operaciones anuales  
+17,5 nm al oeste de KDTW
 
-The airport is a general aviation facility with mostly smaller corporate and private aircraft, with no scheduled passenger or cargo flights.
+El aeropuerto es una instalación de aviación general con aeronaves corporativas y privadas mayormente pequeñas, sin vuelos regulares de pasajeros ni de carga.
 
 #### KYIP
-Willow Run Airport  
-60,801 annual operations  
-8.1nm West of KDTW
+Aeropuerto de Willow Run  
+60.801 operaciones anuales  
+8,1 nm al oeste de KDTW
 
-Almost all of Detroit's scheduled airline flights used Willow Run until 1958, when the coming of the Jet Age drove traffic to the newly expanded Detroit Metro Airport. It is now used mainly for corporate and general aviation. It is also a hub for cargo airline 'Kalitta Air'.
+Casi todos los vuelos regulares de aerolíneas de Detroit usaron Willow Run hasta 1958, cuando la llegada de la era del reactor desvió el tráfico al recién ampliado aeropuerto Detroit Metro. Ahora se utiliza principalmente para aviación corporativa y general. También es el hub de la aerolínea de carga «Kalitta Air».
 
 #### CYQG
-Windsor Airport  
-25,976 annual operations  
-18nm East of KDTW
+Aeropuerto de Windsor  
+25.976 operaciones anuales  
+18 nm al este de KDTW
 
-Although it is located in Ontario, Canada, Windsor Airport is controlled by D21 due to its proximity to DTW. It's used primarily for general aviation as well as some commercial flights to Toronto and the Caribbean.
+Aunque está situado en Ontario, Canadá, el aeropuerto de Windsor está controlado por D21 debido a su proximidad a DTW. Se utiliza principalmente para aviación general, así como para algunos vuelos comerciales a Toronto y el Caribe.
 
-### Additional Resources
-<a href="http://www.ivaous.org/fdr/SOPs/ZOB/DTW.pdf" target="_blank">IVAO SOP</a>
+### Recursos adicionales
+<a href="http://www.ivaous.org/fdr/SOPs/ZOB/DTW.pdf" target="_blank">SOP de IVAO</a>

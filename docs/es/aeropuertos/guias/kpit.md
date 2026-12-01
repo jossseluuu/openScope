@@ -1,47 +1,47 @@
-### About this facility
-Pittsburgh Combined TRACON and ATCT (PIT), Pittsburgh, Pennsylvania, USA
-274,965 annual operations in 2017 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+### Sobre esta instalación
+TRACON y ATCT combinados de Pittsburgh (PIT), Pittsburgh, Pensilvania, EE. UU.
+274.965 operaciones anuales en 2017 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-This level 9 combined TRACON/ATCT facility controls several airfields around "Steel City". Although the yearly operations have been decreasing for the last 15 years, the facility still handles a large amount of traffic in and out of the Pittsburgh area.
+Esta instalación combinada TRACON/ATCT de nivel 9 controla varios aeródromos alrededor de la "Ciudad del Acero". Aunque las operaciones anuales llevan disminuyendo los últimos 15 años, la instalación sigue gestionando una gran cantidad de tráfico de entrada y salida del área de Pittsburgh.
 
-### Airspace
-The Pittsburgh TRACON airspace encompasses a thirty mile radius around Pittsburgh Airport and extends from the surface up to 15,000 feet.
-Class B airspace exists with tops of 8,000 feet over the Pittsburgh metropolitan area, designed to deconflict noncommunicative VFR traffic from IFR traffic on arrival and departure procedures in and out of the "City of Bridges".
+### Espacio aéreo
+El espacio aéreo del TRACON de Pittsburgh abarca un radio de treinta millas alrededor del Aeropuerto de Pittsburgh y se extiende desde la superficie hasta 15.000 ft.
+Existe espacio aéreo de clase B con techo de 8.000 ft sobre el área metropolitana de Pittsburgh, diseñado para separar el tráfico VFR sin comunicación del tráfico IFR en los procedimientos de llegada y salida de la "Ciudad de los Puentes".
 
-### Instrument Procedures
-The airport contains only one standardized departure (PIT3), which requires aircraft to be vectored to a series of depicted fixes. Although 4 RNAV STAR's are available, controllers must give aircraft descent clearances and vectors to their final approach course.
+### Procedimientos de instrumentos
+El aeropuerto solo tiene una salida normalizada (PIT3), que exige vectorizar a las aeronaves hacia una serie de fijos representados. Aunque hay 4 STAR RNAV disponibles, los controladores deben dar a las aeronaves autorizaciones de descenso y vectores hasta su rumbo de aproximación final.
 
-### Sectors Available in openScope
-_To be completed. There is very little information on the structure of the TRACON._
+### Sectores disponibles en openScope
+_Pendiente de completar. Hay muy poca información sobre la estructura del TRACON._
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KPIT (Primary Airport)
+#### KPIT (aeropuerto principal)
 Pittsburgh International  
-151,339 annual operations
+151.339 operaciones anuales
 
-PIT is the largest and busiest airport in western Pennsylvania, located about 20 miles West of Downtown Pittsburgh. The airport has 4 runways, 3 of which are parallel. Runway 10C-28C is normally used for departures along with 10L-28R in heavy traffic. The outer two runways are primarily used for arrivals and support simultaneous approaches.
+PIT es el mayor y más activo aeropuerto del oeste de Pensilvania, situado a unas 20 millas al oeste del centro de Pittsburgh. El aeropuerto tiene 4 pistas, 3 de ellas paralelas. La pista 10C-28C se usa normalmente para salidas, junto con la 10L-28R cuando hay mucho tráfico. Las dos pistas exteriores se usan principalmente para llegadas y admiten aproximaciones simultáneas.
 
 #### KBVI
 Beaver County  
-63,195 annual operations  
-18.3nm North of KPIT
+63.195 operaciones anuales  
+18,3 nm al norte de KPIT
 
-Small general aviation airfield located 3 miles Northwest of Beaver Falls. It is home to 2 flight schools as well as the Air Heritage Museum.
+Pequeño aeródromo de aviación general situado a 3 millas al noroeste de Beaver Falls. Alberga 2 escuelas de vuelo y el museo Air Heritage.
 
 #### KAGC
 Allegheny County  
-70,377 annual operations  
-16.2nm Southeast of KPIT
+70.377 operaciones anuales  
+16,2 nm al sureste de KPIT
 
-Allegheny County Airport was opened in 1931 and was, at the time, the 3rd largest airport in the country. It is now the primary reliever airport for KPIT, used mainly for private and general aviation due to its close proximity to Downtown Pittsburgh.
+El Aeropuerto del Condado de Allegheny se inauguró en 1931 y era entonces el tercer mayor aeropuerto del país. Hoy es el principal aeropuerto de descongestión de KPIT y se usa sobre todo para aviación privada y general por su cercanía al centro de Pittsburgh.
 
 #### KHLG
 Wheeling Ohio County  
-28,686 annual operations  
-26.8nm Southwest of KPIT
+28.686 operaciones anuales  
+26,8 nm al suroeste de KPIT
 
-Small airfield located 8 miles Northeast of Wheeling, WV used mainly for general aviation.
+Pequeño aeródromo situado a 8 millas al noreste de Wheeling, WV, que se usa principalmente para aviación general.
 
-### Additional Resources
-_Add links to relevant videos, files, etc here_
+### Recursos adicionales
+_Añade aquí enlaces a vídeos, archivos, etc. relevantes_

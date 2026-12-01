@@ -1,84 +1,84 @@
-### About this facility
+### Acerca de esta instalación
 
-Austin Approach/Departure (AUS), Austin, TX, USA  
-199,632 aircraft movements in 2017 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+Aproximación/Salidas de Austin (AUS), Austin, TX, EE. UU.  
+199.632 movimientos de aeronaves en 2017 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-This is the Control Tower position at AUS, serving Austin-Bergstrom International Airport, the main airport for Austin, TX.
+Esta es la posición de torre de control en AUS, que da servicio al aeropuerto internacional Austin-Bergstrom, el principal aeropuerto de Austin, TX.
 
-### Airspace
+### Espacio aéreo
 
-Class C airspace extends to 17,000 feet above sea level, encompassing the area around the airport.
+El espacio aéreo de clase C se extiende hasta 17.000 pies sobre el nivel del mar y abarca el área alrededor del aeropuerto.
 
-### Instrument Procedures
+### Procedimientos de vuelo por instrumentos
 
-##### Austin-Bergstrom International Airport has 7 STAR procedures, and 9 SID procedures.
+##### El aeropuerto internacional Austin-Bergstrom tiene 7 procedimientos STAR y 9 procedimientos SID.
 
-##### STARs
-- BITER9 (Biter), and WLEEE5 (Willie) STARs take aircraft from the east to the airport, uses 17L/35R.
-- BLEWE4 (Blew), and SEWZY4 (Suzie) take aircraft from the north to the airport, uses 17L/35R.
-- DXEEE1 (Dixie) takes aircraft from the south to the airport, uses 17L/35R.
-- KALLA4 (Kalla), and LAIKS2 (Lakes) take aircraft from the west to the airport, uses 17L/35R.
+##### STAR
+- Las STAR BITER9 (Biter) y WLEEE5 (Willie) llevan a las aeronaves desde el este hasta el aeropuerto, usan 17L/35R.
+- BLEWE4 (Blew) y SEWZY4 (Suzie) llevan a las aeronaves desde el norte hasta el aeropuerto, usan 17L/35R.
+- DXEEE1 (Dixie) lleva a las aeronaves desde el sur hasta el aeropuerto, usa 17L/35R.
+- KALLA4 (Kalla) y LAIKS2 (Lakes) llevan a las aeronaves desde el oeste hasta el aeropuerto, usan 17L/35R.
 
-##### SIDs
-- AUS5 (Austin) takes aircraft to the west, uses 17L/35R.
-- AEROZ1 (Aeroz) takes aircraft to the north-west, uses 17R/35L.
-- BNDIA2 (Ben Dia) takes sircraft to the south-west, uses 17R/35L.
-- CWK6 (Centex) takes aircraft to the east, uses 17L/35R.
-- ELOEL2 (Ell-Oh-Ell) takes aircraft to the north, uses 17R/35L.
-- ILEXY2 (Eye-lexy) takes aircraft to the east, uses 17L/35R.
-- MUCKY2 (Mucky) takes aircraft to the west, uses 17R/35L.
-- PALMS2 (Palms) takes sircraft to the south, uses 17L/35R.
-- SAYBR2 (Sabre) takes aircraft to the north, uses 17L/35R.
+##### SID
+- AUS5 (Austin) lleva a las aeronaves hacia el oeste, usa 17L/35R.
+- AEROZ1 (Aeroz) lleva a las aeronaves hacia el noroeste, usa 17R/35L.
+- BNDIA2 (Ben Dia) lleva a las aeronaves hacia el suroeste, usa 17R/35L.
+- CWK6 (Centex) lleva a las aeronaves hacia el este, usa 17L/35R.
+- ELOEL2 (Ell-Oh-Ell) lleva a las aeronaves hacia el norte, usa 17R/35L.
+- ILEXY2 (Eye-lexy) lleva a las aeronaves hacia el este, usa 17L/35R.
+- MUCKY2 (Mucky) lleva a las aeronaves hacia el oeste, usa 17R/35L.
+- PALMS2 (Palms) lleva a las aeronaves hacia el sur, usa 17L/35R.
+- SAYBR2 (Sabre) lleva a las aeronaves hacia el norte, usa 17L/35R.
 
-#### Operation
+#### Operación
 
-##### Preferential RWY
+##### Pista preferente
 
-- LDG 0600-1200: RWY35L and 35R
-- T/O 0600-1200: RWY17L and 17R
-- Cargo ACFT use 17R/35L for T/O and LDG
+- LDG 0600-1200: RWY35L y 35R
+- T/O 0600-1200: RWY17L y 17R
+- Las aeronaves de carga usan 17R/35L para T/O y LDG
 
-##### Traffic note
+##### Nota sobre el tráfico
 
-Traffic to/from the West is usually assigned to RWY17R/35L Traffic to/from the East is usually assigned to RWY17L/35R
+El tráfico hacia/desde el oeste se asigna normalmente a la RWY17R/35L. El tráfico hacia/desde el este se asigna normalmente a la RWY17L/35R.
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 
 ```
 E - East Approach
 S - South Approach
 W - West Approach
 ```
-The airspace available in openScope is a combination of these 3 sectors.
+El espacio aéreo disponible en openScope es una combinación de estos 3 sectores.
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KAUS (Primary Airport)
+#### KAUS (aeropuerto principal)
 
-Austin-Bergstrom International Airport  
-197,949 annual operations
+Aeropuerto internacional Austin-Bergstrom  
+197.949 operaciones anuales
 
-Bergstrom Airport used to be Bergstrom Air Force Base, until 1991 when it was converted to a commercial airport. The 12,250-ft long runway 17R/35L is inherited from the Air Force base, with the accompanying 17L/35R at 9,000 ft on the other side of the field. Both ends of both runways are equipped with ILS, but also have RNAV procedures.
+El aeropuerto de Bergstrom fue la base de la Fuerza Aérea de Bergstrom hasta 1991, cuando se convirtió en aeropuerto comercial. La pista 17R/35L, de 12.250 ft de longitud, se heredó de la base de la Fuerza Aérea, y la 17L/35R, de 9.000 ft, la acompaña al otro lado del campo. Ambas cabeceras de ambas pistas están equipadas con ILS, pero también disponen de procedimientos RNAV.
 
 #### KGTU
 
-Georgetown Municipal Airport
+Aeropuerto municipal de Georgetown
 
-Georgetown Municipal is a small, but busy GA airport to the north of KAUS with a 5000ft long runway 18-36, and 4000ft long 11-29.
+Georgetown Municipal es un pequeño pero concurrido aeropuerto de aviación general al norte de KAUS, con una pista 18-36 de 5000 ft de longitud y una 11-29 de 4000 ft.
 
 #### KEDC
 
-Austin Executive Airport
+Aeropuerto ejecutivo de Austin
 
-Built on the site of the old "Bird's Nest" airport, the Austin Executive airport is another small GA airport to the northeast of KAUS.
+Construido en el emplazamiento del antiguo aeropuerto «Bird's Nest», el aeropuerto ejecutivo de Austin es otro pequeño aeropuerto de aviación general al noreste de KAUS.
 
 #### KHYI
 
 San Marcos
 
-This is another small, busy GA airport to the southwest of KAUS. Also has a flight school.
+Este es otro pequeño y concurrido aeropuerto de aviación general al suroeste de KAUS. También tiene una escuela de vuelo.
 
-### Additional Resources
+### Recursos adicionales
 
-<a href="https://skyvector.com/airport/AUS/Austin-Bergstrom-International-Airport" target="_blank">KAUS Charts</a>
-<a href="https://www.zhuartcc.org/files/SOP%20-%20Austin%20TRACON.pdf" target="_blank">VATSIM SOP</a>
+<a href="https://skyvector.com/airport/AUS/Austin-Bergstrom-International-Airport" target="_blank">Cartas de KAUS</a>
+<a href="https://www.zhuartcc.org/files/SOP%20-%20Austin%20TRACON.pdf" target="_blank">SOP de VATSIM</a>

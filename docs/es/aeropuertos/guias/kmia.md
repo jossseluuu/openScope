@@ -1,17 +1,17 @@
-### About this facility
-Miami ATCT & TRACON (MIA), Miami, Florida, USA
-1.01M annual operations (TRACON) in 2016 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+### Sobre esta instalación
+ATCT y TRACON de Miami (MIA), Miami, Florida, EE. UU.
+1,01 M de operaciones anuales (TRACON) en 2016 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-A part of the Miami Air Traffic Control Tower Facility at Miami International Airport, the Miami TRACON works all traffic below 16,000 in the Miami and Fort Lauderdale metropolitan areas. Miami itself is very, very busy, but the satellite airports within Miami airspace should not be taken lightly either. About 277,000 annual movements involve _neither_ Miami nor Fort Lauderdale, which means even the satellite sectors can bring you down.
+El TRACON de Miami, parte de la instalación de la torre de control de tránsito aéreo del Aeropuerto Internacional de Miami, atiende todo el tráfico por debajo de 16.000 ft en las áreas metropolitanas de Miami y Fort Lauderdale. Miami es muy, muy activo, pero tampoco hay que subestimar los aeropuertos satélite de su espacio aéreo. Unos 277.000 movimientos anuales no involucran _ni_ a Miami _ni_ a Fort Lauderdale, lo que significa que incluso los sectores de los satélites pueden ponerte en apuros.
 
-### Airspace
+### Espacio aéreo
 
 
-### Instrument Procedures
-The procedures are fairly manual, still requiring controllers to issue standard crossing restrictions that are written on the charts as what to expect. There are a few important divisions to note:
+### Procedimientos de instrumentos
+Los procedimientos son bastante manuales: los controladores todavía deben emitir las restricciones de cruce estándar que las cartas indican como "esperadas". Hay algunas divisiones importantes que conviene conocer:
 
-1. There are two sets of SIDs, some in use during daytime (0600-2300 local), and the others used for nighttime noise abatement only.
-Daytime SIDs (0600-2300):
+1. Hay dos conjuntos de SID: unas se usan de día (0600-2300 local) y las otras solo de noche, por atenuación de ruido.
+SID diurnas (0600-2300):
 - EONNS2
 - HEDLY2
 - MIA6
@@ -20,15 +20,15 @@ Daytime SIDs (0600-2300):
 - VALLY2
 - WINCO2
 
-Nighttime SIDs (2300-0600):
-- BSTER2 (west ops only)
-- DEEEP2 (west ops only)
-- HITAG2 (east ops only)
-- JONZI2 (east ops only)
-- POTTR6 (east ops only)
-- SOUBY5 (east ops only)
+SID nocturnas (2300-0600):
+- BSTER2 (solo operaciones al oeste)
+- DEEEP2 (solo operaciones al oeste)
+- HITAG2 (solo operaciones al este)
+- JONZI2 (solo operaciones al este)
+- POTTR6 (solo operaciones al este)
+- SOUBY5 (solo operaciones al este)
 
-### Sectors Available in OpenScope
+### Sectores disponibles en OpenScope
 ```
 V - Final North (default)
 ----------------------------------------
@@ -47,76 +47,76 @@ G - FLL Satellite (unavailable)
 H - TMB Arrival (unavailable)
 ```
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KMIA (Primary Airport)
+#### KMIA (aeropuerto principal)
 Miami International
-426,474 annual operations
+426.474 operaciones anuales
 
-Miami is, of course, the busiest airport being served by Miami TRACON. Due to prevailing east winds, the runways are aligned east west, and frequently operates in an east flow with well-directed winds. This also works well for noise abatement, as the aircraft are naturally departing over the water, rather than over populated areas.
+Miami es, por supuesto, el aeropuerto más activo de los atendidos por el TRACON de Miami. Debido a los vientos predominantes del este, las pistas están alineadas este-oeste y con frecuencia se opera en flujo este, con vientos bien orientados. Esto también favorece la atenuación de ruido, ya que las aeronaves despegan de forma natural sobre el mar y no sobre zonas pobladas.
 
-During periods of high arrival volume, Miami utilizes land-and-hold-short operations (LAHSO) for arrivals on Runway 9 and Runway 12. Typically, Runway 9 arrivals keep the full length, and B737/A320 and similar (or smaller) aircraft land Runway 12 with instructions to hold short of Runway 9. This is most frequently the way the operation is run, though controllers have the ability to change it on the fly.
+Durante los periodos de mucho volumen de llegadas, Miami utiliza operaciones de aterrizaje y espera corto (LAHSO) para las llegadas a la pista 9 y a la pista 12. Normalmente, las llegadas a la pista 9 mantienen toda la longitud, y los B737/A320 y similares (o más pequeños) aterrizan en la pista 12 con instrucciones de esperar antes de la pista 9. Esta es la forma más habitual de operar, aunque los controladores pueden cambiarla sobre la marcha.
 
-During periods of high departure volume, Miami utilizes mostly Runway 8R, with Runway 9 being used for some heavy aircraft, assignment often determined based on parking position.
+Durante los periodos de mucho volumen de salidas, Miami usa sobre todo la pista 8R, y la pista 9 se utiliza para algunas aeronaves pesadas; la asignación suele depender de la posición de estacionamiento.
 
-MIA does not have any final monitor positions, and thus are unable to conduct simultaneous independent parallel approaches. Staggered separation must be used if parallel arrivals are in use.
+MIA no dispone de posiciones de monitor de final y, por tanto, no puede realizar aproximaciones paralelas independientes simultáneas. Si se usan llegadas en paralelo, debe aplicarse separación escalonada.
 
 #### KFLL
 Fort Lauderdale / Hollywood International
-306,728 annual operations  
-18.2nm north-northeast of KMIA
+306.728 operaciones anuales  
+18,2 nm al nornoreste de KMIA
 
-In terms of airspace, Fort Lauderdale is a very short distance away from Miami, and it is probably only for this reason that Fort Lauderdale does not have its own TRACON. It is a pretty busy place, and due to the proximity to another high volume airport (Miami), there is simply not a lot of room to get creative in the areas between these airports. It has two parallel east-west aligned runways (which roughly parallel Miami's), 10L and 10R. There is more general aviation traffic at KFLL than KMIA, but it is still overwhelmingly air carrier dominated (look to TMB and OPF for the GA activity).
+En cuanto a espacio aéreo, Fort Lauderdale está a muy poca distancia de Miami, y probablemente solo por ello no tiene su propio TRACON. Es un lugar bastante activo y, debido a la proximidad de otro aeropuerto de gran volumen (Miami), simplemente no hay mucho margen para ser creativo en las zonas entre ambos aeropuertos. Tiene dos pistas paralelas alineadas este-oeste (que son aproximadamente paralelas a las de Miami), 10L y 10R. Hay más tráfico de aviación general en KFLL que en KMIA, pero sigue estando abrumadoramente dominado por las compañías aéreas (para la aviación general, véanse TMB y OPF).
 
 #### KTMB
 Miami Executive (Tamiami)
-282,066 annual operations
-11.8nm southwest of KMIA
+282.066 operaciones anuales
+11,8 nm al suroeste de KMIA
 
-A MIA satellite whose traffic is composed mostly of itinerant general aviation traffic, which means the place can be a beehive of VFR during peak periods. Other than charters for the "top 1%", this airport exists solely to quench the people's thirst for a place to do pattern work, or to fly into and out of on the weekends. This is the kind of place for which "snowbirds" and "weekend warriors" get their names.
+Un satélite de MIA cuyo tráfico se compone sobre todo de aviación general itinerante, lo que significa que puede ser un avispero de VFR en las horas punta. Aparte de los chárteres para el "1 %", este aeropuerto existe únicamente para saciar la sed de la gente de tener un lugar donde hacer circuitos de tránsito o al que ir y volver volando los fines de semana. Es el tipo de lugar que da nombre a los "snowbirds" y a los "weekend warriors".
 
 #### KHWO
 North Perry
-190,955 annual operations
-12.6nm north-northeast of KMIA
+190.955 operaciones anuales
+12,6 nm al nornoreste de KMIA
 
-A FLL satellite south of the Fort Lauderdale area.
+Un satélite de FLL al sur del área de Fort Lauderdale.
 
 #### KPMP
 Pompano Beach Airpark
-186,534 annual operations
-28.7nm north-northeast of KMIA
+186.534 operaciones anuales
+28,7 nm al nornoreste de KMIA
 
-A FLL satellite north of the Fort Lauderdale area.
+Un satélite de FLL al norte del área de Fort Lauderdale.
 
 #### KFXE
 Fort Lauderdale Executive
-174,391 annual operations
-24.9nm north-northeast of KMIA
+174.391 operaciones anuales
+24,9 nm al nornoreste de KMIA
 
-A FLL satellite airport with traffic destined for the Fort Lauderdale area.
+Un aeropuerto satélite de FLL con tráfico destinado al área de Fort Lauderdale.
 
 #### KPBI
 Palm Beach International
-148,896 annual operations (airport)
-300,983 annual operations (TRACON)
+148.896 operaciones anuales (aeropuerto)
+300.983 operaciones anuales (TRACON)
 
-Our neighbors to the north of Miami, Palm Beach airport and its Palm Beach TRACON work closely with Miami TRACON. It is far less busy than Miami, but does control a fairly large area.
+Nuestros vecinos al norte de Miami: el aeropuerto de Palm Beach y su TRACON de Palm Beach trabajan en estrecha colaboración con el TRACON de Miami. Tiene mucha menos actividad que Miami, pero controla un área bastante grande.
 
 #### KOPF
 Miami Opa Locka Executive
-141,195 annual operations
-6.7nm north of KMIA
+141.195 operaciones anuales
+6,7 nm al norte de KMIA
 
-A busy FLL satellite airport with the majority of corporate traffic destined for the Miami area.
+Un aeropuerto satélite de FLL con mucha actividad, con la mayoría del tráfico corporativo destinado al área de Miami.
 
 #### KBCT
 Boca Raton
-88,269 annual operations
-36.2nm north-northeast of KMIA
+88.269 operaciones anuales
+36,2 nm al nornoreste de KMIA
 
-Boca is pictured on the Miami video map, and is right along the northern perimeter depicted in openScope. However, due to the actual stratification of the airspace, altitudes 4,000 and down over the Boca Raton airport are controlled by Palm Beach TRACON, meaning Miami TRACON will be handing aircraft off to Palm Beach rather than directly providing approach and departure services at this airport.
+Boca aparece en el mapa de vídeo de Miami y está justo en el perímetro norte representado en openScope. Sin embargo, por la estratificación real del espacio aéreo, las altitudes de 4.000 ft e inferiores sobre el aeropuerto de Boca Raton las controla el TRACON de Palm Beach, por lo que el TRACON de Miami transferirá las aeronaves a Palm Beach en lugar de prestar directamente servicios de aproximación y salida en este aeropuerto.
 
-### Additional Resources
-<a href="https://www.youtube.com/watch?v=zb5nvUY6IRY" target="_blank">Miami Approach (Final) footage</a>
-<a href="https://www.youtube.com/watch?v=fvD1-SBq0hg" target="_blank">Miami Approach footage during radar outage</a>
+### Recursos adicionales
+<a href="https://www.youtube.com/watch?v=zb5nvUY6IRY" target="_blank">Grabación de la aproximación (final) de Miami</a>
+<a href="https://www.youtube.com/watch?v=fvD1-SBq0hg" target="_blank">Grabación de la aproximación de Miami durante una caída del radar</a>

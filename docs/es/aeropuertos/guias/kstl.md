@@ -1,16 +1,16 @@
-### About this facility
-St. Louis TRACON (T75), St. Charles, Missouri, USA
-298,728 annual operations in 2017 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
+### Sobre esta instalación
+TRACON de St. Louis (T75), St. Charles, Misuri, EE. UU.
+298.728 operaciones anuales en 2017 (<a href="https://aspm.faa.gov/opsnet/sys/Tracon.asp" target="_blank">FAA ATADS</a>)
 
-Located 3 miles north of the Spirit of St. Louis airport (SUS), the T75 TRACON controls all traffic in and out of the Greater St. Louis area.
+Situado a 3 millas al norte del aeropuerto Spirit of St. Louis (SUS), el TRACON T75 controla todo el tráfico de entrada y salida del área de Greater St. Louis.
 
-### Airspace
-The T75 airspace encompasses a large area extending 40nm from St. Louis Lambert Int'l (STL), from the surface up to and including 15,000. The T75 TRACON also controls the Scott Shelf, located to the Southeast, up to 6,000ft. Class B airspace exists with tops of 8,000 over the Greater St. Louis area.
+### Espacio aéreo
+El espacio aéreo de T75 abarca una gran área que se extiende 40 nm desde St. Louis Lambert Int'l (STL), desde la superficie hasta 15.000 ft inclusive. El TRACON T75 también controla el escalón de Scott, situado al sureste, hasta 6.000 ft. Existe espacio aéreo de clase B con techo de 8.000 ft sobre el área de Greater St. Louis.
 
-### Instrument Procedures
-Most of the procedures are RNAV and contain both speed and altitude restrictions, taking a lot of weight off the controllers. Arriving aircraft must still be vectored to their final approach course.
+### Procedimientos de instrumentos
+La mayoría de los procedimientos son RNAV y contienen restricciones de velocidad y de altitud, lo que quita mucha carga a los controladores. Las aeronaves en llegada deben seguir vectorizándose hasta su rumbo de aproximación final.
 
-### Sectors Available in openScope
+### Sectores disponibles en openScope
 ```
 F - Final  (default)
 N - North Arrival  (unavailable)
@@ -19,48 +19,48 @@ D - Departure      (unavailable)
 L - Low/Satellite  (unavailable)
 ```
 
-### Airports of Interest
+### Aeropuertos de interés
 
-#### KSTL (Primary Airport)
+#### KSTL (aeropuerto principal)
 St. Louis Lambert International  
-194,173 annual operations
+194.173 operaciones anuales
 
-Originally a balloon launching base, Lambert Field became the first airport with an air traffic control system; The first controller, Archie League, communicated with pilots by waving flags. Since then, the airport has grown and become the busiest airport in Missouri, with three main parallel runways and one crosswind runway. In calm winds, runway 30R/12L is the main arrival runway and 30L/12R the primary departure runway. In heavy traffic, runway 29/11 is also used for both departures and arrivals. Simulatenous approaches are permitted to runways 30R/12L and 29/11.
+Originalmente una base de lanzamiento de globos, Lambert Field fue el primer aeropuerto con un sistema de control de tránsito aéreo; el primer controlador, Archie League, se comunicaba con los pilotos agitando banderas. Desde entonces el aeropuerto ha crecido y se ha convertido en el más activo de Misuri, con tres pistas paralelas principales y una pista de viento cruzado. Con viento en calma, la pista 30R/12L es la principal de llegadas y la 30L/12R la principal de salidas. Con mucho tráfico, la pista 29/11 también se usa para salidas y llegadas. Se permiten aproximaciones simultáneas a las pistas 30R/12L y 29/11.
 
 #### KSUS
-Spirit of St. Louis Airport  
-118,452 annual operations  
-14.2nm Southwest of KSTL
+Aeropuerto Spirit of St. Louis  
+118.452 operaciones anuales  
+14,2 nm al suroeste de KSTL
 
-The airport is named after the single engine aircraft "Spirit of St. Louis", flown by Charles Lindbergh in 1927, on the first solo non-stop transatlantic flight from New York to Paris. The airport has two parallel runways and is used primarily for general and corporate aviation.
+El aeropuerto lleva el nombre de la aeronave monomotor "Spirit of St. Louis", pilotada por Charles Lindbergh en 1927 en el primer vuelo transatlántico en solitario y sin escalas de Nueva York a París. El aeropuerto tiene dos pistas paralelas y se usa principalmente para aviación general y corporativa.
 
 #### KCPS
-St. Louis Downtown Airport  
-109,557 annual operations  
-14.7nm Southeast of KSTL
+Aeropuerto del centro de St. Louis  
+109.557 operaciones anuales  
+14,7 nm al sureste de KSTL
 
-Located only 1 mile from downtown St. Louis, the airport is used by many business aircraft visiting the region.
+Situado a solo 1 milla del centro de St. Louis, el aeropuerto lo usan muchas aeronaves de negocios que visitan la región.
 
 #### KSET
-St. Charles County Smartt Airport  
-60,720 annual operations  
-11.2nm North of KSTL
+Aeropuerto Smartt del condado de St. Charles  
+60.720 operaciones anuales  
+11,2 nm al norte de KSTL
 
-Used as a Navy Training site during World War II, Smartt field is now a small airport used almost exclusively for general aviation.
+Utilizado como lugar de entrenamiento de la Armada durante la Segunda Guerra Mundial, Smartt Field es hoy un pequeño aeropuerto que se usa casi exclusivamente para aviación general.
 
 #### KALN
-St. Louis Regional Airport  
-39,828 annual operations  
-17.4nm Northeast of KSTL
+Aeropuerto Regional de St. Louis  
+39.828 operaciones anuales  
+17,4 nm al noreste de KSTL
 
-St. Louis Regional is a small general aviation airport located 4 miles east of Alton, Illinois.
+St. Louis Regional es un pequeño aeropuerto de aviación general situado a 4 millas al este de Alton, Illinois.
 
 #### KBLV
-MidAmerica St. Louis Airport / Scott AFB  
-25,854 annual operations  
-27.9nm Southeast of KSTL
+Aeropuerto MidAmerica St. Louis / Scott AFB  
+25.854 operaciones anuales  
+27,9 nm al sureste de KSTL
 
-MidAmerica Airport is co-located on the grounds of Scott Air Force Base; The Northern side is used for civilian operations and Southern side is owned by the U.S. Air Force. It was originally built in 1997 as a reliever airport for STL.
+El Aeropuerto MidAmerica comparte terreno con la Base de la Fuerza Aérea de Scott; el lado norte se usa para operaciones civiles y el lado sur pertenece a la Fuerza Aérea de EE. UU. Se construyó originalmente en 1997 como aeropuerto de descongestión de STL.
 
-### Additional Resources
-<a href="https://kcartcc.com/storage/files/T75%20TRACON%20SOP_1566503142.pdf" target="_blank">VATSIM SOP</a>
+### Recursos adicionales
+<a href="https://kcartcc.com/storage/files/T75%20TRACON%20SOP_1566503142.pdf" target="_blank">SOP de VATSIM</a>

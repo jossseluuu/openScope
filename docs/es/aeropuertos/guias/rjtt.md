@@ -1,40 +1,40 @@
-# RJTT - Tokyo International Airport
+# RJTT - Aeropuerto Internacional de Tokio
 
-## About this facility
+## Sobre esta instalación
 
-Tokyo International Airport (alternatively referred to as Haneda Airport) is an international airport in Tokyo, Japan. 
+El Aeropuerto Internacional de Tokio (también llamado aeropuerto de Haneda) es un aeropuerto internacional de Tokio, Japón. 
 
-Opened in 1931 as the Haneda Airfield with a less than 1000ft long runway, the airport has grown into world's fifth busiest airport by passenger traffic. Although since the construction of nearby Narita International Airport (ICAO: RJAA, IATA: NRT) in 1978 the airport has been primarily used for domestic flights, the third terminal for international flights was comlpeted in 2010, reopening the airport to the world.
+Inaugurado en 1931 como Aeródromo de Haneda con una pista de menos de 1000 ft, el aeropuerto ha crecido hasta ser el quinto del mundo por tráfico de pasajeros. Aunque desde la construcción del cercano Aeropuerto Internacional de Narita (OACI: RJAA, IATA: NRT) en 1978 se ha usado sobre todo para vuelos nacionales, en 2010 se completó la tercera terminal para vuelos internacionales, que reabrió el aeropuerto al mundo.
 
-## Positions
+## Posiciones
 
-|Callsign             | Frequency  | Remarks
+|Indicativo           | Frecuencia | Observaciones
 |---------------------|:----------:|:---------------------------------------------:|
-|"TOKYO DELIVERY"     | 121.825MHz | Primary                                       |
-|                     | 121.875MHz | When assigned                                 |
-|"TOKYO GROUND"       | 118.225MHz | East side of the airport (Terminal 2 Apron)   |
-|                     | 121.625MHz | West side of RWY16R/34L (Terminal 3 Apron)    |
-|                     | 121.700MHz | East side of RWY16R/34L (Terminal 1 Apron)    |
-|                     | 121.975MHz | R Area Apron, RWY05/23 bridge and island      |
-|                     | 122.075MHz | N and Q Area (North of airport)               |
+|"TOKYO DELIVERY"     | 121.825MHz | Primaria                                      |
+|                     | 121.875MHz | Cuando se asigne                              |
+|"TOKYO GROUND"       | 118.225MHz | Lado este del aeropuerto (plataforma de la Terminal 2) |
+|                     | 121.625MHz | Lado oeste de RWY16R/34L (plataforma de la Terminal 3) |
+|                     | 121.700MHz | Lado este de RWY16R/34L (plataforma de la Terminal 1)  |
+|                     | 121.975MHz | Plataforma del área R, puente de RWY05/23 e isla |
+|                     | 122.075MHz | Áreas N y Q (norte del aeropuerto)            |
 |"TOKYO TOWER"        | 118.100MHz | RWY16R/34L                                    |
 |                     | 118.575MHz | RWY04/22                                      |
 |                     | 124.350MHz | RWY16L/34R                                    |
 |                     | 118.725MHz | RWY05/23                                      |
 |                     | 118.800MHz |                                               |
 |                     | 126.200MHz |                                               |
-|"TOKYO DEPARTURE"    | 126.000MHz | Primary (South Side)                          |
-|                     | 120.800MHz | North Side                                    |
+|"TOKYO DEPARTURE"    | 126.000MHz | Primaria (lado sur)                           |
+|                     | 120.800MHz | Lado norte                                    |
 |                     | 127.600MHz |                                               |
 |                     | 127.500MHz |                                               |
 |                     | 124.200MHz |                                               |
 |                     | 119.600MHz |                                               |
 |                     | 120.600MHz |                                               |
 |                     | 125.525MHz |                                               |
-|"TOKYO APPROACH"     | 119.100MHz | Primary, South Side (Positive Control Area)   |
-|                     | 119.400MHz | North Side                                    |
-|                     | 119.650MHz | South Side                                    |
-|                     | 119.700MHz | Positive Control Area                         |
+|"TOKYO APPROACH"     | 119.100MHz | Primaria, lado sur (área de control positivo) |
+|                     | 119.400MHz | Lado norte                                    |
+|                     | 119.650MHz | Lado sur                                      |
+|                     | 119.700MHz | Área de control positivo                      |
 |                     | 125.400MHz |                                               |
 |                     | 121.275MHz |                                               |
 |                     | 124.400MHz |                                               |
@@ -48,77 +48,77 @@ Opened in 1931 as the Haneda Airfield with a less than 1000ft long runway, the a
 |                     | 120.900MHz |                                               |
 |                     | 123.600MHz |                                               |
 |                     | 125.100MHz |                                               |
-|"TOKYO TCA"          | 121.025MHz | Terminal Control Area Advisory (RJTT Area)    |
-|                     | 119.450MHz | RJAA Area                                     |
+|"TOKYO TCA"          | 121.025MHz | Asesoramiento del área de control terminal (área de RJTT) |
+|                     | 119.450MHz | Área de RJAA                                  |
 |"TOKYO ATIS"         | 128.800MHz |                                               |
 
-## Airspace
+## Espacio aéreo
 
-There are four radar positions in the Tokyo Approach Control Area (ACA) — Depature, Approach, Radar, and TCA, with each being divided into smaller sectors. The Tokyo ACA covers both Tokyo Int'l (RJTT) and Narita Int'l (RJAA); however, due to the nature of openScope, aircraft will only be arriving and departing from Tokyo Int'l.
+Hay cuatro posiciones de radar en el Área de Control de Aproximación (ACA) de Tokio: Salidas, Aproximación, Radar y TCA, cada una dividida en sectores menores. El ACA de Tokio abarca tanto Tokio Int'l (RJTT) como Narita Int'l (RJAA); sin embargo, por la naturaleza de openScope, las aeronaves solo llegarán y saldrán de Tokio Int'l.
 
-As the name suggests, the Departure and Approach positions are for departing and arriving aircraft in the Tokyo ACA.
+Como indica su nombre, las posiciones de Salidas y Aproximación atienden a las aeronaves que salen y llegan en el ACA de Tokio.
 
-The Radar position is used as a combined position of Depature and Approach, and to assist both positions.
+La posición de Radar se usa como posición combinada de Salidas y Aproximación, y para asistir a ambas.
 
-Finally, the TCA position provides advisory service to VFR traffic in the Tokyo Terminal Control Area. 
+Por último, la posición TCA presta servicio de asesoramiento al tráfico VFR en el Área de Control Terminal de Tokio. 
 
-## Instrument Procedures
+## Procedimientos de instrumentos
 
-###Departures
+###Salidas
 
-Departing aircraft will be assigned their SID based on their destination, as the following table shows.
+A las aeronaves de salida se les asignará su SID según el destino, como muestra la siguiente tabla.
 
-|SID                      | Destination or airway                                                                     
+|SID                      | Destino o aerovía                                                                         
 |-------------------------|-------------------------------------------------------------------------------------------|
-|BEKLA                    | Hokuriku, San-in, Korea, Northern part of China                                           |
+|BEKLA                    | Hokuriku, San-in, Corea, parte norte de China                                             |
 |LAXAS                    | RJBB, RJOO, RJOS, RJBD, RPLL, WIII, WSSS, A1, Y24, A590, V71, Y52                         |
-|NINOX                    | Northern part of Kyushu, Southern part of China, RJBE, RJOB, RJOT, RJOM, RJOI, RJDC, A593 |
+|NINOX                    | Parte norte de Kyushu, parte sur de China, RJBE, RJOB, RJOT, RJOM, RJOI, RJDC, A593       |
 |RITLA                    | RJFF, RJFU, RJOA                                                                          |
-|ROVER (BRUCE TRANSITION) | North, Europe, Turkey, North America (except NOPAC routes)                                |
-|ROVER (AKAGI TRANSITION) | Europe, Turkey                                                                            |
-|ROVER (INUBO TRANSITION) | NOPAC routes, Pacific                                                                     |
+|ROVER (BRUCE TRANSITION) | Norte, Europa, Turquía, Norteamérica (excepto rutas NOPAC)                                |
+|ROVER (AKAGI TRANSITION) | Europa, Turquía                                                                           |
+|ROVER (INUBO TRANSITION) | Rutas NOPAC, Pacífico                                                                     |
 |RUTAS                    | RJAA                                                                                      |
 |VAMOS                    | B586                                                                                      |
-|OPPAR                    | All flights during night time (EOBT between 1350UTC and 2050UTC)                          |
+|OPPAR                    | Todos los vuelos nocturnos (EOBT entre 1350UTC y 2050UTC)                                 |
 
-SEKIYADO (SYE), VADAR, and ISOGO departures are not used for scheduled commercial flights.
+Las salidas SEKIYADO (SYE), VADAR e ISOGO no se usan para vuelos comerciales regulares.
 
-Note: Due to technical limitations in openScope, BRUCE transition of the ROVER departures are named AGRIS transitions instead.
+Nota: Debido a limitaciones técnicas de openScope, la transición BRUCE de las salidas ROVER se denomina en su lugar transición AGRIS.
 
-Departure runway assigned for flights are based on its flight direction. Below shows the assignment in different operation scenarios.
+La pista de salida asignada a los vuelos depende de su dirección de vuelo. A continuación se muestra la asignación en los distintos escenarios de operación.
 
-|Airway or Waypoint       | North Wind Operation   | South Wind Operation 1 (RWY22/23 approaches in progress)   | South Wind Operation 2 (RWY16L/R approaches in progress between 0600UTC and 1000UTC) 
+|Aerovía o punto de recorrido | Operación con viento del norte | Operación con viento del sur 1 (aproximaciones a RWY22/23 en curso) | Operación con viento del sur 2 (aproximaciones a RWY16L/R en curso entre 0600UTC y 1000UTC) 
 |-------------------------|:----------------------:|:----------------------------------------------------------:|:--------------------------------------------------------------------------------------:|
 |ROVER, Y884, Y885        | RWY34R                 | RWY16L                                                     | RWY16R *1                                                                              |
 |Y18 *2                   | RWY05/34R              | RWY16L/16R                                                 | RWY16R/22                                                                              |
 |Y20 *2                   | RWY05/34R              | RWY16L/16R                                                 | RWY16R/22                                                                              |
 |Y28, Y56, XAC            | RWY05                  | RWY16R                                                     | RWY22                                                                                  |
 
-*1 Flights bound for Europe, Turkey, and North America will be assigned RWY16L
-*2 Departure runway will be assigned when Flight schedule is fixed
+*1 A los vuelos con destino a Europa, Turquía y Norteamérica se les asignará la RWY16L
+*2 La pista de salida se asignará cuando se fije el horario del vuelo
 
-Pilots are given an initial climb of 9000ft for VAMOS depature, FL200 for BEKLA, LAXAS, NINOX, OPPAR, RITLA departures, and FL170 for the ROVER departure.
+A los pilotos se les da un ascenso inicial a 9000 ft para la salida VAMOS, a FL200 para las salidas BEKLA, LAXAS, NINOX, OPPAR y RITLA, y a FL170 para la salida ROVER.
 
-Due to obstructions and noise abatement, pilots should climb at a gradient of 5.0% up to 700ft from RWY04 and 34L/R, 5.0% up to 600ft from RWY22, and 5.0% up to 700ft from RWY05. 
+Por obstáculos y por mitigación de ruido, los pilotos deben ascender con un gradiente del 5,0 % hasta 700 ft desde la RWY04 y la 34L/R, del 5,0 % hasta 600 ft desde la RWY22 y del 5,0 % hasta 700 ft desde la RWY05. 
 
-###Arrivals
+###Llegadas
 
-Tokyo Control will give initial descent instructions. Pilots will descent to reach: FL220 by SPENS (inbound for XAC), FL230 by SELNO (inbound for AKSEL), and FL160 by TEDIX/LALID (inbound for GODIN/POLIX, respectively).
+Tokyo Control dará las instrucciones iniciales de descenso. Los pilotos descenderán para alcanzar: FL220 en SPENS (con destino a XAC), FL230 en SELNO (con destino a AKSEL) y FL160 en TEDIX/LALID (con destino a GODIN/POLIX, respectivamente).
 
-After handed off from Tokyo Control, Tokyo Approach is responsible for: 
-* issuing further descent clearance;
-* assigning STARs or vectoring the aircraft to the final approach course if necessary;
-* issuing approach clearance
-* ensuring sufficient spacing between aircraft;
+Tras recibir la transferencia de Tokyo Control, Tokyo Approach es responsable de: 
+* emitir nuevas autorizaciones de descenso;
+* asignar STAR o vectorizar las aeronaves hacia el rumbo de aproximación final si es necesario;
+* emitir la autorización de aproximación;
+* garantizar una separación suficiente entre aeronaves;
 
-The wind settings in the simulator will allow for the "North Wind Operation", which uses RWY34L/R for arrival. When the two runways both use ILS approaches, they will be the ILS Z RWY34L/R approaches. In this case, aircraft should cross CAMEL at 4000ft for RWY34R to intercept the glideslope at CACAO; they should cross ARLON at 5000' for RWY34L to intercept the glideslope at APOLO.
+El viento en el simulador permitirá la "operación con viento del norte", que usa las RWY34L/R para las llegadas. Cuando ambas pistas usan aproximaciones ILS, serán las aproximaciones ILS Z RWY34L/R. En ese caso, las aeronaves deben cruzar CAMEL a 4000 ft para que la RWY34R intercepte la senda de planeo en CACAO; deben cruzar ARLON a 5000' para que la RWY34L intercepte la senda de planeo en APOLO.
 
-## Sectors Available in openScope
+## Sectores disponibles en openScope
 ```
 Tokyo Depature
 Tokyo Approach
 (Tokyo Radar)
 ```
 
-## Additional Resources
-<a href="https://aisjapan.mlit.go.jp" target="_blank">Japan Civil Aviation Bureau (JCAB) provided charts</a> (Sign up necessary)
+## Recursos adicionales
+<a href="https://aisjapan.mlit.go.jp" target="_blank">Cartas proporcionadas por la Oficina de Aviación Civil de Japón (JCAB)</a> (requiere registro)

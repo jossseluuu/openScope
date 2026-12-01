@@ -1,16 +1,16 @@
-# RJOA - Hiroshima Airport
+# RJOA - Aeropuerto de Hiroshima
 
-## About this facility
+## Sobre esta instalación
 
-Hiroshima Airport is a Japanese airport in the city of Mihara, Hiroshima Prefecture. It is located approximately 50km east from the center of Hiroshima City.
+El Aeropuerto de Hiroshima es un aeropuerto japonés situado en la ciudad de Mihara, prefectura de Hiroshima. Se encuentra a unos 50 km al este del centro de la ciudad de Hiroshima.
 
-Opened in 1993, it is now the largest airport in the Chūgoku region, serving 2.7 million passengers domestically and internationally in 2014.
+Inaugurado en 1993, es hoy el mayor aeropuerto de la región de Chūgoku y atendió a 2,7 millones de pasajeros nacionales e internacionales en 2014.
 
-It is built on a mound formed by piling up soil from mountains around it, making the elevation high, at around 1000ft. Due to its high elevation, sudden wind changes and foggy weathers are quite common. To prevent flight cancellations and diversions, the airport authority installed the CAT IIb ILS in 2009 for RWY10. ILS is not installed for RWY28.
+Está construido sobre un montículo formado con tierra de las montañas circundantes, lo que lo sitúa a gran elevación, de unos 1000 ft. Debido a esa elevación, los cambios bruscos de viento y la niebla son bastante habituales. Para evitar cancelaciones y desvíos de vuelos, la autoridad aeroportuaria instaló en 2009 el ILS CAT IIb de la RWY10. La RWY28 no tiene ILS.
 
-## Positions
+## Posiciones
 
-|Callsign             | Frequency  | Remarks
+|Indicativo           | Frecuencia | Observaciones
 |---------------------|:----------:|:---------------------------------------------:|
 |"HIROSHIMA TOWER"    | 118.600MHz |                                               |
 |                     | 126.200MHz |                                               |
@@ -22,34 +22,34 @@ It is built on a mound formed by piling up soil from mountains around it, making
 |                     | 125.150MHz |                                               |
 |"HIROSHIMA ATIS"     | 127.250MHz |                                               |
 
-## Airspace
+## Espacio aéreo
 
-There are four radar positions in the Hiroshima Approach Control Area (ACA) — Depature, Approach, and Radar.
+Hay cuatro posiciones de radar en el Área de Control de Aproximación (ACA) de Hiroshima: Salidas, Aproximación y Radar.
 
-As the name suggests, the Departure and Approach positions are for departing and arriving aircrafts to Hiroshima Airport.
+Como indica su nombre, las posiciones de Salidas y Aproximación atienden a las aeronaves que salen y llegan al Aeropuerto de Hiroshima.
 
-The Radar position is used as a combined position of Depature and Approach.
+La posición de Radar se usa como posición combinada de Salidas y Aproximación.
 
-## Instrument Procedures
-###Departures
+## Procedimientos de instrumentos
+###Salidas
 
-Departing aircraft will be assigned the MOMOT THREE Depature, or KIJYY TWO Departure in the simulation; they are generally assigned to aircraft departing north/eastbound and west/southbound respectively. Pilots are given an initial climb of FL160. 
+En la simulación se asignará a las aeronaves de salida la salida MOMOT THREE o la KIJYY TWO; se asignan, en general, a las aeronaves que salen hacia el norte/este y hacia el oeste/sur, respectivamente. Los pilotos reciben un ascenso inicial a FL160. 
 
-###Arrivals
-After handed off from Control, Hiroshima Approach is responsible for: 
-* issuing further descent clearance;
-* vectoring the aircraft to the final approach course if necessary;
-* issuing approach clearance
-* ensuring sufficient spacing between aircraft;
+###Llegadas
+Tras recibir la transferencia de Control, Hiroshima Approach es responsable de: 
+* emitir nuevas autorizaciones de descenso;
+* vectorizar las aeronaves hacia el rumbo de aproximación final si es necesario;
+* emitir la autorización de aproximación;
+* garantizar una separación suficiente entre aeronaves;
 
-MISEN is the IF (Intermediate Fix), and MACKY the FAF (Final Approach Fix) for ILS 10 approach which should be used in the scenario. Approach should issue a descent clearance so that the aircraft is at 3600ft before reaching MACKY.
+MISEN es el IF (fijo intermedio) y MACKY el FAF (fijo de aproximación final) de la aproximación ILS 10, que debe usarse en el escenario. Aproximación debe emitir una autorización de descenso para que la aeronave esté a 3600 ft antes de llegar a MACKY.
 
-## Sectors Available in openScope
+## Sectores disponibles en openScope
 ```
 Hiroshima Depature
 Hiroshima Approach
 (Hiroshima Radar)
 ```
 
-## Additional Resources
-<a href="https://aisjapan.mlit.go.jp" target="_blank">Japan Civil Aviation Bureau (JCAB) provided charts</a> (Sign up necessary)
+## Recursos adicionales
+<a href="https://aisjapan.mlit.go.jp" target="_blank">Cartas proporcionadas por la Oficina de Aviación Civil de Japón (JCAB)</a> (requiere registro)

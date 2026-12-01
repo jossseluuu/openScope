@@ -1,14 +1,12 @@
-# Airline format
+# Formato de aerolínea
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+Las aerolíneas especifican un nombre, un indicativo de radio, los parámetros de generación del número de vuelo
+y una o más flotas de aeronaves.
 
-Airlines specify a name, radio call sign, flight number generation
-parameters and one or more fleets of aircraft.
+## Ejemplo
 
-## Example
-
-This specifies the airline Air Canada with a default fleet, a
-long haul and a short haul fleet.
+Esto especifica la aerolínea Air Canada con una flota predeterminada, una flota de largo recorrido y otra de
+corto recorrido.
 
 ```json
 {
@@ -55,26 +53,22 @@ long haul and a short haul fleet.
 }
 ```
 
-## Fleets
+## Flotas
 
-Fleets are used to select from a subset of aircraft which could fly
-under a given operator's name.  They were introduced to handle airports
-which a given operator only flies long haul flights to.  To choose a
-particular fleet in an airport add a slash and the fleet name to the
-airline code: `ACA/long`.
+Las flotas sirven para elegir un subconjunto de aeronaves que podrían volar con el nombre de un operador dado.
+Se introdujeron para los aeropuertos a los que un operador solo vuela en largo recorrido. Para elegir una flota
+concreta en un aeropuerto, añade una barra y el nombre de la flota al código de la aerolínea: `ACA/long`.
 
-A default fleet must be defined, this should generally contain all the
-aircraft which the operator would fly.
+Debe definirse una flota `default`, que en general debería contener todas las aeronaves que el operador
+volaría.
 
-For more fine grained selection the fleet names 'long', 'medium', and 'short'
-are suggested.  They refer to long haul, medium haul, and short haul
-flights respectively.  Fleet names can be any arbitrary string.
+Para una selección más fina se sugieren los nombres de flota `long`, `medium` y `short`, que se refieren a
+vuelos de largo, medio y corto recorrido respectivamente. El nombre de una flota puede ser cualquier cadena.
 
-The list of aircraft in a fleet are weighted relative to each other.
-An easy weighting to use is the simple count of aircraft in the
-operator's fleet.
+Las aeronaves de una flota se ponderan unas respecto de otras. Una ponderación sencilla es el simple número de
+aeronaves de la flota del operador.
 
-Example:
+Ejemplo:
 
 ```json
 ...
@@ -90,23 +84,23 @@ Example:
     }
 ```
 
-The above specifies a default fleet where an A320 is twice as likely
-to appear as a A319 and eight times as likely as an A388.  A long
-haul fleet is specified which will always spawn an A388.
+Lo anterior especifica una flota predeterminada en la que un A320 tiene el doble de probabilidades de aparecer
+que un A319 y ocho veces más que un A388. También se especifica una flota de largo recorrido que siempre
+generará un A388.
 
-## Other options
+## Otras opciones
 
 ### Name
 
-The common name for the airline
+El nombre común de la aerolínea.
 
-Example: `"name": "American Airlines"`
+Ejemplo: `"name": "American Airlines"`
 
 ### Callsign
 
-Specifies the radio identifier and the composition of the alphanumerical callsign.
+Especifica el identificador de radio y la composición del indicativo alfanumérico.
 
-Example:
+Ejemplo:
 
 ```json
 "icao": "baw",
@@ -123,14 +117,14 @@ Example:
 }
 ```
 
-With each `#` indicating a random number and each `@` indicating a random letter.
+Cada `#` indica un número aleatorio y cada `@` indica una letra aleatoria.
 
-- `####` will give give you a callsign with 4 random numbers: `BAW3845` `BAW6544` `BAW1028`
-- `###@` will give give you a callsign with 3 random numbers and one random letter at the end: `BAW384H` `BAW654X` `BAW102M`
-- `#@@` will give give you a callsign with 1 random number and two random letters at the end: `BAW3AH` `BAW6YX` `BAW1WM`
+- `####` da un indicativo con 4 números aleatorios: `BAW3845` `BAW6544` `BAW1028`
+- `###@` da un indicativo con 3 números aleatorios y una letra aleatoria al final: `BAW384H` `BAW654X` `BAW102M`
+- `#@@` da un indicativo con 1 número aleatorio y dos letras aleatorias al final: `BAW3AH` `BAW6YX` `BAW1WM`
 
-### ICAO (optional)
+### ICAO (opcional)
 
-The 3 letter ICAO designator for the airline.
+El designador ICAO de 3 letras de la aerolínea.
 
-Example: `"icao": "ACA"`
+Ejemplo: `"icao": "ACA"`

@@ -1,59 +1,57 @@
-# Scope Command Reference
+# Referencia de comandos de radar
 
-> **Documento en inglés** (heredado de openScope o anterior al paso de la documentación al español). Se traducirá cuando se modifique.
+A continuación se detallan todos los comandos de radar disponibles: qué hacen, cómo usarlos y cómo encajan en el flujo de trabajo de un controlador aéreo.
 
-Below is a detailed list outlining all of the available scope commands, including what they do, how to use them, and information on how they fit into the workflow of an air traffic controller.
+Salvo mover el bloque de datos o aceptar transferencias, la mayoría de los comandos exigen que el blanco de radar esté bajo el control de tu pantalla.
 
-Other than moving the data block or accepting handoffs, most commands require that the radar target be under your scope's control.
+Ten en cuenta que las palabras entre corchetes (y los propios corchetes) de los ejemplos de sintaxis deben sustituirse por los datos que correspondan. En lugar de escribir a mano el `callsign` (indicativo) en la entrada de comandos, también puedes hacer clic en la aeronave en el radar: se añadirá su indicativo a la entrada y se ejecutará el comando completo.
 
-Please note that the bracketed words (and brackets themselves) used in the syntax examples should be replaced with the appropriate data. Note that in lieu of having to manually type the `callsign` into the command input, it is also possible to click on the aircraft on the radar scope; doing so will automatically append its callsign to the command input and execute the completed command.
+Aunque en los ejemplos se usa `callsign` para referirse a cada aeronave, también puedes sustituirlo por su código de transpondedor. Se prevé que en el futuro también se pueda referenciar a las aeronaves por su CID.
 
-While `callsign` is used in the examples to reference individual aircraft, you can also substitute it with their squawk code. It is envisioned that in future it will be possible for aircraft to also be referenced by their CID.
+## Índice
 
-## Table of Contents
-
-- [~~Accept Handoff~~](#accept-handoff)
-- [~~Amend Altitude~~](#amend-altitude)
-- [~~Initiate Handoff~~](#initiate-handoff)
-- [Move Data Block](#move-data-block)
-- [~~Propogate Data Block (and Point Out)~~](#propogate-data-block-and-point-out)
-- [~~Route~~](#route)
-- [Set Scratchpad](#set-scratchpad)
-- [Toggle Halo](#toggle-halo)
+- [~~Aceptar transferencia~~](#aceptar-transferencia)
+- [~~Modificar altitud~~](#modificar-altitud)
+- [~~Iniciar transferencia~~](#iniciar-transferencia)
+- [Mover bloque de datos](#mover-bloque-de-datos)
+- [~~Propagar bloque de datos (y notificación de paso)~~](#propagar-bloque-de-datos-y-notificación-de-paso)
+- [~~Ruta~~](#ruta)
+- [Establecer bloc de notas](#establecer-bloc-de-notas)
+- [Activar halo](#activar-halo)
 
 ---
 
-### ~~Accept Handoff~~
+### ~~Aceptar transferencia~~
 
-~~_Syntax -_ `[callsign]`~~
+~~_Sintaxis -_ `[callsign]`~~
 
-~~_Description -_ This accepts a _pending, incoming_ handoff from another sector, thus giving the receiving sector control of the track.~~
+~~_Descripción -_ Acepta una transferencia _pendiente y entrante_ de otro sector, con lo que el sector receptor asume el control del blanco.~~
 
-**THIS COMMAND IS NOT YET AVAILABLE**
+**ESTE COMANDO AÚN NO ESTÁ DISPONIBLE**
 
-### ~~Amend Altitude~~
+### ~~Modificar altitud~~
 
-~~_Syntax -_ `QZ [FL] [callsign]`~~
+~~_Sintaxis -_ `QZ [FL] [callsign]`~~
 
-~~_Shortcut -_ `[F8] [FL] [callsign]`~~
+~~_Atajo -_ `[F8] [FL] [callsign]`~~
 
-~~_Description -_ This accepts a _pending, incoming_ handoff from another sector, thus giving the receiving sector control of the track.~~
+~~_Descripción -_ Acepta una transferencia _pendiente y entrante_ de otro sector, con lo que el sector receptor asume el control del blanco.~~
 
-**THIS COMMAND IS NOT YET AVAILABLE**
+**ESTE COMANDO AÚN NO ESTÁ DISPONIBLE**
 
-### ~~Initiate Handoff~~
+### ~~Iniciar transferencia~~
 
-~~_Syntax -_ `[sector handoff code] [callsign]`~~
+~~_Sintaxis -_ `[sector handoff code] [callsign]`~~
 
-~~_Description -_ This initiates a handoff to another sector, which they must accept to transfer control of the track.~~
+~~_Descripción -_ Inicia una transferencia a otro sector, que debe aceptarla para traspasar el control del blanco.~~
 
-**THIS COMMAND IS NOT YET AVAILABLE**
+**ESTE COMANDO AÚN NO ESTÁ DISPONIBLE**
 
-### Move Data Block
+### Mover bloque de datos
 
-_Syntax -_ `[direction] [callsign]` or `[direction]/[length] [callsign]` or `/[length] [callsign]`
+_Sintaxis -_ `[direction] [callsign]` o `[direction]/[length] [callsign]` o `/[length] [callsign]`
 
-_Description -_ This command will move the leader line and data block for the specified radar target to the specified direction and/or length. Note that the direction is based on the physical placement of the buttons on a standard computer's numberpad (shown below). So position `8` is directly _up_, position `1` is down and to the left, etc. Position `5` is also available as another way to "shortstem" the data block, so it is centered directly over the target. Position `0` is not used. Leader line lengths 0 through 6 are permitted only.
+_Descripción -_ Este comando mueve la línea guía y el bloque de datos del blanco de radar indicado a la dirección y/o longitud especificadas. Ten en cuenta que la dirección se basa en la disposición física de las teclas del teclado numérico de un ordenador estándar (se muestra abajo). Así, la posición `8` es directamente _arriba_, la `1` es abajo a la izquierda, etc. La posición `5` es otra forma de «acortar» el bloque de datos, de modo que quede centrado justo encima del blanco. La posición `0` no se usa. Solo se permiten longitudes de línea guía de 0 a 6.
 
 ```text
 7 8 9
@@ -61,42 +59,42 @@ _Description -_ This command will move the leader line and data block for the sp
 1 2 3
 ```
 
-_More Info -_ On real ATC systems, moving the data block is sometimes used by controllers to indicate the status of the aircraft, in reference to whether or not they have been told to do something yet (for instance, approach might move all the blocks down for a/c that have been switched to tower frequency).
+_Más información -_ En los sistemas ATC reales, los controladores a veces mueven el bloque de datos para indicar el estado de la aeronave, según se le haya dicho ya o no que haga algo (por ejemplo, aproximación podría mover hacia abajo todos los bloques de las aeronaves que han pasado a la frecuencia de torre).
 
-### ~~Propogate Data Block (and Point Out)~~
+### ~~Propagar bloque de datos (y notificación de paso)~~
 
-~~_Syntax -_ `QP [callsign]` or `QP [sector handoff code] [callsign]`~~
+~~_Sintaxis -_ `QP [callsign]` o `QP [sector handoff code] [callsign]`~~
 
-~~_Shortcut -_ `[F10] [callsign]` or `[F10] [sector handoff code] [callsign]`~~
+~~_Atajo -_ `[F10] [callsign]` o `[F10] [sector handoff code] [callsign]`~~
 
-~~_Description -_ This controls whether a data block for a given target is suppressed on the specified scope. When no sector code is specified, this will toggle suppression of the data block on _your_ scope. You can also force a data block to appear (but not disappear) on another controller's scope by including the sector's handoff code. _Note that targets may not be suppressed on the scope who owns the track._~~
+~~_Descripción -_ Controla si el bloque de datos de un blanco se suprime en la pantalla indicada. Si no se especifica código de sector, alterna la supresión del bloque de datos en _tu_ pantalla. También puedes forzar que un bloque de datos aparezca (pero no que desaparezca) en la pantalla de otro controlador incluyendo el código de transferencia del sector. _Ten en cuenta que los blancos no pueden suprimirse en la pantalla que posee la traza._~~
 
-**THIS COMMAND IS NOT YET AVAILABLE**
+**ESTE COMANDO AÚN NO ESTÁ DISPONIBLE**
 
-### ~~Route~~
+### ~~Ruta~~
 
-~~_Syntax -_ `QR [callsign]` or `QR [new partial/full route string] [callsign]`~~
+~~_Sintaxis -_ `QR [callsign]` o `QR [new partial/full route string] [callsign]`~~
 
-~~_Shortcut -_ `[F6] [callsign]` or `[F6] [new partial/full route string] [callsign]`~~
+~~_Atajo -_ `[F6] [callsign]` o `[F6] [new partial/full route string] [callsign]`~~
 
-~~_Description -_ This command can perform two unique functions. When only the callsign is provided, the last known route for the specified target will be toggled on the scope. And when a route string (with or without continuity with previous route) is provided, the route stored in the scope for that flight will be combined with or changed to the route provided.~~
+~~_Descripción -_ Este comando cumple dos funciones. Si solo se indica el indicativo, se activa o desactiva en pantalla la última ruta conocida del blanco. Y si se indica una cadena de ruta (con o sin continuidad con la ruta anterior), la ruta almacenada en la pantalla para ese vuelo se combina con la indicada o se sustituye por ella.~~
 
-**THIS COMMAND IS NOT YET AVAILABLE**
+**ESTE COMANDO AÚN NO ESTÁ DISPONIBLE**
 
-### Set Scratchpad
+### Establecer bloc de notas
 
-_Syntax -_ `[scratchpad text] [callsign]`
+_Sintaxis -_ `[scratchpad text] [callsign]`
 
-_Description -_ This will amend the value stored in the target's data block's scratchpad. This value can be either two or three alphanumeric characters.
+_Descripción -_ Modifica el valor almacenado en el bloc de notas del bloque de datos del blanco. Este valor puede tener dos o tres caracteres alfanuméricos.
 
-_More Info_ - To reset the scratchpad, set it to a period symbol `. [callsign]`
+_Más información_ - Para borrar el bloc de notas, ponlo a un punto `. [callsign]`
 
-### Toggle Halo
+### Activar halo
 
-_Syntax -_ `QP_J [callsign]` or `QP_J [radius] [callsign]`
+_Sintaxis -_ `QP_J [callsign]` o `QP_J [radius] [callsign]`
 
-_Shortcut -_ `[F7] [callsign]` or `[F7] [radius] [callsign]`
+_Atajo -_ `[F7] [callsign]` o `[F7] [radius] [callsign]`
 
-_Description -_ This toggles a circle around the center of the radar target, with a radius you can specify in the command. If the radius is not specified, the default halo size will be used (generally 3nm for terminal, or 5nm for en route).
+_Descripción -_ Activa o desactiva un círculo alrededor del centro del blanco de radar, con un radio que puedes indicar en el comando. Si no se indica el radio, se usa el tamaño de halo por defecto (en general 3 NM en terminal y 5 NM en ruta).
 
-_More Info -_ Note that if a resized halo exists, entering `[F7] [callsign]` will actually be interpreted by the system as `[F7] 3 [callsign]`-- meaning the halo will be resized to 3nm, not removed. With the halo back to 3nm, entering `[F7] [callsign]` again will remove the halo. If you add a 10nm halo with `[F7] 10 [callsign]`, it can be removed instead of resized by specifying `[F7] 10 [callsign]`, or use the above method of entering `[F7] [callsign]` twice.
+_Más información -_ Ten en cuenta que, si existe un halo con otro tamaño, el sistema interpretará `[F7] [callsign]` como `[F7] 3 [callsign]`: el halo se redimensiona a 3 NM, no se elimina. Con el halo de nuevo en 3 NM, introducir `[F7] [callsign]` otra vez lo elimina. Si añades un halo de 10 NM con `[F7] 10 [callsign]`, puede eliminarse en lugar de redimensionarse indicando `[F7] 10 [callsign]`, o con el método anterior de introducir `[F7] [callsign]` dos veces.

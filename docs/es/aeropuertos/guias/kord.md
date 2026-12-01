@@ -1,27 +1,27 @@
-# KORD - Chicago O'Hare International Airport
+# KORD - Aeropuerto Internacional O'Hare de Chicago
 
-## About ORD
-O'Hare International Airport (IATA: ORD, ICAO: KORD, FAA LID: ORD), typically referred to as O'Hare Airport, Chicago O'Hare, or simply O'Hare, is an international airport located on the Northwest Side of Chicago, Illinois, 17 miles (27 km) northwest of the Loop business district. Operated by the Chicago Department of Aviation and covering 7,627 acres (3,087 ha), O'Hare has non-stop flights to 228 destinations in North America, South America, Europe, Africa, Asia and Oceania as of 2018.
+## Sobre ORD
+El Aeropuerto Internacional O'Hare (IATA: ORD, OACI: KORD, FAA LID: ORD), normalmente llamado Aeropuerto O'Hare, Chicago O'Hare o simplemente O'Hare, es un aeropuerto internacional situado en el lado noroeste de Chicago, Illinois, a 17 millas (27 km) al noroeste del distrito financiero de Loop. Operado por el Departamento de Aviación de Chicago y con una superficie de 7.627 acres (3.087 ha), O'Hare ofrece vuelos directos a 228 destinos de Norteamérica, Sudamérica, Europa, África, Asia y Oceanía a 2018.
 
-Designed to be the successor to Chicago's Midway International Airport, nicknamed the "busiest square mile in the world," O'Hare began as an airfield serving a Douglas manufacturing plant for C-54 military transports during World War II. It was named after Edward "Butch" O'Hare, the U.S. Navy's first Medal of Honor recipient during that war. As the first major airport planned after World War II, O'Hare's innovative design pioneered concepts such as concourses, direct highway access to the terminal, jet bridges, and underground refueling systems.
+Concebido como sucesor del Aeropuerto Internacional Midway de Chicago, apodado "la milla cuadrada más activa del mundo", O'Hare nació como un campo de aviación al servicio de una planta de Douglas que fabricaba aviones de transporte militar C-54 durante la Segunda Guerra Mundial. Recibió el nombre de Edward "Butch" O'Hare, el primer receptor de la Medalla de Honor de la Armada de EE. UU. en esa guerra. Como primer gran aeropuerto planificado después de la Segunda Guerra Mundial, el diseño innovador de O'Hare fue pionero en conceptos como las terminales con pasarelas, el acceso directo por autopista a la terminal, las pasarelas de embarque y los sistemas subterráneos de repostaje.
 
-O'Hare became famous during the jet age, holding the distinction as the world's busiest airport from 1963 to 1998; today, it is the world's sixth-busiest airport, serving 83 million passengers in 2018. In 2019, O'Hare had 919,704 aircraft movements, averaging 2,520 per day, the most of any airport in the world in part because of a large number of regional flights. O'Hare serves as a major hub for both United Airlines (which is headquartered in Willis Tower) and American Airlines. It is also a focus city for Frontier Airlines and Spirit Airlines. (Wikipedia)
+O'Hare se hizo famoso en la era del reactor y fue el aeropuerto más activo del mundo de 1963 a 1998; hoy es el sexto más activo del mundo, con 83 millones de pasajeros en 2018. En 2019, O'Hare registró 919.704 movimientos de aeronaves, con una media de 2.520 diarios, la cifra más alta de todos los aeropuertos del mundo, en parte por su gran número de vuelos regionales. O'Hare es un centro importante tanto de United Airlines (cuya sede está en la Willis Tower) como de American Airlines. También es una ciudad de enfoque para Frontier Airlines y Spirit Airlines. (Wikipedia)
 
-## Airspace
-The C90 (Chicago TRACON) airspace is fairly large and covers multiple smaller airports in the region from the surface to 15,000-ft in most places. 
+## Espacio aéreo
+El espacio aéreo de C90 (TRACON de Chicago) es bastante grande y abarca varios aeropuertos menores de la región desde la superficie hasta 15.000 ft en la mayor parte. 
 
-## Procedures
-O'Hare is served by many RNAV STARs and a single conventional SID. The RNAV STARs are not overly automated and will require the controller to manage aircraft descents once in the C90 airspace. The ORD7 SID is strictly a vector SID. Although no headings are published as part of the SID, recommended departure headings have been assigned to departures based upon their departure direction. The initial departure headings are listed in the table below:
+## Procedimientos
+O'Hare está servido por muchas STAR RNAV y una única SID convencional. Las STAR RNAV no están muy automatizadas y exigirán que el controlador gestione los descensos de las aeronaves una vez dentro del espacio aéreo de C90. La SID ORD7 es estrictamente una SID de vectores. Aunque la SID no publica rumbos, se han asignado rumbos de salida recomendados a las salidas según su dirección de salida. Los rumbos iniciales de salida se indican en la tabla siguiente:
 
-| Departure Area | Fixes                                               | Runway | Heading |
+| Zona de salida | Fijos                                               | Pista | Rumbo |
 |----------------|-----------------------------------------------------|--------|---------|
-| North          | PMPKN, RAYNR                                        | 27L    | 300°    |
-| East           | DUFEE, EBAKE, MOBLE, LEWKE (LEWKE not part of ORD7) | 27L    | 320°    |
-| South          | ACITO, BACEN, CMSKY                                 | 22L    | 180°    |
-| South          | DENNT, EARND                                        | 22L    | 160°    |
-| West           | PEKUE, OLINN                                        | 28R    | 255°    |
-| West           | NOONY, MYKIE                                        | 28R    | 270°    |
+| Norte          | PMPKN, RAYNR                                        | 27L    | 300°    |
+| Este           | DUFEE, EBAKE, MOBLE, LEWKE (LEWKE no forma parte de ORD7) | 27L    | 320°    |
+| Sur            | ACITO, BACEN, CMSKY                                 | 22L    | 180°    |
+| Sur            | DENNT, EARND                                        | 22L    | 160°    |
+| Oeste          | PEKUE, OLINN                                        | 28R    | 255°    |
+| Oeste          | NOONY, MYKIE                                        | 28R    | 270°    |
 
-## Additional Resources
+## Recursos adicionales
 [vORD - O'Hare ATCT 7110.65A](https://www.chicagoartcc.org/storage/files/vORD%207110.65A%20ATCT%20SOP_1608566031.pdf)
-[vC90 - Chicago TRACON 7110.65A](https://www.chicagoartcc.org/storage/files/vC90%207110.65A%20Chicago%20TRACON%20SOP_1610433992.pdf)
+[vC90 - TRACON de Chicago 7110.65A](https://www.chicagoartcc.org/storage/files/vC90%207110.65A%20Chicago%20TRACON%20SOP_1610433992.pdf)

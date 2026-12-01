@@ -146,9 +146,9 @@ suspenda, guarda el registro en `bots/runs/botB/entrenamiento-<fecha>.log` y al 
 exporta a ONNX el mejor modelo:
 
 ```powershell
-.ots\entrenar-botB.ps1             # todo, desde la imitación
-.ots\entrenar-botB.ps1 -Resume     # continuar PPO
-.ots\entrenar-botB.ps1 -SkipCheck -MaxUpdates 100   # prueba de PPO aunque no pase la puerta
+.\bots\entrenar-botB.ps1             # todo, desde la imitación
+.\bots\entrenar-botB.ps1 -Resume     # continuar PPO
+.\bots\entrenar-botB.ps1 -SkipCheck -MaxUpdates 100   # prueba de PPO aunque no pase la puerta
 ```
 
 Lo que ocurre, en orden:

@@ -6,7 +6,7 @@ Cada aerolínea es un archivo `assets/airlines/<icao>.json`. Guía: [Formato de 
 
 ## Raíz
 
-Escrito a partir de lo que lee AirlineModel. Ver docs/motor/formato-aerolinea.md.
+Escrito a partir de lo que lee AirlineModel. Ver docs/en/motor/formato-aerolinea.md.
 
 | Propiedad | Obligatoria | Tipo | Límites | Descripción |
 |---|---|---|---|---|

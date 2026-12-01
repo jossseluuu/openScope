@@ -1,48 +1,48 @@
-### About the Langen Flight Information Region
-The Langen FIR is one of Germany's area control centres, operated by the Deutsche Flugsicherung (German Air Traffic Control). There are four ACCs, Bremen, München, Langen and Karlsruhe. Langen controls the West side of Germany, which includes major airports such as Frankfurt, Düsseldorf and Stuttgart.
+### Sobre la región de información de vuelo de Langen
+La FIR de Langen es uno de los centros de control de área de Alemania, operado por la Deutsche Flugsicherung (control del tráfico aéreo alemán). Hay cuatro ACC: Bremen, Múnich, Langen y Karlsruhe. Langen controla el oeste de Alemania, que incluye aeropuertos importantes como Fráncfort, Düsseldorf y Stuttgart.
 
 ### Flughafen Dusseldorf
-Flughafen Dusseldorf (_English: Dusseldorf Airport_) is the main international airport which serves the city of Dusseldorf and the German state North Rhine-Westphalia. The airport is located 7km North of downtown Dusseldorf. Dusseldorf Airport is the third busiest airport within Germany, after Frankfurt and Munich, handling 24.5m passengers in 2017. It is a hub for Eurowings and a focus city for several airlines, including Ryanair, Laudamotion, Condor, TUI, Flybe and others.
+Flughafen Dusseldorf (_en inglés: Dusseldorf Airport_) es el principal aeropuerto internacional que sirve a la ciudad de Düsseldorf y al estado alemán de Renania del Norte-Westfalia. El aeropuerto está situado 7km al norte del centro de Düsseldorf. Es el tercer aeropuerto más concurrido de Alemania, tras Fráncfort y Múnich, con 24,5 millones de pasajeros en 2017. Es un hub de Eurowings y ciudad de interés para varias aerolíneas, entre ellas Ryanair, Laudamotion, Condor, TUI, Flybe y otras.
 
-### Statistics for EDDL, 2016-2017
-24,624,895 passengers
-221,635 aircraft movements
+### Estadísticas de EDDL, 2016-2017
+24.624.895 pasajeros
+221.635 movimientos de aeronaves
 
-<a href="http://adv.aero/wp-content/uploads/2018/02/12.2017-ADV-Monatsstatistik.pdf" target="_blank">Source: ADV</a>
+<a href="http://adv.aero/wp-content/uploads/2018/02/12.2017-ADV-Monatsstatistik.pdf" target="_blank">Fuente: ADV</a>
 
-### Standard Operating Procedures
-##### Preferential Runways
-As the Northern runway may only be used 56 hours per week, it is common that Dusseldorf operates a single runway configuration, with the Southern runway (23L/05R) in use most of the time.
+### Procedimientos operativos normalizados
+##### Pistas preferentes
+Como la pista norte solo puede usarse 56 horas a la semana, es habitual que Düsseldorf opere con una sola pista, usando la mayor parte del tiempo la pista sur (23L/05R).
 
-##### High Intensity Runway Operations
-When there is a high amount of traffic, a dual-runway configuration may be used. Takeoffs are conducted on the southern runway (23L/05R), and landings on the Northern runway (23R/05L). In OpenScope, a dual-runway configuration is operated, as there is a high quantity of inbound and outbound traffic.
+##### Operaciones de pista de alta intensidad
+Cuando hay mucho tráfico puede usarse una configuración de doble pista. Los despegues se realizan en la pista sur (23L/05R) y los aterrizajes en la pista norte (23R/05L). En openScope se opera con doble pista, dado el elevado volumen de tráfico de llegada y de salida.
 
-##### Speed restrictions
-All aircraft should be 250kt IAS under 10,000ft in German airspace classes D, E, F and G.
+##### Restricciones de velocidad
+Todas las aeronaves deben volar a 250kt IAS o menos por debajo de 10.000ft en las clases de espacio aéreo alemán D, E, F y G.
 
-### Instrument Procedures
-##### Departures
-Dusseldorf has few departures, but there are enough to cover departures in every compass direction. Here's an outline as to how the departures are generally used:
+### Procedimientos instrumentales
+##### Salidas
+Düsseldorf tiene pocas salidas, pero las suficientes para cubrir todas las direcciones de la brújula. Este es un resumen de cómo suelen usarse:
 
-| Compass Direction |      Departure    |
-|:-----------------:|:-----------------:|
-|        NE         |  MEVEL            |
-|        E          |  **MEVEL**/NUDGO  |
-|        SE         |  **DODEN**/KUMIK  |
-|        S          |  **DODEN**/COL    |
-|        SW         |  MOGRU            |
-|        W          |  **MOGRU**/SONEB  |
-|        NW         |  SONEB            |
+| Dirección de la brújula |      Salida       |
+|:-----------------------:|:-----------------:|
+|           NE            |  MEVEL            |
+|           E             |  **MEVEL**/NUDGO  |
+|           SE            |  **DODEN**/KUMIK  |
+|           S             |  **DODEN**/COL    |
+|           SO            |  MOGRU            |
+|           O             |  **MOGRU**/SONEB  |
+|           NO            |  SONEB            |
 
-In the case where there are two possible departures that can be used, the one in **bold** appears to be used more often.
+Cuando hay dos salidas posibles, parece que se usa con más frecuencia la que está en **negrita**.
 
-##### Arrivals
-Aircraft arriving into Dusseldorf mainly come from one of four waypoints, TEBRO, XAMOD, BIKMU and DOMUX. While there are transitions from these waypoints onto the ILS, these transitions aren't used often, as vectors are given most of the time. It is possible to clear aircraft for these transitions, at your own discretion through the `reroute` and `route` commands. They are named XXXX23/05, depending on the runway configuration. For example, to clear EWG23LA onto the transition from DOMUX to runway 23R, the command would be `EWG23LA route DOMUX.DOMUX23.EDDL23R`.
+##### Llegadas
+Las aeronaves que llegan a Düsseldorf proceden sobre todo de uno de cuatro puntos de recorrido: TEBRO, XAMOD, BIKMU y DOMUX. Aunque existen transiciones desde estos puntos hasta el ILS, no se usan con frecuencia, ya que la mayoría de las veces se dan vectores. Es posible autorizar a las aeronaves a estas transiciones, a discreción del controlador, mediante los comandos `reroute` y `route`. Se llaman XXXX23/05, según la configuración de pistas. Por ejemplo, para autorizar a EWG23LA a la transición desde DOMUX a la pista 23R, el comando sería `EWG23LA route DOMUX.DOMUX23.EDDL23R`.
 
-### Airspace
-The airspace is listed within the German Aeronautical Information Publication under the name of "Dusseldorf/Köln Bonn", meaning that the airspace covers Dusseldorf as well as Cologne Bonn. This is likely due to the close proximity of the two aerodromes, hence why the airspace covers a large area. The airspace has a ceiling of 10,000ft.
+### Espacio aéreo
+El espacio aéreo figura en la Publicación de Información Aeronáutica alemana con el nombre «Dusseldorf/Köln Bonn», lo que significa que abarca tanto Düsseldorf como Colonia-Bonn. Esto se debe probablemente a la proximidad de ambos aeródromos, por lo que el espacio aéreo cubre un área extensa. El espacio aéreo tiene un techo de 10.000ft.
 
-##### Sectors Available in OpenScope
+##### Sectores disponibles en openScope
 ```
 Langen Radar (Dusseldorf)
 Langen Radar (Köln/Bonn)
@@ -51,16 +51,16 @@ Köln/Bonn Director
 ```
 
 ##### Flughafen Köln/Bonn
-Cologne Bonn Airport is the international airport serving Germany's fourth largest city, Cologne. It also serves Bonn, which is roughly 15km south of the field. Cologne/Bonn is one of the few airports within Germany that is open 24 hours a day, unlike Dusseldorf which is closed to inbound and outbound traffic overnight. As such, the airport is popular with freight and cargo airlines such as FedEx and UPS. Low cost carriers Eurowings and Germanwings also operate out of here.
+El aeropuerto de Colonia-Bonn es el aeropuerto internacional que sirve a la cuarta ciudad más grande de Alemania, Colonia. También sirve a Bonn, situada unos 15km al sur del campo. Colonia-Bonn es uno de los pocos aeropuertos de Alemania abiertos las 24 horas del día, a diferencia de Düsseldorf, que está cerrado al tráfico de llegada y salida por la noche. Por ello es popular entre las aerolíneas de carga como FedEx y UPS. También operan desde aquí las aerolíneas de bajo coste Eurowings y Germanwings.
 
 
-### Videomap
-The videomap displays the positions of both Dusseldorf Airport and Köln Bonn Airport, and the extended centrelines of ILS-equipped runways.
+### Mapa de vídeo
+El mapa de vídeo muestra las posiciones del aeropuerto de Düsseldorf y del aeropuerto de Colonia-Bonn, y las prolongaciones del eje de las pistas con ILS.
 
-It also includes:
-- Restricted airspace ED R-111
-- VORs Noervenich, Cola, Barmen and Germinghausen
-- Shelved airspace boundaries surrounding Dusseldorf and Cologne Bonn
+También incluye:
+- El espacio aéreo restringido ED R-111
+- Los VOR Noervenich, Cola, Barmen y Germinghausen
+- Los límites de espacio aéreo reservado (shelved) alrededor de Düsseldorf y Colonia-Bonn
 
-### Additional Resources
-<a href="http://www.vacc-sag.org/airport/EDDL" target="_blank">VATSIM Germany</a>
+### Recursos adicionales
+<a href="http://www.vacc-sag.org/airport/EDDL" target="_blank">VATSIM Alemania</a>

@@ -1,7 +1,7 @@
 # Validador de aeropuertos
 
 Comprueba cada archivo `assets/airports/<icao>.json` antes de que llegue al simulador. Se ejecuta en
-local y en cada pull request (trabajo **Validar assets** de `ci.yml`); un error bloquea el PR. El mismo
+local y en cada pull request (trabajo **Asset validation** de `test.yml`); un error bloquea el PR. El mismo
 trabajo valida las aeronaves y las aerolíneas (ver más abajo).
 
 ```sh
