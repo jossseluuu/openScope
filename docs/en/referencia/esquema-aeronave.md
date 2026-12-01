@@ -11,17 +11,17 @@ Written from what AircraftTypeDefinitionModel and AircraftModel read. See docs/e
 | Property | Required | Type | Limits | Description |
 |---|---|---|---|---|
 | `name` | yes | string | min. 1 characters |  |
-| `icao` | yes | string | pattern `^[A-Z0-9]{2,4}$` |  |
+| `icao` | yes | string | pattern <code>^[A-Z0-9]{2,4}$</code> |  |
 | `engines` | yes | object |  |  |
 | `engines.number` | yes | integer | ≥ 1, ≤ 8 |  |
-| `engines.type` | yes | `"J"`, `"T"`, `"P"` |  | J jet, T turboprop, P piston |
-| `weightClass` | yes | `"S"`, `"L"`, `"M"`, `"H"`, `"J"`, `"U"` |  |  |
+| `engines.type` | yes | <code>"J"</code>, <code>"T"</code>, <code>"P"</code> |  | J jet, T turboprop, P piston |
+| `weightClass` | yes | <code>"S"</code>, <code>"L"</code>, <code>"M"</code>, <code>"H"</code>, <code>"J"</code>, <code>"U"</code> |  |  |
 | `category` | yes | object |  |  |
 | `category.srs` | yes | integer or null | ≥ 1, ≤ 3 |  |
 | `category.lahso` | yes | integer or null | ≥ 1, ≤ 10 |  |
-| `category.recat` | yes | `"A"`, `"B"`, `"C"`, `"D"`, `"E"`, `"F"`, `"H"` |  |  |
-| `category.recatEu` | no | `"A"`, `"B"`, `"C"`, `"D"`, `"E"`, `"F"` |  |  |
-| `category.wakeFaa` | no | `"SUPER"`, `"HEAVY"`, `"B757"`, `"LARGE"`, `"SMALL"` |  |  |
+| `category.recat` | yes | <code>"A"</code>, <code>"B"</code>, <code>"C"</code>, <code>"D"</code>, <code>"E"</code>, <code>"F"</code>, <code>"H"</code> |  |  |
+| `category.recatEu` | no | <code>"A"</code>, <code>"B"</code>, <code>"C"</code>, <code>"D"</code>, <code>"E"</code>, <code>"F"</code> |  |  |
+| `category.wakeFaa` | no | <code>"SUPER"</code>, <code>"HEAVY"</code>, <code>"B757"</code>, <code>"LARGE"</code>, <code>"SMALL"</code> |  |  |
 | `ceiling` | yes | number | ≥ 1000, ≤ 70000 |  |
 | `rate` | yes | object |  |  |
 | `rate.climb` | yes | number | > 0, ≤ 10000 | ft/min |

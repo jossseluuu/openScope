@@ -10,7 +10,7 @@ Escrito a partir de lo que lee AirlineModel. Ver docs/en/motor/formato-aerolinea
 
 | Propiedad | Obligatoria | Tipo | Límites | Descripción |
 |---|---|---|---|---|
-| `icao` | sí | texto | patrón `^[a-z0-9]{1,4}$` |  |
+| `icao` | sí | texto | patrón <code>^[a-z0-9]{1,4}$</code> |  |
 | `name` | sí | texto | mín. 1 caracteres |  |
 | `callsign` | sí | objeto |  |  |
 | `callsign.name` | sí | texto | mín. 1 caracteres | Indicativo radiotelefónico |

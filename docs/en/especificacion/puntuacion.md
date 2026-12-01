@@ -8,10 +8,10 @@
 
 | ID | Rule | Value | Source | Implemented in | Status |
 |---|---|---|---|---|---|
-| <a id="sco-001"></a>**SCO-001** | Rule tiers (lexicographic priority) | 0 safety > 1 separation > 2 procedure > 3 efficiency > 4 environment | Design decision (rulebook) | `realism/Rulebook.js (RULE_TIER)` | implemented ✔︎ |
-| <a id="sco-002"></a>**SCO-002** | Points per game event | see table SCO-002 | Simulator decision | `game/GameController.js (GAME_EVENTS_POINT_VALUES)` | implemented ✔︎ |
-| <a id="sco-003"></a>**SCO-003** | Rulebook rules, their tier and their regulatory reference | see table SCO-003 | realism/Rulebook.js | `realism/Rulebook.js (RULE)` | implemented ✔︎ |
-| <a id="sco-004"></a>**SCO-004** | Scoring of the new events (provisional values, accepted by default on 2026-11-20) | see table SCO-004 | Proposal accepted by default on 2026-11-20 | `game/GameController.js (GAME_EVENTS_POINT_VALUES)` | implemented |
+| <a id="sco-001"></a>**SCO-001** | Rule tiers (lexicographic priority) | 0 safety > 1 separation > 2 procedure > 3 efficiency > 4 environment | Design decision (rulebook) | <code>realism/Rulebook.js (RULE_TIER)</code> | implemented ✔︎ |
+| <a id="sco-002"></a>**SCO-002** | Points per game event | see table SCO-002 | Simulator decision | <code>game/GameController.js (GAME_EVENTS_POINT_VALUES)</code> | implemented ✔︎ |
+| <a id="sco-003"></a>**SCO-003** | Rulebook rules, their tier and their regulatory reference | see table SCO-003 | realism/Rulebook.js | <code>realism/Rulebook.js (RULE)</code> | implemented ✔︎ |
+| <a id="sco-004"></a>**SCO-004** | Scoring of the new events (provisional values, accepted by default on 2026-11-20) | see table SCO-004 | Proposal accepted by default on 2026-11-20 | <code>game/GameController.js (GAME_EVENTS_POINT_VALUES)</code> | implemented |
 
 ### SCO-002: Points per game event
 

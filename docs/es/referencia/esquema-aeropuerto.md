@@ -15,8 +15,8 @@ Estructura de assets/airports/<icao>.json tal como la lee el motor (AirportModel
 | `radio.twr` | sí | texto | mín. 1 caracteres |  |
 | `radio.app` | sí | texto | mín. 1 caracteres |  |
 | `radio.dep` | sí | texto | mín. 1 caracteres |  |
-| `icao` | sí | texto | patrón `^[A-Z]{4}$` | Identificador ICAO en mayúsculas |
-| `iata` | sí | texto | patrón `^([A-Z0-9]{3})?$` |  |
+| `icao` | sí | texto | patrón <code>^[A-Z]{4}$</code> | Identificador ICAO en mayúsculas |
+| `iata` | sí | texto | patrón <code>^([A-Z0-9]{3})?$</code> |  |
 | `magnetic_north` | sí | número | ≥ -180, ≤ 180 | Declinación magnética en grados (positivo = este) |
 | `ctr_radius` | sí | número | > 0 | Radio del área simulada, en km |
 | `ctr_ceiling` | sí | número | > 0 | Techo del área simulada, en ft |
@@ -30,7 +30,7 @@ Estructura de assets/airports/<icao>.json tal como la lee el motor (AirportModel
 | `wind` | sí | objeto |  |  |
 | `wind.angle` | sí | número | ≥ 0, ≤ 360 |  |
 | `wind.speed` | sí | número | ≥ 0, ≤ 100 |  |
-| `regulatoryProfile` | no | `"EASA"`, `"FAA"`, `"ICAO"` |  |  |
+| `regulatoryProfile` | no | <code>"EASA"</code>, <code>"FAA"</code>, <code>"ICAO"</code> |  |  |
 | `arrivalRunway` | sí | [runwayName](#runwayname) |  |  |
 | `departureRunway` | sí | [runwayName](#runwayname) |  |  |
 | `runwayConfigurations` | no | lista de objeto | mín. 1 elementos |  |
@@ -85,7 +85,7 @@ Tipo: lista de [latLon](#latlon) (mín. 3 elementos).
 
 Nombre de pista: 01-36 con L, C o R opcional
 
-Tipo: texto (patrón `^(0?[1-9]|[12][0-9]|3[0-6])[LCR]?$`).
+Tipo: texto (patrón <code>^(0?[1-9]&#124;[12][0-9]&#124;3[0-6])[LCR]?$</code>).
 
 ### fix
 
@@ -101,7 +101,7 @@ Tipo: [[coordinate](#coordinate), [coordinate](#coordinate), texto] (mín. 2 ele
 | `_name` | no | texto |  | Nombre informativo (no lo lee el motor) |
 | `floor` | sí | número | ≥ 0 | Suelo en niveles de vuelo (centenas de ft) |
 | `ceiling` | sí | número | > 0 | Techo en niveles de vuelo (centenas de ft) |
-| `airspace_class` | sí | `"A"`, `"B"`, `"C"`, `"D"`, `"E"`, `"F"`, `"G"` |  |  |
+| `airspace_class` | sí | <code>"A"</code>, <code>"B"</code>, <code>"C"</code>, <code>"D"</code>, <code>"E"</code>, <code>"F"</code>, <code>"G"</code> |  |  |
 | `poly` | sí | [polygon](#polygon) |  |  |
 | `labelPositions` | no | lista de [latLon](#latlon) |  |  |
 
@@ -110,7 +110,7 @@ Tipo: [[coordinate](#coordinate), [coordinate](#coordinate), texto] (mín. 2 ele
 | Propiedad | Obligatoria | Tipo | Límites | Descripción |
 |---|---|---|---|---|
 | `name` | no | texto |  |  |
-| `height` | sí | [elevation](#elevation) o `"Infinity"` |  | Techo de la zona: elevación con unidad, o "Infinity" (sin techo) |
+| `height` | sí | [elevation](#elevation) o <code>"Infinity"</code> |  | Techo de la zona: elevación con unidad, o "Infinity" (sin techo) |
 | `poly` | sí | [polygon](#polygon) |  |  |
 | `labelPositions` | no | lista de [latLon](#latlon) |  |  |
 
@@ -135,7 +135,7 @@ Tipo: [[coordinate](#coordinate), [coordinate](#coordinate), texto] (mín. 2 ele
 | `ils_gs_maxHeight` | no | lista de número | mín. 2 elementos, máx. 2 elementos |  |
 | `sepFromAdjacent` | no | lista de número | mín. 2 elementos, máx. 2 elementos |  |
 | `delay` | no | lista de número | mín. 2 elementos, máx. 2 elementos |  |
-| `ilsCategory` | no | lista de null o `"I"`, `"II"`, `"IIIA"`, `"IIIB"` | mín. 2 elementos, máx. 2 elementos | Categoría ILS de cada extremo (MET-001); null si no tiene |
+| `ilsCategory` | no | lista de null o <code>"I"</code>, <code>"II"</code>, <code>"IIIA"</code>, <code>"IIIB"</code> | mín. 2 elementos, máx. 2 elementos | Categoría ILS de cada extremo (MET-001); null si no tiene |
 
 ### leg
 
@@ -188,11 +188,11 @@ Tipo: lista de lista de texto.
 |---|---|---|---|---|
 | `origin` | sí | texto |  |  |
 | `destination` | sí | texto |  |  |
-| `category` | sí | `"arrival"`, `"departure"`, `"overflight"` |  |  |
+| `category` | sí | <code>"arrival"</code>, <code>"departure"</code>, <code>"overflight"</code> |  |  |
 | `route` | sí | texto | mín. 1 caracteres |  |
 | `altitude` | no | número o texto o lista de número |  | Altitud de aparición en ft: número, [mínimo, máximo], texto numérico, o vacío (salidas) |
 | `speed` | no | número o texto |  |  |
-| `method` | sí | `"random"`, `"cyclic"`, `"surge"`, `"wave"` |  |  |
+| `method` | sí | <code>"random"</code>, <code>"cyclic"</code>, <code>"surge"</code>, <code>"wave"</code> |  |  |
 | `rate` | sí | número | ≥ 0 |  |
 | `offset` | no | número |  |  |
 | `period` | no | número | > 0 |  |

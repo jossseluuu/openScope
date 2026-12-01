@@ -531,7 +531,7 @@ export default class ProcedureModel {
      */
     _getFixNamesFromDraw() {
         const drawFixNames = this._draw.reduce((fixList, lineSegment) => fixList.concat(lineSegment));
-        const drawFixNamesWithoutAsterisks = drawFixNames.map((fixName) => fixName.replace('*', ''));
+        const drawFixNamesWithoutAsterisks = drawFixNames.map((fixName) => fixName.replace(/\*/g, ''));
 
         return drawFixNamesWithoutAsterisks;
     }
