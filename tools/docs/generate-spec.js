@@ -110,8 +110,27 @@ const STRINGS = {
     }
 };
 
+/**
+ * Prose for a Markdown table cell: backslashes first, then the cell separator, on one line
+ *
+ * @function escapeCell
+ */
 function escapeCell(text) {
-    return String(text).replace(/\|/g, '\\|').replace(/\n/g, ' ');
+    return String(text).replace(/\\/g, '\\\\').replace(/\|/g, '\\|').replace(/\n/g, ' ');
+}
+
+/**
+ * Code for a Markdown table cell. A backtick span cannot hold a literal backslash before an escaped `|`,
+ * so the code is an HTML element with entities: backslashes stay literal and `|` cannot split the cell.
+ *
+ * @function codeCell
+ */
+function codeCell(text) {
+    const html = String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/\|/g, '&#124;')
+        .replace(/\n/g, ' ');
+
+    return `<code>${html}</code>`;
 }
 
 function isTable(value) {
@@ -236,7 +255,7 @@ function domainSection(domain, rules, t) {
 
     rules.forEach((rule) => {
         lines.push(`| <a id="${rule.id.toLowerCase()}"></a>**${rule.id}** | ${escapeCell(rule.rule)} | ${escapeCell(inlineValue(rule, t))} | ` +
-            `${escapeCell(rule.source)} | \`${escapeCell(rule.code)}\` | ${t.status[rule.status]}${rule.check ? ' ✔︎' : ''} |`);
+            `${escapeCell(rule.source)} | ${codeCell(rule.code)} | ${t.status[rule.status]}${rule.check ? ' ✔︎' : ''} |`);
     });
 
     rules.filter((rule) => isTable(rule.value)).forEach((rule) => {

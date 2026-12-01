@@ -8,13 +8,13 @@
 
 | ID | Rule | Value | Source | Implemented in | Status |
 |---|---|---|---|---|---|
-| <a id="sep-001"></a>**SEP-001** | Minimum horizontal radar separation in the terminal area | 3 NM | ICAO Doc 4444 8.7.3.2 b; FAA JO 7110.65 5-5-4 a | `realism/regulatoryProfiles.js (radarSeparationNm); constants/aircraftConstants.js (SEPARATION.STANDARD_LATERAL_KM = 5,556 km)` | implemented ✔︎ |
-| <a id="sep-002"></a>**SEP-002** | Minimum vertical separation | 1000 ft | ICAO Doc 4444 5.3.2 (RVSM FL290-FL410) | `realism/regulatoryProfiles.js (verticalSeparationFt); constants/aircraftConstants.js (SEPARATION.VERTICAL_FT)` | implemented ✔︎ |
-| <a id="sep-003"></a>**SEP-003** | Below 1000 ft AGL radar separation does not apply; runway separation, wake separation and departure rules govern | 1000 ft AGL | ICAO Doc 4444 7 (aerodrome control) | `realism/RealismController.js (RADAR_SEPARATION_MIN_HEIGHT_FT)` | implemented |
-| <a id="sep-004"></a>**SEP-004** | A pair that already enters without separation is a loss of the previous sector; it only counts if it is still so after 60 s | 60 s | Simulator decision | `realism/RealismController.js (HANDOVER_GRACE_SECONDS)` | implemented |
-| <a id="sep-005"></a>**SEP-005** | A new aircraft only appears with an extra margin with respect to the others | radar separation + 5 NM, vertical + 1000 ft | Simulator decision | `realism/RealismController.js (SPAWN_SEPARATION_MARGIN)` | implemented |
-| <a id="sep-006"></a>**SEP-006** | Conflicts are checked every game second | 1 s | Simulator decision | `realism/RealismController.js (CHECK_INTERVAL_SECONDS)` | implemented |
-| <a id="sep-007"></a>**SEP-007** | Departure separation between a departure and an arrival to the same runway | 2 NM (the arrival to the threshold) | ICAO Doc 4444 7.11.3; FAA JO 7110.65 3-9-6 | `realism/regulatoryProfiles.js (arrivalDepartureSeparationNm)` | implemented ✔︎ |
+| <a id="sep-001"></a>**SEP-001** | Minimum horizontal radar separation in the terminal area | 3 NM | ICAO Doc 4444 8.7.3.2 b; FAA JO 7110.65 5-5-4 a | <code>realism/regulatoryProfiles.js (radarSeparationNm); constants/aircraftConstants.js (SEPARATION.STANDARD_LATERAL_KM = 5,556 km)</code> | implemented ✔︎ |
+| <a id="sep-002"></a>**SEP-002** | Minimum vertical separation | 1000 ft | ICAO Doc 4444 5.3.2 (RVSM FL290-FL410) | <code>realism/regulatoryProfiles.js (verticalSeparationFt); constants/aircraftConstants.js (SEPARATION.VERTICAL_FT)</code> | implemented ✔︎ |
+| <a id="sep-003"></a>**SEP-003** | Below 1000 ft AGL radar separation does not apply; runway separation, wake separation and departure rules govern | 1000 ft AGL | ICAO Doc 4444 7 (aerodrome control) | <code>realism/RealismController.js (RADAR_SEPARATION_MIN_HEIGHT_FT)</code> | implemented |
+| <a id="sep-004"></a>**SEP-004** | A pair that already enters without separation is a loss of the previous sector; it only counts if it is still so after 60 s | 60 s | Simulator decision | <code>realism/RealismController.js (HANDOVER_GRACE_SECONDS)</code> | implemented |
+| <a id="sep-005"></a>**SEP-005** | A new aircraft only appears with an extra margin with respect to the others | radar separation + 5 NM, vertical + 1000 ft | Simulator decision | <code>realism/RealismController.js (SPAWN_SEPARATION_MARGIN)</code> | implemented |
+| <a id="sep-006"></a>**SEP-006** | Conflicts are checked every game second | 1 s | Simulator decision | <code>realism/RealismController.js (CHECK_INTERVAL_SECONDS)</code> | implemented |
+| <a id="sep-007"></a>**SEP-007** | Departure separation between a departure and an arrival to the same runway | 2 NM (the arrival to the threshold) | ICAO Doc 4444 7.11.3; FAA JO 7110.65 3-9-6 | <code>realism/regulatoryProfiles.js (arrivalDepartureSeparationNm)</code> | implemented ✔︎ |
 
 **Notes**
 
@@ -25,14 +25,14 @@
 
 | ID | Rule | Value | Source | Implemented in | Status |
 |---|---|---|---|---|---|
-| <a id="wak-001"></a>**WAK-001** | Wake scheme according to the airport's regulatory profile | EASA → RECAT-EU; ICAO → ICAO categories (J/H/M/L); FAA → FAA categories | ICAO Doc 4444 4.9; RECAT-EU (Eurocontrol); FAA JO 7110.65 5-5-4 | `realism/regulatoryProfiles.js (wakeScheme)` | implemented ✔︎ |
-| <a id="wak-002"></a>**WAK-002** | Wake separation on approach, RECAT-EU (leader → follower; no value = radar separation only) | see table WAK-002 | RECAT-EU (Eurocontrol, 2015) | `realism/wakeTurbulence.js (RECAT_EU_ARRIVAL_NM)` | implemented ✔︎ |
-| <a id="wak-003"></a>**WAK-003** | Wake separation on departure, RECAT-EU | see table WAK-003 | RECAT-EU (Eurocontrol, 2015) | `realism/wakeTurbulence.js (RECAT_EU_DEPARTURE_SECONDS)` | implemented ✔︎ |
-| <a id="wak-004"></a>**WAK-004** | Wake separation on approach, ICAO | see table WAK-004 | ICAO Doc 4444 8.7.3.4 | `realism/wakeTurbulence.js (ICAO_ARRIVAL_NM)` | implemented ✔︎ |
-| <a id="wak-005"></a>**WAK-005** | Wake separation on departure, ICAO | see table WAK-005 | ICAO Doc 4444 5.8.3 | `realism/wakeTurbulence.js (ICAO_DEPARTURE_SECONDS)` | implemented ✔︎ |
-| <a id="wak-006"></a>**WAK-006** | Wake separation on approach, FAA | see table WAK-006 | FAA JO 7110.65 5-5-4 | `realism/wakeTurbulence.js (FAA_ARRIVAL_NM)` | implemented ✔︎ |
-| <a id="wak-007"></a>**WAK-007** | Wake separation on departure, FAA | see table WAK-007 | FAA JO 7110.65 3-9-6 | `realism/wakeTurbulence.js (FAA_DEPARTURE_SECONDS)` | implemented ✔︎ |
-| <a id="wak-008"></a>**WAK-008** | Default category when the aircraft file does not declare one | RECAT-EU from ICAO: J→A, H→B, M→D, L→F. FAA from ICAO: J→SUPER, H→HEAVY, M→LARGE, L→SMALL | Engine approximation | `realism/wakeTurbulence.js (getWakeCategory)` | implemented |
+| <a id="wak-001"></a>**WAK-001** | Wake scheme according to the airport's regulatory profile | EASA → RECAT-EU; ICAO → ICAO categories (J/H/M/L); FAA → FAA categories | ICAO Doc 4444 4.9; RECAT-EU (Eurocontrol); FAA JO 7110.65 5-5-4 | <code>realism/regulatoryProfiles.js (wakeScheme)</code> | implemented ✔︎ |
+| <a id="wak-002"></a>**WAK-002** | Wake separation on approach, RECAT-EU (leader → follower; no value = radar separation only) | see table WAK-002 | RECAT-EU (Eurocontrol, 2015) | <code>realism/wakeTurbulence.js (RECAT_EU_ARRIVAL_NM)</code> | implemented ✔︎ |
+| <a id="wak-003"></a>**WAK-003** | Wake separation on departure, RECAT-EU | see table WAK-003 | RECAT-EU (Eurocontrol, 2015) | <code>realism/wakeTurbulence.js (RECAT_EU_DEPARTURE_SECONDS)</code> | implemented ✔︎ |
+| <a id="wak-004"></a>**WAK-004** | Wake separation on approach, ICAO | see table WAK-004 | ICAO Doc 4444 8.7.3.4 | <code>realism/wakeTurbulence.js (ICAO_ARRIVAL_NM)</code> | implemented ✔︎ |
+| <a id="wak-005"></a>**WAK-005** | Wake separation on departure, ICAO | see table WAK-005 | ICAO Doc 4444 5.8.3 | <code>realism/wakeTurbulence.js (ICAO_DEPARTURE_SECONDS)</code> | implemented ✔︎ |
+| <a id="wak-006"></a>**WAK-006** | Wake separation on approach, FAA | see table WAK-006 | FAA JO 7110.65 5-5-4 | <code>realism/wakeTurbulence.js (FAA_ARRIVAL_NM)</code> | implemented ✔︎ |
+| <a id="wak-007"></a>**WAK-007** | Wake separation on departure, FAA | see table WAK-007 | FAA JO 7110.65 3-9-6 | <code>realism/wakeTurbulence.js (FAA_DEPARTURE_SECONDS)</code> | implemented ✔︎ |
+| <a id="wak-008"></a>**WAK-008** | Default category when the aircraft file does not declare one | RECAT-EU from ICAO: J→A, H→B, M→D, L→F. FAA from ICAO: J→SUPER, H→HEAVY, M→LARGE, L→SMALL | Engine approximation | <code>realism/wakeTurbulence.js (getWakeCategory)</code> | implemented |
 
 ### WAK-002: Wake separation on approach, RECAT-EU (leader → follower; no value = radar separation only)
 
@@ -93,6 +93,6 @@
 
 | ID | Rule | Value | Source | Implemented in | Status |
 |---|---|---|---|---|---|
-| <a id="par-001"></a>**PAR-001** | Parallel runways less than 2500 ft apart are treated as a single runway for wake purposes | 2500 ft | ICAO Doc 4444 5.8.2; FAA JO 7110.65 5-8-4 | `realism/RealismController.js (DEPENDENT_PARALLEL_RUNWAY_FT)` | implemented |
-| <a id="par-002"></a>**PAR-002** | Independent parallel approaches (no separation between the two aircraft once established on their localizers) if the centrelines are at least this distance apart | EASA and ICAO 3400 ft (1035 m); FAA 4300 ft | ICAO Doc 4444 6.7.3.2.1 (mode 1); FAA JO 7110.65 5-9-7 | `realism/regulatoryProfiles.js (independentParallelApproachFt)` | implemented ✔︎ |
-| <a id="par-003"></a>**PAR-003** | Simultaneous departures from separate parallel runways if their headings diverge by at least 15°, within 10 NM of the airport | 15° / 10 NM | ICAO Doc 4444 6.7.3.2.3; FAA JO 7110.65 5-8-3 | `realism/regulatoryProfiles.js (parallelDepartureDivergenceDeg); realism/RealismController.js (DEPARTURE_DIVERGENCE_RADIUS_NM)` | implemented ✔︎ |
+| <a id="par-001"></a>**PAR-001** | Parallel runways less than 2500 ft apart are treated as a single runway for wake purposes | 2500 ft | ICAO Doc 4444 5.8.2; FAA JO 7110.65 5-8-4 | <code>realism/RealismController.js (DEPENDENT_PARALLEL_RUNWAY_FT)</code> | implemented |
+| <a id="par-002"></a>**PAR-002** | Independent parallel approaches (no separation between the two aircraft once established on their localizers) if the centrelines are at least this distance apart | EASA and ICAO 3400 ft (1035 m); FAA 4300 ft | ICAO Doc 4444 6.7.3.2.1 (mode 1); FAA JO 7110.65 5-9-7 | <code>realism/regulatoryProfiles.js (independentParallelApproachFt)</code> | implemented ✔︎ |
+| <a id="par-003"></a>**PAR-003** | Simultaneous departures from separate parallel runways if their headings diverge by at least 15°, within 10 NM of the airport | 15° / 10 NM | ICAO Doc 4444 6.7.3.2.3; FAA JO 7110.65 5-8-3 | <code>realism/regulatoryProfiles.js (parallelDepartureDivergenceDeg); realism/RealismController.js (DEPARTURE_DIVERGENCE_RADIUS_NM)</code> | implemented ✔︎ |

@@ -15,8 +15,8 @@ Structure of assets/airports/<icao>.json as read by the engine (AirportModel and
 | `radio.twr` | yes | string | min. 1 characters |  |
 | `radio.app` | yes | string | min. 1 characters |  |
 | `radio.dep` | yes | string | min. 1 characters |  |
-| `icao` | yes | string | pattern `^[A-Z]{4}$` | ICAO identifier in upper case |
-| `iata` | yes | string | pattern `^([A-Z0-9]{3})?$` |  |
+| `icao` | yes | string | pattern <code>^[A-Z]{4}$</code> | ICAO identifier in upper case |
+| `iata` | yes | string | pattern <code>^([A-Z0-9]{3})?$</code> |  |
 | `magnetic_north` | yes | number | ≥ -180, ≤ 180 | Magnetic variation in degrees (positive = east) |
 | `ctr_radius` | yes | number | > 0 | Radius of the simulated area, in km |
 | `ctr_ceiling` | yes | number | > 0 | Ceiling of the simulated area, in ft |
@@ -30,7 +30,7 @@ Structure of assets/airports/<icao>.json as read by the engine (AirportModel and
 | `wind` | yes | object |  |  |
 | `wind.angle` | yes | number | ≥ 0, ≤ 360 |  |
 | `wind.speed` | yes | number | ≥ 0, ≤ 100 |  |
-| `regulatoryProfile` | no | `"EASA"`, `"FAA"`, `"ICAO"` |  |  |
+| `regulatoryProfile` | no | <code>"EASA"</code>, <code>"FAA"</code>, <code>"ICAO"</code> |  |  |
 | `arrivalRunway` | yes | [runwayName](#runwayname) |  |  |
 | `departureRunway` | yes | [runwayName](#runwayname) |  |  |
 | `runwayConfigurations` | no | list of object | min. 1 items |  |
@@ -85,7 +85,7 @@ Type: list of [latLon](#latlon) (min. 3 items).
 
 Runway name: 01-36 with optional L, C or R
 
-Type: string (pattern `^(0?[1-9]|[12][0-9]|3[0-6])[LCR]?$`).
+Type: string (pattern <code>^(0?[1-9]&#124;[12][0-9]&#124;3[0-6])[LCR]?$</code>).
 
 ### fix
 
@@ -101,7 +101,7 @@ Type: [[coordinate](#coordinate), [coordinate](#coordinate), string] (min. 2 ite
 | `_name` | no | string |  | Informative name (not read by the engine) |
 | `floor` | yes | number | ≥ 0 | Floor in flight levels (hundreds of ft) |
 | `ceiling` | yes | number | > 0 | Ceiling in flight levels (hundreds of ft) |
-| `airspace_class` | yes | `"A"`, `"B"`, `"C"`, `"D"`, `"E"`, `"F"`, `"G"` |  |  |
+| `airspace_class` | yes | <code>"A"</code>, <code>"B"</code>, <code>"C"</code>, <code>"D"</code>, <code>"E"</code>, <code>"F"</code>, <code>"G"</code> |  |  |
 | `poly` | yes | [polygon](#polygon) |  |  |
 | `labelPositions` | no | list of [latLon](#latlon) |  |  |
 
@@ -110,7 +110,7 @@ Type: [[coordinate](#coordinate), [coordinate](#coordinate), string] (min. 2 ite
 | Property | Required | Type | Limits | Description |
 |---|---|---|---|---|
 | `name` | no | string |  |  |
-| `height` | yes | [elevation](#elevation) or `"Infinity"` |  | Ceiling of the area: elevation with unit, or "Infinity" (no ceiling) |
+| `height` | yes | [elevation](#elevation) or <code>"Infinity"</code> |  | Ceiling of the area: elevation with unit, or "Infinity" (no ceiling) |
 | `poly` | yes | [polygon](#polygon) |  |  |
 | `labelPositions` | no | list of [latLon](#latlon) |  |  |
 
@@ -135,7 +135,7 @@ Type: [[coordinate](#coordinate), [coordinate](#coordinate), string] (min. 2 ite
 | `ils_gs_maxHeight` | no | list of number | min. 2 items, max. 2 items |  |
 | `sepFromAdjacent` | no | list of number | min. 2 items, max. 2 items |  |
 | `delay` | no | list of number | min. 2 items, max. 2 items |  |
-| `ilsCategory` | no | list of null or `"I"`, `"II"`, `"IIIA"`, `"IIIB"` | min. 2 items, max. 2 items | ILS category of each end (MET-001); null if it has none |
+| `ilsCategory` | no | list of null or <code>"I"</code>, <code>"II"</code>, <code>"IIIA"</code>, <code>"IIIB"</code> | min. 2 items, max. 2 items | ILS category of each end (MET-001); null if it has none |
 
 ### leg
 
@@ -188,11 +188,11 @@ Type: list of list of string.
 |---|---|---|---|---|
 | `origin` | yes | string |  |  |
 | `destination` | yes | string |  |  |
-| `category` | yes | `"arrival"`, `"departure"`, `"overflight"` |  |  |
+| `category` | yes | <code>"arrival"</code>, <code>"departure"</code>, <code>"overflight"</code> |  |  |
 | `route` | yes | string | min. 1 characters |  |
 | `altitude` | no | number or string or list of number |  | Spawn altitude in ft: number, [minimum, maximum], numeric text, or empty (departures) |
 | `speed` | no | number or string |  |  |
-| `method` | yes | `"random"`, `"cyclic"`, `"surge"`, `"wave"` |  |  |
+| `method` | yes | <code>"random"</code>, <code>"cyclic"</code>, <code>"surge"</code>, <code>"wave"</code> |  |  |
 | `rate` | yes | number | ≥ 0 |  |
 | `offset` | no | number |  |  |
 | `period` | no | number | > 0 |  |

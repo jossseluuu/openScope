@@ -10,7 +10,7 @@ Written from what AirlineModel reads. See docs/en/motor/formato-aerolinea.md.
 
 | Property | Required | Type | Limits | Description |
 |---|---|---|---|---|
-| `icao` | yes | string | pattern `^[a-z0-9]{1,4}$` |  |
+| `icao` | yes | string | pattern <code>^[a-z0-9]{1,4}$</code> |  |
 | `name` | yes | string | min. 1 characters |  |
 | `callsign` | yes | object |  |  |
 | `callsign.name` | yes | string | min. 1 characters | Radiotelephony callsign |

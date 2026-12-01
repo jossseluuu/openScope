@@ -8,11 +8,11 @@
 
 | ID | Rule | Value | Source | Implemented in | Status |
 |---|---|---|---|---|---|
-| <a id="uni-001"></a>**UNI-001** | Distances are shown in nautical miles; internally the engine works in kilometres | 1 NM = 1.852 km | ICAO Annex 5 | `constants/globalConstants.js (PHYSICS_CONSTANTS)` | implemented ✔︎ |
-| <a id="uni-002"></a>**UNI-002** | Aircraft altitudes are in feet above mean sea level; airspace floors and ceilings are in flight levels (hundreds of feet) | ft MSL / FL | ICAO Annex 5; airport format | `airport/AirspaceModel.js` | implemented |
-| <a id="uni-003"></a>**UNI-003** | The headings the player sees are magnetic; each airport declares its variation (positive east) | magnetic_north degrees | Airport format | `airport/AirportModel.js (magneticNorth)` | implemented |
-| <a id="uni-004"></a>**UNI-004** | Speeds that are ordered are indicated airspeed (IAS) | IAS kt | ICAO Doc 4444 4.6 | `aircraft/AircraftModel.js (speed)` | implemented |
-| <a id="uni-005"></a>**UNI-005** | Default altimeter setting (standard atmosphere) | 29.92 inHg (1013.25 hPa) | ICAO Doc 7488 | `constants/aircraftConstants.js (PERFORMANCE.DEFAULT_ALTIMETER_IN_INHG)` | implemented ✔︎ |
+| <a id="uni-001"></a>**UNI-001** | Distances are shown in nautical miles; internally the engine works in kilometres | 1 NM = 1.852 km | ICAO Annex 5 | <code>constants/globalConstants.js (PHYSICS_CONSTANTS)</code> | implemented ✔︎ |
+| <a id="uni-002"></a>**UNI-002** | Aircraft altitudes are in feet above mean sea level; airspace floors and ceilings are in flight levels (hundreds of feet) | ft MSL / FL | ICAO Annex 5; airport format | <code>airport/AirspaceModel.js</code> | implemented |
+| <a id="uni-003"></a>**UNI-003** | The headings the player sees are magnetic; each airport declares its variation (positive east) | magnetic_north degrees | Airport format | <code>airport/AirportModel.js (magneticNorth)</code> | implemented |
+| <a id="uni-004"></a>**UNI-004** | Speeds that are ordered are indicated airspeed (IAS) | IAS kt | ICAO Doc 4444 4.6 | <code>aircraft/AircraftModel.js (speed)</code> | implemented |
+| <a id="uni-005"></a>**UNI-005** | Default altimeter setting (standard atmosphere) | 29.92 inHg (1013.25 hPa) | ICAO Doc 7488 | <code>constants/aircraftConstants.js (PERFORMANCE.DEFAULT_ALTIMETER_IN_INHG)</code> | implemented ✔︎ |
 
 **Notes**
 
@@ -23,10 +23,10 @@
 
 | ID | Rule | Value | Source | Implemented in | Status |
 |---|---|---|---|---|---|
-| <a id="atm-001"></a>**ATM-001** | True airspeed (TAS) grows linearly with altitude from the indicated airspeed | TAS = IAS × (1 + 0.000016 × altitude) +1.6 % per 1000 ft | Engine approximation (rule of thumb ≈ 2 % per 1000 ft) | `aircraft/AircraftModel.js (updateGroundSpeedPhysics), constants/environmentConstants.js (DENSITY_ALT_INCREASE_FACTOR_PER_FT)` | partial ✔︎ |
-| <a id="atm-002"></a>**ATM-002** | Wind increases with altitude from the surface wind | +2 % per 1000 ft | Engine approximation | `airport/AirportModel.js (getWindAtAltitude), constants/environmentConstants.js (WIND_INCREASE_FACTOR_PER_FT)` | partial ✔︎ |
-| <a id="atm-003"></a>**ATM-003** | Wind is added as a vector to the true airspeed; the aircraft corrects for drift (crab angle) | GS = TAS + wind (vector) | Air navigation | `aircraft/AircraftModel.js (updateGroundSpeedPhysics, corrección de deriva)` | implemented |
-| <a id="atm-004"></a>**ATM-004** | Reference International Standard Atmosphere (ISA) | 15 °C and 1013.25 hPa at sea level; -1.98 °C per 1000 ft; tropopause at 36 089 ft | ICAO Doc 7488 | `—` | reference |
+| <a id="atm-001"></a>**ATM-001** | True airspeed (TAS) grows linearly with altitude from the indicated airspeed | TAS = IAS × (1 + 0.000016 × altitude) +1.6 % per 1000 ft | Engine approximation (rule of thumb ≈ 2 % per 1000 ft) | <code>aircraft/AircraftModel.js (updateGroundSpeedPhysics), constants/environmentConstants.js (DENSITY_ALT_INCREASE_FACTOR_PER_FT)</code> | partial ✔︎ |
+| <a id="atm-002"></a>**ATM-002** | Wind increases with altitude from the surface wind | +2 % per 1000 ft | Engine approximation | <code>airport/AirportModel.js (getWindAtAltitude), constants/environmentConstants.js (WIND_INCREASE_FACTOR_PER_FT)</code> | partial ✔︎ |
+| <a id="atm-003"></a>**ATM-003** | Wind is added as a vector to the true airspeed; the aircraft corrects for drift (crab angle) | GS = TAS + wind (vector) | Air navigation | <code>aircraft/AircraftModel.js (updateGroundSpeedPhysics, corrección de deriva)</code> | implemented |
+| <a id="atm-004"></a>**ATM-004** | Reference International Standard Atmosphere (ISA) | 15 °C and 1013.25 hPa at sea level; -1.98 °C per 1000 ft; tropopause at 36 089 ft | ICAO Doc 7488 | <code>—</code> | reference |
 
 **Notes**
 

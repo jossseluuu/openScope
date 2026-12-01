@@ -11,17 +11,17 @@ Escrito a partir de lo que leen AircraftTypeDefinitionModel y AircraftModel. Ver
 | Propiedad | Obligatoria | Tipo | Límites | Descripción |
 |---|---|---|---|---|
 | `name` | sí | texto | mín. 1 caracteres |  |
-| `icao` | sí | texto | patrón `^[A-Z0-9]{2,4}$` |  |
+| `icao` | sí | texto | patrón <code>^[A-Z0-9]{2,4}$</code> |  |
 | `engines` | sí | objeto |  |  |
 | `engines.number` | sí | entero | ≥ 1, ≤ 8 |  |
-| `engines.type` | sí | `"J"`, `"T"`, `"P"` |  | J reactor, T turbohélice, P pistón |
-| `weightClass` | sí | `"S"`, `"L"`, `"M"`, `"H"`, `"J"`, `"U"` |  |  |
+| `engines.type` | sí | <code>"J"</code>, <code>"T"</code>, <code>"P"</code> |  | J reactor, T turbohélice, P pistón |
+| `weightClass` | sí | <code>"S"</code>, <code>"L"</code>, <code>"M"</code>, <code>"H"</code>, <code>"J"</code>, <code>"U"</code> |  |  |
 | `category` | sí | objeto |  |  |
 | `category.srs` | sí | entero o null | ≥ 1, ≤ 3 |  |
 | `category.lahso` | sí | entero o null | ≥ 1, ≤ 10 |  |
-| `category.recat` | sí | `"A"`, `"B"`, `"C"`, `"D"`, `"E"`, `"F"`, `"H"` |  |  |
-| `category.recatEu` | no | `"A"`, `"B"`, `"C"`, `"D"`, `"E"`, `"F"` |  |  |
-| `category.wakeFaa` | no | `"SUPER"`, `"HEAVY"`, `"B757"`, `"LARGE"`, `"SMALL"` |  |  |
+| `category.recat` | sí | <code>"A"</code>, <code>"B"</code>, <code>"C"</code>, <code>"D"</code>, <code>"E"</code>, <code>"F"</code>, <code>"H"</code> |  |  |
+| `category.recatEu` | no | <code>"A"</code>, <code>"B"</code>, <code>"C"</code>, <code>"D"</code>, <code>"E"</code>, <code>"F"</code> |  |  |
+| `category.wakeFaa` | no | <code>"SUPER"</code>, <code>"HEAVY"</code>, <code>"B757"</code>, <code>"LARGE"</code>, <code>"SMALL"</code> |  |  |
 | `ceiling` | sí | número | ≥ 1000, ≤ 70000 |  |
 | `rate` | sí | objeto |  |  |
 | `rate.climb` | sí | número | > 0, ≤ 10000 | ft/min |
