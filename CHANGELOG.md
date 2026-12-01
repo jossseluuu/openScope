@@ -2,7 +2,7 @@ Changes of this fork, newest first. Versions follow [semantic versioning](https:
 release history up to v6.29.0 (October 2022), see the
 [ORIGINAL CHANGELOG](https://github.com/openscope/openscope/blob/develop/CHANGELOG.md).
 
-# 7.0.0 (Unreleased)
+# 7.0.0 (December 1, 2026)
 First release of the independent fork. It covers the work from October to December 2026: AI controllers, a
 realism layer, airports rebuilt from the current AIP, bilingual documentation and a new project setup.
 
